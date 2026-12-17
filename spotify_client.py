@@ -94,11 +94,30 @@ def read_playlist_songs(sp, playlist):
                 "uri": uri,
                 "title": item["name"],
                 "artist": ", ".join(a["name"] for a in item.get("artists", [])),
+                "artist_ids": [a["id"] for a in item.get("artists", []) if a.get("id")],
             })
         page = sp.next(page) if page.get("next") else None
     for s in skipped:
         print(f"  übersprungen: {s}")
     return songs
+
+
+def artist_genres(sp, artist_ids):
+    """
+    Holt die Spotify-Genres pro Interpret. Gibt {artist_id: [genres]} zurück.
+    Die Abfrage für mehrere Interpreten auf einmal hat Spotify 2026 entfernt,
+    darum eine Anfrage pro Interpret (bei ~300 Interpreten dauert das etwa eine Minute).
+    """
+    result = {}
+    for n, aid in enumerate(artist_ids, 1):
+        try:
+            result[aid] = sp.artist(aid).get("genres") or []
+        except spotipy.SpotifyException as e:
+            print(f"  Interpret {aid} übersprungen: {e.http_status}")
+            result[aid] = []
+        if n % 50 == 0:
+            print(f"  {n} von {len(artist_ids)} Interpreten ...")
+    return result
 
 
 def find_my_playlist(sp, name):

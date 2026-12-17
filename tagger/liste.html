@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Songs taggen</title>
+<style>
+  :root { --bg:#121212; --card:#1c1c1c; --text:#f2f2f2; --muted:#9a9a9a; --green:#1ed760; --accent:#e8a0bf; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px -apple-system, BlinkMacSystemFont, sans-serif; }
+  header { position:sticky; top:0; z-index:2; background:#181818; padding:14px 20px; border-bottom:1px solid #2a2a2a; }
+  .bar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  h1 { font-size:20px; margin:0 12px 0 0; color:var(--accent); }
+  input[type=search], input[type=text], select {
+    background:#262626; color:var(--text); border:1px solid #3a3a3a; border-radius:8px; padding:8px 10px; font-size:14px; }
+  input[type=search] { width:240px; }
+  button { cursor:pointer; font-size:14px; }
+  .btn { background:#2c2c2c; color:var(--text); border:1px solid #444; border-radius:8px; padding:8px 12px; }
+  .save { background:var(--green); color:#000; border:0; font-weight:700; }
+  .save:disabled { opacity:.4; cursor:default; }
+  .stats { color:var(--muted); font-size:13px; margin-top:10px; display:flex; flex-wrap:wrap; gap:6px 14px; }
+  .stats b { color:var(--text); font-weight:600; }
+  main { padding:10px 20px 60px; }
+  .song { display:grid; grid-template-columns: 28px minmax(220px, 340px) 1fr; gap:12px; align-items:center;
+          padding:8px 10px; border-radius:10px; }
+  .song:nth-child(odd) { background:var(--card); }
+  .song.untagged .title::before { content:"● "; color:var(--accent); }
+  .play { color:var(--muted); text-decoration:none; font-size:16px; text-align:center; }
+  .play:hover { color:var(--green); }
+  .title { font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .artist { color:var(--muted); font-size:13px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; }
+  .chip { background:transparent; color:#bbb; border:1px solid #444; border-radius:999px; padding:4px 10px; font-size:13px; }
+  .chip.on { background:var(--green); border-color:var(--green); color:#000; font-weight:600; }
+  .msg { margin-left:auto; color:var(--muted); font-size:13px; }
+  .msg.err { color:#f15e6c; }
+  .empty { color:var(--muted); padding:40px; text-align:center; }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <h1>Songs taggen</h1>
+    <input type="search" id="search" placeholder="Suchen (Titel oder Interpret)">
+    <select id="show">
+      <option value="all">Alle Songs</option>
+      <option value="untagged">Nur ohne Kreuz</option>
+    </select>
+    <input type="text" id="newCat" placeholder="Neue Kategorie" size="14">
+    <button class="btn" id="addCat">+ Hinzufügen</button>
+    <button class="btn save" id="save" disabled>Speichern (⌘S)</button>
+    <span class="msg" id="msg"></span>
+  </div>
+  <div class="stats" id="stats"></div>
+</header>
+<main id="list"></main>
+
+<script>
+let data = { categories: [], songs: [] };
+let dirty = false;
+const $ = (id) => document.getElementById(id);
+
+function setDirty(v) {
+  dirty = v;
+  $("save").disabled = !v;
+  if (v) msg("Ungespeicherte Änderungen");
+}
+function msg(text, err = false) { $("msg").textContent = text; $("msg").className = "msg" + (err ? " err" : ""); }
+
+function trackUrl(uri) { return "https://open.spotify.com/track/" + uri.split(":").pop(); }
+
+function renderStats() {
+  const untagged = data.songs.filter((s) => !s.tags.length).length;
+  const parts = [`<span><b>${data.songs.length}</b> Songs</span>`, `<span><b>${untagged}</b> ohne Kreuz</span>`];
+  for (const c of data.categories) {
+    const n = data.songs.filter((s) => s.tags.includes(c)).length;
+    parts.push(`<span>${c}: <b>${n}</b></span>`);
+  }
+  $("stats").innerHTML = parts.join("");
+  // Kategorie-Filter im Dropdown aktuell halten
+  const sel = $("show"), cur = sel.value;
+  sel.innerHTML = '<option value="all">Alle Songs</option><option value="untagged">Nur ohne Kreuz</option>' +
+    data.categories.map((c) => `<option value="in:${c}">Nur in ${c}</option><option value="out:${c}">Nicht in ${c}</option>`).join("");
+  sel.value = [...sel.options].some((o) => o.value === cur) ? cur : "all";
+}
+
+function visibleSongs() {
+  const q = $("search").value.trim().toLowerCase();
+  const show = $("show").value;
+  return data.songs.filter((s) => {
+    if (q && !(s.title + " " + s.artist).toLowerCase().includes(q)) return false;
+    if (show === "untagged") return !s.tags.length;
+    if (show.startsWith("in:")) return s.tags.includes(show.slice(3));
+    if (show.startsWith("out:")) return !s.tags.includes(show.slice(4));
+    return true;
+  });
+}
+
+function render() {
+  renderStats();
+  const list = $("list");
+  const songs = visibleSongs();
+  if (!songs.length) { list.innerHTML = '<p class="empty">Keine Songs gefunden.</p>'; return; }
+  list.innerHTML = "";
+  for (const s of songs) {
+    const row = document.createElement("div");
+    row.className = "song" + (s.tags.length ? "" : " untagged");
+    row.innerHTML = `<a class="play" href="${trackUrl(s.uri)}" target="_blank" title="In Spotify anhören">▶</a>
+      <div><div class="title"></div><div class="artist"></div></div><div class="chips"></div>`;
+    row.querySelector(".title").textContent = s.title;
+    row.querySelector(".artist").textContent = s.artist;
+    const chips = row.querySelector(".chips");
+    for (const c of data.categories) {
+      const b = document.createElement("button");
+      b.className = "chip" + (s.tags.includes(c) ? " on" : "");
+      b.textContent = c;
+      b.onclick = () => {
+        s.tags = s.tags.includes(c) ? s.tags.filter((t) => t !== c) : [...s.tags, c];
+        b.classList.toggle("on");
+        row.classList.toggle("untagged", !s.tags.length);
+        setDirty(true);
+        renderStats();
+      };
+      chips.appendChild(b);
+    }
+    list.appendChild(row);
+  }
+}
+
+async function load() {
+  const res = await fetch("/api/data");
+  data = await res.json();
+  render();
+  if (!data.categories.length) msg("Noch keine Kategorien: oben eine hinzufügen.");
+}
+
+async function save() {
+  if (!dirty) return;
+  const res = await fetch("/api/save", { method: "POST", body: JSON.stringify(data) });
+  if (res.ok) { setDirty(false); msg("Gespeichert ✓ (tags.csv)"); }
+  else msg("Fehler: " + (await res.json()).error, true);
+}
+
+$("addCat").onclick = () => {
+  const name = $("newCat").value.trim();
+  if (!name) return;
+  if (data.categories.includes(name)) return msg("Gibt es schon.", true);
+  if (/[;,"]/.test(name)) return msg("Bitte ohne ; , oder \" im Namen.", true);
+  data.categories.push(name);
+  $("newCat").value = "";
+  setDirty(true);
+  render();
+};
+$("newCat").addEventListener("keydown", (e) => { if (e.key === "Enter") $("addCat").click(); });
+$("search").addEventListener("input", render);
+$("show").addEventListener("change", render);
+$("save").onclick = save;
+document.addEventListener("keydown", (e) => {
+  if ((e.metaKey || e.ctrlKey) && e.key === "s") { e.preventDefault(); save(); }
+});
+window.addEventListener("beforeunload", (e) => { if (dirty) { e.preventDefault(); e.returnValue = ""; } });
+
+load();
+</script>
+</body>
+</html>

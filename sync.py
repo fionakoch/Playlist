@@ -5,6 +5,7 @@ Hauptprogramm. Aufruf im Terminal (im Projektordner, mit aktivierter Umgebung):
     python sync.py export       Songs aus der Master-Playlist in tags.csv übernehmen
     python sync.py sync         Pro Kategorie eine Unter-Playlist erstellen/aktualisieren
     python sync.py web          Daten für die Web-App erzeugen (web/songs.json)
+    python sync.py genres       Spotify-Genres als Hinweis fürs Tagging-Tool holen (genres.json)
     python sync.py mix ...      Einen gefilterten Mix als Playlist erstellen (zum Testen)
 
 Beispiele für mix:
@@ -28,6 +29,7 @@ import webdata
 
 TAGS_FILE = "tags.csv"
 STATE_FILE = "playlists.json"      # merkt sich, welche Kategorie welche Playlist-ID hat
+GENRES_FILE = "genres.json"        # optionaler Genre-Hinweis fürs Tagging-Tool
 WEB_DATA_FILE = os.path.join("web", "songs.json")
 WEB_CONFIG_FILE = os.path.join("web", "config.js")
 MIX_NAME = "Mix"
@@ -187,6 +189,27 @@ def cmd_mix(args, settings):
     print(f"Playlist '{name}' aktualisiert: https://open.spotify.com/playlist/{pid}")
 
 
+def cmd_genres(args, settings):
+    """
+    Schreibt genres.json: pro Song die Spotify-Genres seiner Interpreten.
+    Das Tagging-Tool zeigt sie als kleinen Hinweis an. Rein optional.
+    """
+    sp = spc.connect(settings)
+    print("Lese Master-Playlist ...")
+    master = spc.read_playlist_songs(sp, settings["master"])
+    artist_ids = list(dict.fromkeys(a for s in master for a in s["artist_ids"]))
+    print(f"Hole Genres für {len(artist_ids)} Interpreten ...")
+    by_artist = spc.artist_genres(sp, artist_ids)
+    genres = {}
+    for s in master:
+        merged = [g for a in s["artist_ids"] for g in by_artist.get(a, [])]
+        genres[s["uri"]] = list(dict.fromkeys(merged))[:6]
+    with open(GENRES_FILE, "w", encoding="utf-8") as f:
+        json.dump(genres, f, ensure_ascii=False, indent=1)
+    with_genre = sum(1 for g in genres.values() if g)
+    print(f"{GENRES_FILE} gespeichert: {with_genre} von {len(genres)} Songs haben ein Genre.")
+
+
 def cmd_web(args, settings):
     """
     Schreibt web/songs.json: alle Songs mit ihren Kategorien und die Links
@@ -240,13 +263,14 @@ def main():
     p.add_argument("--probe", action="store_true", help="nur anzeigen, nichts ändern")
 
     sub.add_parser("web", help="Daten für die Web-App erzeugen")
+    sub.add_parser("genres", help="Spotify-Genres fürs Tagging-Tool holen")
 
     args = parser.parse_args()
     # Immer im Projektordner arbeiten, egal von wo aus das Skript gestartet wird
     os.chdir(os.path.dirname(os.path.abspath(__file__)))
     settings = spc.load_settings()
     commands = {"check": cmd_check, "export": cmd_export, "sync": cmd_sync,
-                "mix": cmd_mix, "web": cmd_web}
+                "mix": cmd_mix, "web": cmd_web, "genres": cmd_genres}
     commands[args.befehl](args, settings)
 
 

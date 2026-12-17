@@ -51,7 +51,8 @@ cp config.example.env .env      # danach .env mit deinen Werten ausfüllen
 ```bash
 python sync.py check                       # Login testen
 python sync.py export                      # neue Songs in tags.csv übernehmen
-python tagger.py                           # Kreuze setzen im Browser (oder tags.csv in Excel)
+python sync.py genres                      # optional: Spotify-Genres als Hinweis fürs Taggen
+python tagger.py                           # Kategorien setzen im Browser (oder tags.csv in Excel)
 python sync.py sync --probe                # zeigt nur an, was passieren würde
 python sync.py sync                        # Unter-Playlists erstellen
 python sync.py mix --ohne "Hip-Hop ausser Kanye" --ohne Reggae --probe
@@ -59,9 +60,22 @@ python sync.py web                         # Daten für die Web-App (macht sync 
 ```
 
 ### Tagging-Tool
-`python tagger.py` öffnet eine lokale Seite mit allen Songs. Pro Song Kategorien antippen,
-neue Kategorien oben hinzufügen, mit ⌘S speichern. Filter "Nur ohne Kreuz" zeigt, was noch fehlt,
-▶ spielt den Song in Spotify an. Vor jedem Speichern wird `tags.csv.bak` angelegt.
+`python tagger.py` zeigt einen Song nach dem anderen, in der Reihenfolge der Master-Playlist,
+mit eingebettetem Spotify-Player. Jede Kategorie hat eine Taste:
+
+| Taste | Aktion |
+|---|---|
+| `1`–`9`, `0`, `q` `w` `e` `r` `t` `z` | Kategorie an/aus (beliebig viele pro Song) |
+| `Enter` / `→` | fertig, nächster Song |
+| `←` | zurück |
+| `-` | Kategorien vom vorherigen Song übernehmen |
+| `Leertaste` / `↑` | Play/Pause / 30 s vorspulen |
+
+Jeder Tastendruck wird sofort in `tags.csv` gespeichert, der Fortschritt in
+`tagger_progress.json`. Beim nächsten Start geht es beim ersten offenen Song weiter.
+Die Kategorien (und damit die Tasten) stehen in `kategorien.txt`; fehlende Spalten
+ergänzt das Tool beim Start. Unter `/liste` gibt es alle Songs als Liste zum Suchen
+und Korrigieren. Beim Start wird `tags.csv.bak` angelegt.
 
 ### Tabelle `tags.csv`
 | uri | Titel | Interpret | Dinner | Reggae | Hip-Hop | Kanye |
