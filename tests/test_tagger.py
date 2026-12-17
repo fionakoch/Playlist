@@ -25,9 +25,9 @@ class TestTagger(unittest.TestCase):
 
     def test_kategorien_datei_hat_16_ohne_verbotene_zeichen(self):
         cats = tagger.read_category_file()
-        self.assertEqual(len(cats), 17)
+        self.assertEqual(len(cats), 18)
         self.assertIn("🐐", cats)
-        self.assertEqual(len(set(cats)), 17)
+        self.assertEqual(len(set(cats)), 18)
         tagger.ensure_categories([], cats)  # wirft keinen Fehler
 
     def test_fehlende_kategorien_werden_angehaengt(self):
