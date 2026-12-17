@@ -121,3 +121,17 @@ Nach 32 Songs: "chill" heisst neu "r&b", dazu kommt "hässig". Umbenannt direkt 
 `tags.csv` (Spalte und Kreuze), während das Tool lief, vorher Kopie
 `tags.vor-umbenennen.csv`. Das Tool liest die Datei bei jedem Speichern neu, also reichte
 ein Neuladen der Seite. Für weitere Kategorien gibt es jetzt die Tasten `u i o p`. Kurz danach kam noch "feel-good" dazu (Taste `i`).
+
+### Review und Update-Ablauf
+Nach dem Taggen (549 Songs, 18 Kategorien) eine Durchsicht: Lo & Leduc zu "schwizer lieder",
+Kanye-Features mit 🐐 ergänzt, "dinner party" geschärft (Faustregel: passt es bei halber
+Lautstärke, während man redet?).
+
+Damit Änderungen später einfach sind, gibt es jetzt **einen Befehl: `python sync.py update`**
+(export mit Aufräumen, sync, Web-Daten). Zum Veröffentlichen reicht es, `web/songs.json` auf
+der GitHub-Upload-Seite hineinzuziehen; GitHub Actions stellt die App dann neu bereit.
+Kein git auf dem Mac nötig.
+
+**Überraschung schützen:** Die Playlists bleiben bis zur Übergabe privat. `sync` setzt Name
+und öffentlich/privat bei jedem Lauf neu, also reicht am Tag X `PLAYLISTS_PUBLIC=true` und
+ein `update`.

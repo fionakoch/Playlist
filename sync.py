@@ -5,6 +5,8 @@ Hauptprogramm. Aufruf im Terminal (im Projektordner, mit aktivierter Umgebung):
     python sync.py export       Songs aus der Master-Playlist in tags.csv übernehmen
     python sync.py sync         Pro Kategorie eine Unter-Playlist erstellen/aktualisieren
     python sync.py web          Daten für die Web-App erzeugen (web/songs.json)
+    python sync.py update       Alles in einem: export --aufraeumen, sync, Web-Daten,
+                                danach web/songs.json auf GitHub hochladen
     python sync.py genres       Spotify-Genres als Hinweis fürs Tagging-Tool holen (genres.json)
     python sync.py mix ...      Einen gefilterten Mix als Playlist erstellen (zum Testen)
 
@@ -19,7 +21,9 @@ ohne etwas bei Spotify zu ändern.
 import argparse
 import json
 import os
+import subprocess
 import sys
+import webbrowser
 from datetime import date
 
 import filters
@@ -158,7 +162,10 @@ def cmd_sync(args, settings):
             continue
         pid = get_or_create_playlist(sp, state, cat, name, settings, args.probe)
         spc.set_playlist_songs(sp, pid, uris)
-        sp.playlist_change_details(pid, description=f"{cat} · {len(uris)} Songs · "
+        # Name und öffentlich/privat jedes Mal setzen: so wirken Änderungen an
+        # PLAYLIST_PREFIX oder PLAYLISTS_PUBLIC in .env auch auf bestehende Playlists.
+        sp.playlist_change_details(pid, name=name, public=settings["public"],
+                                   description=f"{cat} · {len(uris)} Songs · "
                                    f"aktualisiert am {date.today():%d.%m.%Y}")
         save_state(state)  # nach jeder Playlist speichern, falls etwas schiefgeht
 
@@ -194,6 +201,29 @@ def cmd_mix(args, settings):
     spc.set_playlist_songs(sp, pid, [s["uri"] for s in result])
     save_state(state)
     print(f"Playlist '{name}' aktualisiert: https://open.spotify.com/playlist/{pid}")
+
+
+GITHUB_UPLOAD = "https://github.com/{repo}/upload/main/web"
+
+
+def cmd_update(args, settings):
+    """
+    Der normale Weg nach jeder Änderung (Songs in Spotify oder Kategorien im Tagging-Tool):
+    1. Master-Playlist neu einlesen, gelöschte Songs entfernen
+    2. Unter-Playlists aktualisieren und web/songs.json schreiben
+    3. GitHub-Upload-Seite und den Ordner mit songs.json öffnen
+    """
+    print("== 1/3 Master-Playlist einlesen")
+    cmd_export(argparse.Namespace(kategorien=None, aufraeumen=True), settings)
+    print("\n== 2/3 Unter-Playlists und Web-Daten")
+    cmd_sync(argparse.Namespace(probe=False), settings)
+    print("\n== 3/3 Web-App aktualisieren")
+    url = GITHUB_UPLOAD.format(repo=os.getenv("GITHUB_REPO", "yakoch16/Spotify-playlist"))
+    print(f"Ziehe die Datei web/songs.json auf diese Seite und klicke 'Commit changes':\n  {url}")
+    print("Nach etwa einer Minute ist die App auf dem Handy aktuell.")
+    webbrowser.open(url)
+    if sys.platform == "darwin":
+        subprocess.run(["open", "-R", WEB_DATA_FILE])  # zeigt songs.json im Finder
 
 
 def cmd_genres(args, settings):
@@ -273,13 +303,14 @@ def main():
 
     sub.add_parser("web", help="Daten für die Web-App erzeugen")
     sub.add_parser("genres", help="Spotify-Genres fürs Tagging-Tool holen")
+    sub.add_parser("update", help="export + sync + Web-Daten, danach songs.json hochladen")
 
     args = parser.parse_args()
     # Immer im Projektordner arbeiten, egal von wo aus das Skript gestartet wird
     os.chdir(os.path.dirname(os.path.abspath(__file__)))
     settings = spc.load_settings()
     commands = {"check": cmd_check, "export": cmd_export, "sync": cmd_sync,
-                "mix": cmd_mix, "web": cmd_web, "genres": cmd_genres}
+                "mix": cmd_mix, "web": cmd_web, "genres": cmd_genres, "update": cmd_update}
     commands[args.befehl](args, settings)
 
 

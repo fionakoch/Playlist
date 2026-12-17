@@ -59,6 +59,27 @@ python sync.py mix --ohne "Hip-Hop ausser Kanye" --ohne Reggae --probe
 python sync.py web                         # Daten für die Web-App (macht sync auch automatisch)
 ```
 
+### Änderungen später (Songs oder Kategorien)
+1. Songs in Spotify zur Master-Playlist hinzufügen oder entfernen, Reihenfolge ändern: alles erlaubt.
+   Kategorien hängen an der Spotify-ID des Songs, nicht an der Position.
+2. Optional `python tagger.py`: neue Songs taggen (es geht beim ersten offenen Song weiter)
+   oder alte korrigieren (`/liste`). Neue Kategorie = neue Zeile in `kategorien.txt`.
+3. `python sync.py update`: liest die Master-Playlist, entfernt gelöschte Songs,
+   aktualisiert alle Unter-Playlists und schreibt `web/songs.json`. Danach öffnet sich
+   die GitHub-Upload-Seite: `web/songs.json` hineinziehen, "Commit changes". Nach etwa
+   einer Minute ist die App aktuell.
+
+`PLAYLIST_PREFIX` und `PLAYLISTS_PUBLIC` in `.env` wirken beim nächsten `update` auch auf
+bestehende Playlists (Name und öffentlich/privat werden jedes Mal gesetzt).
+
+### Übergabe-Checkliste
+- [ ] In `.env` `PLAYLISTS_PUBLIC=true`, dann `python sync.py update` (private Playlists
+      kann sie per Link nicht öffnen). Master-Playlist in Spotify ebenfalls öffentlich machen.
+- [ ] Ihre Spotify-E-Mail im Developer Dashboard unter User Management eintragen
+      (nur nötig für "Eigener Mix").
+- [ ] Auf ihrem Handy https://yakoch16.github.io/Spotify-playlist/ öffnen,
+      "Zum Home-Bildschirm" hinzufügen.
+
 ### Tagging-Tool
 `python tagger.py` zeigt einen Song nach dem anderen, in der Reihenfolge der Master-Playlist,
 mit eingebettetem Spotify-Player. Jede Kategorie hat eine Taste:
