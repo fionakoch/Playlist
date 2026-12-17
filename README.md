@@ -65,7 +65,7 @@ mit eingebettetem Spotify-Player. Jede Kategorie hat eine Taste:
 
 | Taste | Aktion |
 |---|---|
-| `1`–`9`, `0`, `q` `w` `e` `r` `t` `z` | Kategorie an/aus (beliebig viele pro Song) |
+| `1`–`9`, `0`, `q` … `p` | Kategorie an/aus (beliebig viele pro Song) |
 | `Enter` / `→` | fertig, nächster Song |
 | `←` | zurück |
 | `-` | Kategorien vom vorherigen Song übernehmen |

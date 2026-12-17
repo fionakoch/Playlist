@@ -115,3 +115,9 @@ So bleiben die Hände auf der Tastatur. Die Liste gibt es weiter unter `/liste`.
 ### Tests
 Neue Tests für das Tagging-Tool (`tests/test_tagger.py`), ausserdem mit 560 Testsongs
 im Browser durchgespielt.
+
+### Umbenennen mitten im Taggen
+Nach 32 Songs: "chill" heisst neu "r&b", dazu kommt "hässig". Umbenannt direkt in
+`tags.csv` (Spalte und Kreuze), während das Tool lief, vorher Kopie
+`tags.vor-umbenennen.csv`. Das Tool liest die Datei bei jedem Speichern neu, also reichte
+ein Neuladen der Seite. Für die 17. Kategorie gibt es jetzt die Tasten `u i o p`.
