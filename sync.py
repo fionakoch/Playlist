@@ -125,12 +125,19 @@ def cmd_export(args, settings):
     print("Lese Master-Playlist ...")
     master = spc.read_playlist_songs(sp, settings["master"])
     merged, new_count, orphans = tags.merge_with_master(categories, tagged, master)
+    if args.aufraeumen and orphans:
+        merged = merged[:len(merged) - len(orphans)]
+        print(f"{len(orphans)} Songs entfernt, die nicht mehr in der Master-Playlist sind:")
+        for s in orphans:
+            print(f"  - {s['title']} – {s['artist']}")
+        orphans = []
     tags.write_tags(TAGS_FILE, categories, merged)
 
     print(f"{TAGS_FILE} gespeichert: {len(master)} Songs, davon {new_count} neu.")
     if orphans:
         print(f"{len(orphans)} Songs stehen noch in der Tabelle, sind aber nicht mehr in der "
-              "Master-Playlist (am Ende der Tabelle, du kannst sie dort löschen):")
+              "Master-Playlist (am Ende der Tabelle). Entfernen mit "
+              "'python sync.py export --aufraeumen':")
         for s in orphans:
             print(f"  - {s['title']} – {s['artist']}")
     untagged = sum(1 for s in merged if not s["tags"])
@@ -253,6 +260,8 @@ def main():
 
     p = sub.add_parser("export", help="Master-Playlist in tags.csv übernehmen")
     p.add_argument("--kategorien", help='Neue Kategorie-Spalten, z.B. "Dinner,Reggae"')
+    p.add_argument("--aufraeumen", action="store_true",
+                   help="Songs, die nicht mehr in der Master-Playlist sind, aus tags.csv entfernen")
 
     p = sub.add_parser("sync", help="Unter-Playlists erstellen/aktualisieren")
     p.add_argument("--probe", action="store_true", help="nur anzeigen, nichts ändern")

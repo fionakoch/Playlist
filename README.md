@@ -50,7 +50,7 @@ cp config.example.env .env      # danach .env mit deinen Werten ausfüllen
 ### 3. Benutzen
 ```bash
 python sync.py check                       # Login testen
-python sync.py export                      # neue Songs in tags.csv übernehmen
+python sync.py export                      # neue Songs in tags.csv übernehmen (--aufraeumen: gelöschte entfernen)
 python sync.py genres                      # optional: Spotify-Genres als Hinweis fürs Taggen
 python tagger.py                           # Kategorien setzen im Browser (oder tags.csv in Excel)
 python sync.py sync --probe                # zeigt nur an, was passieren würde
