@@ -110,3 +110,44 @@ def merge_with_master(categories, tagged_songs, master_songs):
 
     orphans = [s for s in tagged_songs if s["uri"] not in master_uris]
     return merged + orphans, new_count, orphans
+
+
+def apply_playlist_edits(songs, category, snapshot, current):
+    """
+    Übernimmt Änderungen, die jemand direkt in einer Unter-Playlist gemacht hat
+    (in Spotify oder in der App), in die Tabelle.
+
+    snapshot = Song-URIs der Playlist nach dem letzten Sync
+    current  = Songs, die jetzt in der Playlist sind ({"uri", "title", "artist"})
+
+    - Neu in der Playlist  -> Song bekommt die Kategorie
+    - Aus der Playlist weg -> Song verliert die Kategorie
+    Kreuze, die seit dem letzten Sync in der Tabelle geändert wurden, bleiben erhalten,
+    weil nur die Unterschiede zwischen snapshot und current angewendet werden.
+
+    Gibt zurück: (hinzugefügt, entfernt, neue_songs). neue_songs sind Songs, die noch
+    gar nicht in der Tabelle stehen; sie werden mit dieser Kategorie angehängt.
+    """
+    before = set(snapshot)
+    now = {s["uri"] for s in current}
+    by_uri = {s["uri"]: s for s in songs}
+    added = removed = 0
+    new_songs = []
+    for s in current:
+        if s["uri"] in before:
+            continue
+        if s["uri"] in by_uri:
+            if category not in by_uri[s["uri"]]["tags"]:
+                by_uri[s["uri"]]["tags"].add(category)
+                added += 1
+        else:
+            song = {"uri": s["uri"], "title": s["title"], "artist": s["artist"], "tags": {category}}
+            songs.append(song)
+            by_uri[s["uri"]] = song
+            new_songs.append(song)
+            added += 1
+    for uri in before - now:
+        if uri in by_uri and category in by_uri[uri]["tags"]:
+            by_uri[uri]["tags"].discard(category)
+            removed += 1
+    return added, removed, new_songs

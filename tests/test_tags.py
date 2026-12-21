@@ -46,6 +46,24 @@ class TestTags(unittest.TestCase):
         self.assertEqual(new_count, 1)
         self.assertEqual([s["uri"] for s in orphans], ["weg"])
 
+    def test_playlist_aenderungen_uebernehmen(self):
+        songs = [
+            {"uri": "a", "title": "A", "artist": "X", "tags": {"r&b"}},
+            {"uri": "b", "title": "B", "artist": "Y", "tags": {"r&b"}},
+            {"uri": "c", "title": "C", "artist": "Z", "tags": set()},
+            # seit dem letzten Sync im Tagging-Tool hinzugefügt, darf nicht verschwinden:
+            {"uri": "d", "title": "D", "artist": "W", "tags": {"r&b"}},
+        ]
+        snapshot = ["a", "b"]
+        current = [{"uri": "a", "title": "A", "artist": "X"},       # bleibt
+                   {"uri": "c", "title": "C", "artist": "Z"},       # in Spotify hinzugefügt
+                   {"uri": "neu", "title": "Neu", "artist": "N"}]   # ganz neuer Song
+        added, removed, new = tags.apply_playlist_edits(songs, "r&b", snapshot, current)
+        self.assertEqual((added, removed), (2, 1))
+        by = {s["uri"]: s["tags"] for s in songs}
+        self.assertEqual(by, {"a": {"r&b"}, "b": set(), "c": {"r&b"}, "d": {"r&b"}, "neu": {"r&b"}})
+        self.assertEqual([s["uri"] for s in new], ["neu"])
+
 
 if __name__ == "__main__":
     unittest.main()

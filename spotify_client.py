@@ -49,6 +49,8 @@ def load_settings():
         "master": os.getenv("MASTER_PLAYLIST"),
         "prefix": os.getenv("PLAYLIST_PREFIX", ""),
         "public": os.getenv("PLAYLISTS_PUBLIC", "true").strip().lower() == "true",
+        # Gemeinsame Playlists: beide können Songs hinzufügen/entfernen (immer privat)
+        "shared": os.getenv("PLAYLISTS_SHARED", "true").strip().lower() == "true",
         "redirect_uri": os.getenv("SPOTIPY_REDIRECT_URI", "http://127.0.0.1:8888/callback"),
     }
 
@@ -144,6 +146,12 @@ def playlist_exists(sp, playlist_id):
         return True
     except spotipy.SpotifyException:
         return False
+
+
+def add_songs(sp, playlist, uris):
+    """Hängt Songs hinten an eine Playlist an (in 100er-Paketen)."""
+    for start in range(0, len(uris), CHUNK):
+        sp.playlist_add_items(playlist, uris[start:start + CHUNK])
 
 
 def set_playlist_songs(sp, playlist_id, uris):

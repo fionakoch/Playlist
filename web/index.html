@@ -33,13 +33,38 @@
       </div>
       <input type="search" id="listSearch" placeholder="Song oder Interpret suchen">
     </div>
-    <p class="muted small">Tippe auf einen Song zum Abspielen, auf ＋ für die Warteschlange.</p>
+    <p class="muted small">Tippe auf einen Song zum Abspielen. ♡ Favorit · ⋯ in Playlists · ＋ Warteschlange</p>
     <ol id="songs" class="songs"></ol>
   </section>
+
+  <!-- Suche -->
+  <section id="searchView" hidden>
+    <div class="listhead">
+      <button id="searchBack" class="link back">← Zurück</button>
+      <input type="search" id="searchInput" placeholder="Song oder Interpret" autocomplete="off">
+    </div>
+    <h3 id="localHead" class="muted small" hidden>In deiner Playlist</h3>
+    <ol id="localResults" class="songs"></ol>
+    <h3 id="spotifyHead" class="muted small" hidden>In ganz Spotify</h3>
+    <button id="searchLogin" class="chip wide" hidden>Mit Spotify anmelden, um überall zu suchen</button>
+    <ol id="spotifyResults" class="songs"></ol>
+    <button id="searchMore" class="chip wide" hidden>Mehr laden</button>
+  </section>
+
+  <!-- Song zu Playlists hinzufügen / daraus entfernen -->
+  <div id="sheet" class="sheet" hidden>
+    <div class="sheetbox">
+      <p class="muted small">In welchen Playlists?</p>
+      <h3 id="sheetTitle"></h3>
+      <div id="sheetChips" class="chips"></div>
+      <button id="sheetClose" class="primary">Fertig</button>
+    </div>
+  </div>
 
   <div id="toast" class="toast" hidden></div>
 
   <main id="home">
+    <button id="openSearch" class="searchbar">🔍 Song suchen</button>
     <section>
       <h2>Playlists</h2>
       <div id="playlists" class="grid"></div>
@@ -54,11 +79,11 @@
 
       <label class="row"><input type="checkbox" id="shuffle"> Zufällige Reihenfolge</label>
 
-      <p id="favHint" class="muted small" hidden>Deine Favoriten:</p>
+      <p id="favHint" class="muted small" hidden>Gespeicherte Mixe:</p>
       <div id="favorites" class="chips"></div>
       <div class="row">
         <input type="text" id="favName" placeholder="Name für diesen Mix" maxlength="30">
-        <button id="favSave" class="chip">Als Favorit merken</button>
+        <button id="favSave" class="chip">Mix merken</button>
       </div>
 
       <button id="play" class="primary">Mix in Spotify öffnen</button>

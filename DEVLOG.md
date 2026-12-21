@@ -163,3 +163,24 @@ Spotify-App beim Song, danach reicht nochmals tippen.
 Abspielen braucht zwei zusätzliche Berechtigungen (`user-modify-playback-state`,
 `user-read-playback-state`). Die App merkt sich die gewährten Rechte und verlangt einen
 neuen Login, wenn eines fehlt, statt mit einem unverständlichen Fehler abzubrechen.
+
+### Favoriten, Suche, Playlists bearbeiten
+- **Favoriten**: ♡ bei jedem Song. Gespeichert als private Playlist im Account der angemeldeten
+  Person, darum auch auf einem neuen Handy wieder da (die App sucht sie per Name).
+- **Suche**: zuerst lokal in den eigenen Songs, dann `GET /search`. Seit Februar 2026 gibt
+  Spotify höchstens 10 Treffer pro Anfrage zurück, darum "Mehr laden".
+- **Bearbeiten**: ⋯ bei jedem Song öffnet die Liste der Kategorien zum An- und Abwählen.
+
+### Entscheid: gemeinsame Playlists statt Playlists in ihrem Account
+Yannick wollte, dass beide bearbeiten können und der andere es sieht. Spotify erlaubt
+Änderungen nur Besitzer und Mitwirkenden, und im Development Mode liefert die API die
+Songs einer Playlist nur dem Besitzer. Lösung: Die Playlists bleiben in Yannicks Account,
+werden aber "collaborative"; sie wird einmal per Link als Mitwirkende eingeladen.
+
+### Herausforderung: Sync darf Änderungen nicht überschreiben
+Bisher hat `sync` jede Playlist komplett aus `tags.csv` neu geschrieben. Jetzt merkt sich
+`playlists.json` nach jedem Sync den Inhalt jeder Playlist (Snapshot). Beim nächsten Sync
+werden zuerst die Unterschiede Snapshot → Spotify als Kreuze in die Tabelle übernommen
+(Drei-Wege-Abgleich: Änderungen im Tagging-Tool und in Spotify bleiben beide erhalten).
+Die App merkt sich eigene Änderungen bis zum nächsten Update selbst, damit die Listen
+sofort stimmen.

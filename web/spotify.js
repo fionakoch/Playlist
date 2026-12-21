@@ -168,3 +168,70 @@ export function play(uris) {
 export function addToQueue(uri) {
   return withDevice((q) => api(`/me/player/queue?uri=${encodeURIComponent(uri)}${q ? "&" + q : ""}`, "POST"));
 }
+
+// ---------- Playlists lesen und ändern (nur eigene Playlists) ----------
+
+const toSong = (t) => ({
+  uri: t.uri,
+  title: t.name,
+  artist: (t.artists || []).map((a) => a.name).join(", "),
+});
+
+export async function playlistSongs(id) {
+  const songs = [];
+  let path = `/playlists/${id}/items?limit=50`;
+  while (path) {
+    const page = await api(path);
+    for (const entry of page.items || []) {
+      const t = entry.item || entry.track; // neues Feld "item", altes "track"
+      if (t && t.type === "track" && t.uri) songs.push(toSong(t));
+    }
+    path = page.next ? page.next.replace(API, "") : null;
+  }
+  return songs;
+}
+
+export async function addSongs(id, uris) {
+  for (let i = 0; i < uris.length; i += 100) {
+    await api(`/playlists/${id}/items`, "POST", { uris: uris.slice(i, i + 100) });
+  }
+}
+
+export async function removeSongs(id, uris) {
+  for (let i = 0; i < uris.length; i += 100) {
+    await api(`/playlists/${id}/items`, "DELETE", { items: uris.slice(i, i + 100).map((uri) => ({ uri })) });
+  }
+}
+
+// Eigene Playlist mit diesem Namen finden (z.B. auf einem neuen Handy) oder neu anlegen.
+export async function ownPlaylist(storageKey, name, description) {
+  const saved = localStorage.getItem(storageKey);
+  if (saved) {
+    try {
+      await api(`/playlists/${saved}?fields=id`);
+      return saved;
+    } catch (e) {
+      if (e.status !== 404) throw e;
+    }
+  }
+  const me = await api("/me");
+  let path = "/me/playlists?limit=50";
+  while (path) {
+    const page = await api(path);
+    const found = (page.items || []).find((p) => p && p.name === name && p.owner && p.owner.id === me.id);
+    if (found) { localStorage.setItem(storageKey, found.id); return found.id; }
+    path = page.next ? page.next.replace(API, "") : null;
+  }
+  const pl = await api("/me/playlists", "POST", { name, public: false, description });
+  localStorage.setItem(storageKey, pl.id);
+  return pl.id;
+}
+
+// ---------- Suche in ganz Spotify ----------
+// Spotify gibt seit 2026 höchstens 10 Treffer pro Anfrage zurück, darum "Mehr laden" mit offset.
+export async function search(query, offset = 0) {
+  const params = new URLSearchParams({ q: query, type: "track", limit: "10", offset: String(offset) });
+  const data = await api(`/search?${params}`);
+  const tracks = data.tracks || { items: [], total: 0 };
+  return { songs: tracks.items.filter(Boolean).map(toSong), more: !!tracks.next };
+}

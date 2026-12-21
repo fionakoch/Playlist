@@ -31,6 +31,10 @@ Unter-Playlists auf Spotify          web/songs.json → Web-App (PWA)
   App als Liste öffnen und durchsuchen. Tippen spielt den Song (danach geht es in der Liste
   weiter), ＋ hängt ihn an die Spotify-Warteschlange. Braucht Spotify Premium und eine
   offene Spotify-App auf irgendeinem Gerät.
+- **Favoriten**: ♡ bei jedem Song, gespeichert als private Playlist "… Favoriten" im Account
+  der Person, die in der App angemeldet ist.
+- **Suche**: zuerst in der eigenen Sammlung, dann in ganz Spotify (10 Treffer pro Seite,
+  so viel erlaubt Spotify seit 2026).
 - **Tagging-Tool** (`tagger.py`): lokale Browser-Oberfläche zum Kreuze-Setzen.
 
 ## Setup
@@ -76,11 +80,19 @@ python sync.py web                         # Daten für die Web-App (macht sync 
 `PLAYLIST_PREFIX` und `PLAYLISTS_PUBLIC` in `.env` wirken beim nächsten `update` auch auf
 bestehende Playlists (Name und öffentlich/privat werden jedes Mal gesetzt).
 
+### Gemeinsame Playlists
+Die Unter-Playlists sind **gemeinsame Playlists** (Spotify: "collaborative", immer privat).
+Beide können Songs hinzufügen und entfernen, in Spotify oder in der App (⋯ bei jedem Song).
+`python sync.py update` holt diese Änderungen zuerst in `tags.csv` zurück und schreibt die
+Playlists erst danach neu. Ein Song, der dort neu dazukommt, landet auch in der Master-Playlist.
+Abschalten mit `PLAYLISTS_SHARED=false` in `.env`.
+
 ### Übergabe-Checkliste
-- [ ] In `.env` `PLAYLISTS_PUBLIC=true`, dann `python sync.py update` (private Playlists
-      kann sie per Link nicht öffnen). Master-Playlist in Spotify ebenfalls öffentlich machen.
 - [ ] Ihre Spotify-E-Mail im Developer Dashboard unter User Management eintragen
-      (nur nötig für "Eigener Mix").
+      (für Abspielen, Favoriten, Suche und Bearbeiten in der App).
+- [ ] In der Spotify-App bei jeder Unter-Playlist: ⋯ → "Mitwirkende einladen" → Link an sie.
+      Sie tippt jeden Link einmal an. (Spotify bietet dafür keine Schnittstelle.)
+- [ ] Master-Playlist ebenfalls gemeinsam machen oder öffentlich, damit "Alles" für sie aufgeht.
 - [ ] Auf ihrem Handy https://yakoch16.github.io/Spotify-playlist/ öffnen,
       "Zum Home-Bildschirm" hinzufügen.
 

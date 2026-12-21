@@ -79,6 +79,15 @@ button.back { padding: 8px 0; font-size: 16px; text-decoration: none; color: var
 .songs .play { flex: 1; min-width: 0; text-align: left; background: none; border: 0; color: var(--text); padding: 4px 0; }
 .songs .t { display: block; font-size: 16px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .songs .a { display: block; font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.songs .m {
+  flex: none; width: 32px; height: 40px; border: 0; background: transparent;
+  color: var(--muted); font-size: 22px; line-height: 1;
+}
+.songs .h {
+  flex: none; width: 36px; height: 40px; border: 0; background: transparent;
+  color: var(--muted); font-size: 22px; line-height: 1;
+}
+.songs .h.fav-on { color: var(--accent); }
 .songs .q {
   flex: none; width: 40px; height: 40px; border-radius: 50%; border: 1px solid #444;
   background: transparent; color: var(--text); font-size: 22px; line-height: 1;
@@ -87,8 +96,28 @@ button.back { padding: 8px 0; font-size: 16px; text-decoration: none; color: var
 .songs li.playing .t { color: var(--green); }
 .chip.wide { width: 100%; margin-top: 10px; padding: 12px; }
 .toast {
-  position: fixed; left: 16px; right: 16px; bottom: calc(20px + env(safe-area-inset-bottom)); z-index: 5;
+  position: fixed; left: 16px; right: 16px; top: calc(12px + env(safe-area-inset-top)); z-index: 5;
   background: #2a2a2a; color: var(--text); padding: 12px 16px; border-radius: 12px;
   box-shadow: 0 6px 20px rgba(0,0,0,.5); font-size: 15px;
 }
 .toast.error { background: #4a1f24; }
+
+.searchbar {
+  width: 100%; margin-top: 8px; text-align: left; background: var(--card); color: var(--muted);
+  border: 1px solid #333; border-radius: 999px; padding: 12px 16px; font-size: 16px;
+}
+#searchInput {
+  width: 100%; margin-top: 6px; background: var(--card); color: var(--text); border: 1px solid #444;
+  border-radius: 999px; padding: 12px 16px; font-size: 16px;
+}
+#searchView h3 { margin: 18px 0 4px; font-weight: 600; }
+.grid a.favs { background: linear-gradient(135deg, #8a2f55, #4a1f3a); }
+
+.sheet { position: fixed; inset: 0; z-index: 4; background: rgba(0,0,0,.55); display: flex; align-items: flex-end; }
+.sheet[hidden] { display: none; }
+.sheetbox {
+  width: 100%; max-height: 80vh; overflow: auto; background: #1b1b1b; border-radius: 18px 18px 0 0;
+  padding: 16px 16px calc(20px + env(safe-area-inset-bottom));
+}
+.sheetbox h3 { margin: 2px 0 14px; font-size: 18px; }
+.sheetbox .primary { margin-top: 18px; }

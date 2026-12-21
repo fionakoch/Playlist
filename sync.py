@@ -70,7 +70,7 @@ def get_or_create_playlist(sp, state, key, name, settings, probe):
         print(f"  (würde neue Playlist '{name}' erstellen)")
         return None
     print(f"  Neue Playlist erstellt: {name}")
-    new_id = spc.create_playlist(sp, name, settings["public"])
+    new_id = spc.create_playlist(sp, name, settings["public"] and not settings["shared"])
     state["playlists"][key] = new_id
     return new_id
 
@@ -149,10 +149,40 @@ def cmd_export(args, settings):
         print(f"{untagged} Songs haben noch kein Kreuz.")
 
 
+def pull_playlist_edits(sp, settings, state):
+    """
+    Holt Änderungen aus den Unter-Playlists zurück in tags.csv, bevor sie neu
+    geschrieben werden. So gehen Songs, die du oder sie in Spotify oder in der App
+    hinzugefügt oder entfernt haben, nicht verloren.
+    """
+    snapshots = state.get("snapshots", {})
+    categories, tagged = tags.read_tags(TAGS_FILE)
+    new_songs, changed = [], False
+    for cat in categories:
+        pid = state["playlists"].get(cat)
+        if not pid or cat not in snapshots or not spc.playlist_exists(sp, pid):
+            continue
+        current = spc.read_playlist_songs(sp, pid)
+        added, removed, new = tags.apply_playlist_edits(tagged, cat, snapshots[cat], current)
+        new_songs += [s for s in new if s not in new_songs]
+        if added or removed:
+            changed = True
+            print(f"  {cat}: {added} hinzugefügt, {removed} entfernt (in Spotify geändert)")
+    if new_songs:
+        print(f"  {len(new_songs)} neue Songs kommen auch in die Master-Playlist:")
+        for s in new_songs:
+            print(f"    + {s['title']} – {s['artist']}")
+        spc.add_songs(sp, settings["master"], [s["uri"] for s in new_songs])
+    if changed:
+        tags.write_tags(TAGS_FILE, categories, tagged)
+
+
 def cmd_sync(args, settings):
     sp = spc.connect(settings)
-    categories, songs = load_tagged_songs_in_master_order(sp, settings)
     state = load_state()
+    if not args.probe:
+        pull_playlist_edits(sp, settings, state)
+    categories, songs = load_tagged_songs_in_master_order(sp, settings)
 
     for cat in categories:
         uris = [s["uri"] for s in songs if cat in s["tags"]]
@@ -162,9 +192,13 @@ def cmd_sync(args, settings):
             continue
         pid = get_or_create_playlist(sp, state, cat, name, settings, args.probe)
         spc.set_playlist_songs(sp, pid, uris)
-        # Name und öffentlich/privat jedes Mal setzen: so wirken Änderungen an
-        # PLAYLIST_PREFIX oder PLAYLISTS_PUBLIC in .env auch auf bestehende Playlists.
-        sp.playlist_change_details(pid, name=name, public=settings["public"],
+        state.setdefault("snapshots", {})[cat] = uris  # Stand merken für pull_playlist_edits
+        # Name und Freigabe jedes Mal setzen: so wirken Änderungen an PLAYLIST_PREFIX,
+        # PLAYLISTS_SHARED oder PLAYLISTS_PUBLIC in .env auch auf bestehende Playlists.
+        # Gemeinsame ("collaborative") Playlists sind bei Spotify immer privat.
+        sp.playlist_change_details(pid, name=name,
+                                   public=False if settings["shared"] else settings["public"],
+                                   collaborative=settings["shared"],
                                    description=f"{cat} · {len(uris)} Songs · "
                                    f"aktualisiert am {date.today():%d.%m.%Y}")
         save_state(state)  # nach jeder Playlist speichern, falls etwas schiefgeht
