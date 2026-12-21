@@ -27,13 +27,15 @@
       <button id="back" class="link back">← Zurück</button>
       <h2 id="listTitle"></h2>
       <p id="listCount" class="muted small"></p>
-      <div class="row tight">
-        <button id="listShuffle" class="chip">🔀 Zufällig abspielen</button>
-        <button id="listOpen" class="chip">In Spotify öffnen</button>
+      <div class="listactions">
+        <button id="listOpen" class="link">In Spotify öffnen</button>
+        <span class="grow"></span>
+        <button id="listShuffle" class="iconbtn" aria-label="Zufällig abspielen">🔀</button>
+        <button id="listPlay" class="bigplay" aria-label="Abspielen">▶</button>
       </div>
-      <input type="search" id="listSearch" placeholder="Song oder Interpret suchen">
+      <input type="search" id="listSearch" placeholder="In dieser Playlist suchen">
     </div>
-    <p class="muted small">Tippe auf einen Song zum Abspielen. ♡ Favorit · ⋯ in Playlists · ＋ Warteschlange</p>
+    <p class="muted small hint">Tippen = abspielen · nach rechts wischen = Warteschlange · ⋯ = mehr</p>
     <ol id="songs" class="songs"></ol>
   </section>
 
@@ -51,14 +53,29 @@
     <button id="searchMore" class="chip wide" hidden>Mehr laden</button>
   </section>
 
-  <!-- Song zu Playlists hinzufügen / daraus entfernen -->
+  <!-- ⋯-Menü eines Songs -->
   <div id="sheet" class="sheet" hidden>
     <div class="sheetbox">
-      <p class="muted small">In welchen Playlists?</p>
-      <h3 id="sheetTitle"></h3>
+      <div class="sheethead">
+        <div id="sheetCover"></div>
+        <div class="txt"><h3 id="sheetTitle"></h3><p id="sheetArtist" class="muted small"></p></div>
+      </div>
+      <button id="sheetQueue" class="action">≡＋  Zur Warteschlange</button>
+      <button id="sheetFav" class="action"></button>
+      <button id="sheetSpotify" class="action">↗  In Spotify öffnen</button>
+      <p class="muted small">Zu Playlist hinzufügen / entfernen:</p>
       <div id="sheetChips" class="chips"></div>
       <button id="sheetClose" class="primary">Fertig</button>
     </div>
+  </div>
+
+  <!-- Mini-Player -->
+  <div id="player" class="player" hidden>
+    <div id="playerCover"></div>
+    <div class="txt"><span id="playerTitle" class="t"></span><span id="playerArtist" class="a"></span></div>
+    <button id="playerPrev" aria-label="Zurück">⏮</button>
+    <button id="playerToggle" aria-label="Play/Pause">▶</button>
+    <button id="playerNext" aria-label="Weiter">⏭</button>
   </div>
 
   <div id="toast" class="toast" hidden></div>

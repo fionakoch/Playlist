@@ -33,6 +33,7 @@ import webdata
 
 TAGS_FILE = "tags.csv"
 STATE_FILE = "playlists.json"      # merkt sich, welche Kategorie welche Playlist-ID hat
+COVERS_FILE = "covers.json"        # Album-Cover pro Song für die App (von 'export')
 GENRES_FILE = "genres.json"        # optionaler Genre-Hinweis fürs Tagging-Tool
 WEB_DATA_FILE = os.path.join("web", "songs.json")
 WEB_CONFIG_FILE = os.path.join("web", "config.js")
@@ -128,6 +129,7 @@ def cmd_export(args, settings):
 
     print("Lese Master-Playlist ...")
     master = spc.read_playlist_songs(sp, settings["master"])
+    save_covers(master)
     merged, new_count, orphans = tags.merge_with_master(categories, tagged, master)
     if args.aufraeumen and orphans:
         merged = merged[:len(merged) - len(orphans)]
@@ -165,6 +167,7 @@ def pull_playlist_edits(sp, settings, state):
         current = spc.read_playlist_songs(sp, pid)
         added, removed, new = tags.apply_playlist_edits(tagged, cat, snapshots[cat], current)
         new_songs += [s for s in new if s not in new_songs]
+        save_covers(current)
         if added or removed:
             changed = True
             print(f"  {cat}: {added} hinzugefügt, {removed} entfernt (in Spotify geändert)")
@@ -175,6 +178,20 @@ def pull_playlist_edits(sp, settings, state):
         spc.add_songs(sp, settings["master"], [s["uri"] for s in new_songs])
     if changed:
         tags.write_tags(TAGS_FILE, categories, tagged)
+
+
+def load_covers():
+    if os.path.exists(COVERS_FILE):
+        with open(COVERS_FILE, encoding="utf-8") as f:
+            return json.load(f)
+    return {}
+
+
+def save_covers(songs):
+    covers = load_covers()
+    covers.update({s["uri"]: s["image"] for s in songs if s.get("image")})
+    with open(COVERS_FILE, "w", encoding="utf-8") as f:
+        json.dump(covers, f)
 
 
 def cmd_sync(args, settings):
@@ -299,6 +316,7 @@ def write_web_files(settings):
     data = webdata.build(
         categories, songs, load_state()["playlists"],
         prefix=settings["prefix"], master_id=webdata.playlist_id(settings["master"]),
+        covers=load_covers(),
     )
     with open(WEB_DATA_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)

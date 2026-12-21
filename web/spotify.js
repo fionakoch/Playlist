@@ -175,6 +175,7 @@ const toSong = (t) => ({
   uri: t.uri,
   title: t.name,
   artist: (t.artists || []).map((a) => a.name).join(", "),
+  image: ((t.album || {}).images || []).slice(-1).map((i) => i.url)[0], // kleinstes Cover
 });
 
 export async function playlistSongs(id) {
@@ -235,3 +236,12 @@ export async function search(query, offset = 0) {
   const tracks = data.tracks || { items: [], total: 0 };
   return { songs: tracks.items.filter(Boolean).map(toSong), more: !!tracks.next };
 }
+
+// ---------- Mini-Player ----------
+export async function playerState() {
+  return api("/me/player"); // null (204), wenn nichts läuft
+}
+export const pause = () => api("/me/player/pause", "PUT");
+export const resume = () => withDevice((q) => api(`/me/player/play${q ? "?" + q : ""}`, "PUT"));
+export const next = () => api("/me/player/next", "POST");
+export const previous = () => api("/me/player/previous", "POST");

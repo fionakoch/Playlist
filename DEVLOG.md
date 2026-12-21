@@ -184,3 +184,15 @@ werden zuerst die Unterschiede Snapshot → Spotify als Kreuze in die Tabelle ü
 (Drei-Wege-Abgleich: Änderungen im Tagging-Tool und in Spotify bleiben beide erhalten).
 Die App merkt sich eigene Änderungen bis zum nächsten Update selbst, damit die Listen
 sofort stimmen.
+
+### Näher an Spotify, und Updates, die nicht hängen bleiben
+- **Problem:** Auf dem Handy war nach dem Update noch die alte App zu sehen. GitHub Pages
+  erlaubt Browsern, Dateien 10 Minuten zwischenzuspeichern, und der Service Worker hat die
+  Startseite selbst nicht frisch geholt. Lösung: alles (auch die Seite) mit `cache: "no-cache"`
+  holen, beim Öffnen und bei jeder Rückkehr in die App nach einer neuen Version fragen und
+  dann einmal neu laden.
+- **Songliste wie in Spotify:** Album-Cover (aus `covers.json`, beim `export` mitgeholt),
+  grüner Play-Knopf und Zufallswiedergabe oben, ♡ und ⋯ pro Song. ⋯ öffnet ein Menü:
+  Warteschlange, Favorit, in Spotify öffnen, zu Playlists hinzufügen/entfernen.
+  Nach rechts wischen stellt den Song in die Warteschlange.
+- **Mini-Player** unten: zeigt, was gerade läuft (`GET /me/player`), mit Zurück/Pause/Weiter.

@@ -71,6 +71,12 @@ def _entry_item(entry):
     return entry.get("item") or entry.get("track")
 
 
+def _small_image(item):
+    """Kleinstes Album-Cover (64x64) für die Songlisten in der App, sonst None."""
+    images = (item.get("album") or {}).get("images") or []
+    return min(images, key=lambda i: i.get("width") or 9999)["url"] if images else None
+
+
 def read_playlist_songs(sp, playlist):
     """
     Liest alle Songs einer (eigenen) Playlist, in der richtigen Reihenfolge.
@@ -97,6 +103,7 @@ def read_playlist_songs(sp, playlist):
                 "title": item["name"],
                 "artist": ", ".join(a["name"] for a in item.get("artists", [])),
                 "artist_ids": [a["id"] for a in item.get("artists", []) if a.get("id")],
+                "image": _small_image(item),
             })
         page = sp.next(page) if page.get("next") else None
     for s in skipped:
