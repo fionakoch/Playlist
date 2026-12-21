@@ -16,152 +16,39 @@
   <script src="config.js"></script>
 </head>
 <body>
-  <!-- ===== Start ===== -->
-  <main id="home" class="view">
-    <header class="homehead">
-      <div id="avatar" class="avatar"></div>
-      <h1 id="greeting" class="greeting"></h1>
-    </header>
-    <div id="quick" class="quick"></div>
-
-    <h2 class="sect">Alle Playlists</h2>
-    <div id="shelf" class="shelf"></div>
-
-    <div id="mixShelfBox" hidden>
-      <h2 class="sect">Deine Mixe</h2>
-      <div id="mixShelf" class="shelf"></div>
+  <header>
+    <img src="icons/icon.svg" alt="" width="44" height="44">
+    <div>
+      <h1>Spotify uf crack</h1>
+      <p id="subtitle"></p>
     </div>
+  </header>
 
-    <p id="foot" class="foot"></p>
-    <button id="logout" class="textbtn" hidden>Von Spotify abmelden</button>
-  </main>
-
-  <!-- ===== Songliste einer Playlist ===== -->
-  <section id="listView" class="view" hidden>
-    <div id="topbar" class="topbar">
-      <button class="iconbtn" data-back aria-label="Zurück"><i data-icon="back"></i></button>
-      <span id="topTitle" class="toptitle"></span>
+  <main>
+    <div class="headrow">
+      <h2>Was soll rein?</h2>
+      <button id="reset" class="textbtn" hidden>Zurücksetzen</button>
     </div>
-    <div id="lhead" class="lhead">
-      <button class="iconbtn round" data-back aria-label="Zurück"><i data-icon="back"></i></button>
-      <div id="listCover" class="bigcover"></div>
-      <h1 id="listTitle" class="ltitle"></h1>
-      <p id="listMeta" class="meta"></p>
-      <div class="actions">
-        <button id="listSearchBtn" class="iconbtn" aria-label="In Playlist suchen"><i data-icon="search"></i></button>
-        <button id="listMore" class="iconbtn" aria-label="Mehr"><i data-icon="more"></i></button>
-        <span class="grow"></span>
-        <button class="iconbtn shuffle" data-shuffle aria-label="Zufällig"><i data-icon="shuffle" data-size="28"></i></button>
-        <button id="listPlay" class="bigplay" aria-label="Abspielen"><i data-icon="play" data-size="28"></i></button>
-      </div>
-      <div id="listSearchBox" class="filterbox" hidden>
-        <i data-icon="search" data-size="16"></i>
-        <input type="search" id="listSearch" placeholder="In dieser Playlist suchen" autocomplete="off">
-      </div>
-    </div>
-    <ol id="songs" class="songs"></ol>
-  </section>
-
-  <!-- ===== Suche ===== -->
-  <section id="searchView" class="view" hidden>
-    <h1 class="ptitle">Suche</h1>
-    <div class="searchbox">
-      <i data-icon="search"></i>
-      <input type="search" id="searchInput" placeholder="Was willst du hören?" autocomplete="off">
-    </div>
-    <div id="browse">
-      <h2 class="sect">Playlists durchstöbern</h2>
-      <div id="browseGrid" class="browse"></div>
-    </div>
-    <div id="results" hidden>
-      <h2 id="localHead" class="sect small" hidden>In deinen Playlists</h2>
-      <ol id="localResults" class="songs"></ol>
-      <h2 id="spotifyHead" class="sect small" hidden>In ganz Spotify</h2>
-      <button id="searchLogin" class="pillbtn" hidden>Mit Spotify anmelden, um überall zu suchen</button>
-      <ol id="spotifyResults" class="songs"></ol>
-      <button id="searchMore" class="pillbtn" hidden>Mehr laden</button>
-    </div>
-  </section>
-
-  <!-- ===== Eigener Mix ===== -->
-  <section id="mixView" class="view" hidden>
-    <h1 class="ptitle">Eigener Mix</h1>
-    <p class="sub">Tippen: <b class="g">mit</b> · nochmals: <b class="r">ohne</b> · nochmals: egal</p>
+    <p class="hint">Einmal tippen: <b class="g">mit</b>, zweimal: <b class="r">ohne</b>, dreimal: egal.</p>
     <div id="chips" class="chips"></div>
     <div id="exceptions"></div>
+    <button id="logout" class="textbtn center" hidden>Von Spotify abmelden</button>
+  </main>
 
-    <div class="mixbar">
-      <div>
-        <div id="count" class="mixcount"></div>
-        <button id="mixList" class="textbtn">Songs ansehen</button>
+  <footer>
+    <p id="status" class="status" role="status" hidden></p>
+    <div class="summary">
+      <div class="txt">
+        <div id="count" class="count"></div>
+        <div id="rule" class="rule"></div>
       </div>
-      <span class="grow"></span>
-      <button class="iconbtn shuffle" data-shuffle aria-label="Zufällig"><i data-icon="shuffle" data-size="28"></i></button>
-      <button id="play" class="bigplay" aria-label="Mix abspielen"><i data-icon="play" data-size="28"></i></button>
+      <button id="shuffle" class="shuffle" aria-pressed="false">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 7h3.5c2 0 3.2 1 4.3 2.6l2.4 4.8C14.3 16 15.5 17 17.5 17H21M3 17h3.5c1.3 0 2.3-.5 3.1-1.3M14.4 8.3C15.2 7.5 16.2 7 17.5 7H21M18 4l3 3-3 3M18 14l3 3-3 3"/></svg>
+        Zufällig
+      </button>
     </div>
-
-    <h2 class="sect">Gespeicherte Mixe</h2>
-    <div id="favorites" class="savedmixes"></div>
-    <div class="saverow">
-      <input type="text" id="favName" placeholder="Name für diesen Mix" maxlength="30">
-      <button id="favSave" class="pillbtn small">Merken</button>
-    </div>
-    <button id="mixToSpotify" class="pillbtn outline">Als Playlist in Spotify speichern</button>
-    <p id="status" class="status"></p>
-  </section>
-
-  <!-- ===== Menü (⋯) ===== -->
-  <div id="sheet" class="sheet" hidden>
-    <div class="sheetbox">
-      <div class="grip"></div>
-      <div id="sheetHead" class="sheethead">
-        <div id="sheetCover"></div>
-        <div class="txt"><div id="sheetTitle" class="t"></div><div id="sheetArtist" class="a"></div></div>
-      </div>
-      <div id="sheetItems"></div>
-    </div>
-  </div>
-
-  <!-- ===== Grosser Player ===== -->
-  <div id="now" class="now" hidden>
-    <div class="nowtop">
-      <button id="nowClose" class="iconbtn" aria-label="Schliessen"><i data-icon="down" data-size="28"></i></button>
-      <span id="nowFrom" class="nowfrom"></span>
-      <span class="iconbtn"></span>
-    </div>
-    <div id="nowCover" class="nowcover"></div>
-    <div class="nowinfo">
-      <div class="txt"><div id="nowTitle" class="t"></div><div id="nowArtist" class="a"></div></div>
-      <button id="nowFav" class="iconbtn" aria-label="Favorit"></button>
-    </div>
-    <div class="bar"><div id="nowBar"></div></div>
-    <div class="times"><span id="nowPos">0:00</span><span id="nowDur">0:00</span></div>
-    <div class="nowctrl">
-      <button class="iconbtn shuffle" data-shuffle aria-label="Zufällig"><i data-icon="shuffle" data-size="26"></i></button>
-      <button id="nowPrev" class="iconbtn" aria-label="Zurück"><i data-icon="prev" data-size="36"></i></button>
-      <button id="nowToggle" class="nowplay" aria-label="Play/Pause"></button>
-      <button id="nowNext" class="iconbtn" aria-label="Weiter"><i data-icon="next" data-size="36"></i></button>
-      <button id="nowQueue" class="iconbtn" aria-label="Wo abspielen"><i data-icon="device" data-size="24"></i></button>
-    </div>
-    <button id="nowDevice" class="devicebtn"></button>
-  </div>
-
-  <!-- ===== Mini-Player + Navigation ===== -->
-  <div id="player" class="player" hidden>
-    <div id="playerCover"></div>
-    <div class="txt"><div id="playerTitle" class="t"></div><div id="playerArtist" class="a"></div></div>
-    <button id="playerFav" class="iconbtn" aria-label="Favorit"></button>
-    <button id="playerToggle" class="iconbtn" aria-label="Play/Pause"></button>
-    <div class="pbar"><div id="playerBar"></div></div>
-  </div>
-
-  <nav class="tabs">
-    <a href="#" data-tab="home"><i data-icon="home"></i><span>Start</span></a>
-    <a href="#/suche" data-tab="search"><i data-icon="search"></i><span>Suche</span></a>
-    <a href="#/mix" data-tab="mix"><i data-icon="mix"></i><span>Mix</span></a>
-  </nav>
-
-  <div id="toast" class="toast" hidden></div>
+    <button id="create" class="primary">Mix in Spotify öffnen</button>
+  </footer>
 
   <script type="module" src="app.js"></script>
 </body>
