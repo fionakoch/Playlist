@@ -1,0 +1,22 @@
+# Kategorien fürs Tagging-Tool, eine pro Zeile.
+# Die Reihenfolge bestimmt die Tasten: 1 2 3 4 5 6 7 8 9 0 q w e r t z u i o p
+# Neue Kategorie = neue Zeile. Umbenennen geht hier NICHT (dann gäbe es eine neue,
+# leere Spalte): dafür die Überschrift in tags.csv und hier gleich ändern.
+classics
+hip-hop
+white girl music
+for sad days
+dinner party
+r&b
+🐐
+reggae
+indie
+niche songs to seem cool
+house
+latin
+reggaeton
+songs to sing your heart out
+schwizer lieder
+dütschi lieder
+hässig
+feel-good

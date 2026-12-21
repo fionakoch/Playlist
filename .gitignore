@@ -10,3 +10,5 @@ __pycache__/
 # Mac
 .DS_Store
 tags.csv.bak
+tagger_progress.json
+genres.json

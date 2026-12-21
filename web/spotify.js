@@ -9,7 +9,9 @@
 const AUTH_URL = "https://accounts.spotify.com/authorize";
 const TOKEN_URL = "https://accounts.spotify.com/api/token";
 const API = "https://api.spotify.com/v1";
-const SCOPES = "playlist-modify-private playlist-modify-public playlist-read-private";
+// Abspielen und Warteschlange brauchen die beiden "playback"-Rechte (und Spotify Premium).
+const SCOPES = "playlist-modify-private playlist-modify-public playlist-read-private " +
+               "user-modify-playback-state user-read-playback-state";
 
 const clientId = () => (window.APP_CONFIG || {}).clientId;
 // Die Adresse der Web-App selbst. Genau diese muss im Dashboard als Redirect URI stehen.
@@ -27,11 +29,14 @@ function randomString(length) {
 }
 
 export function isLoggedIn() {
-  return !!localStorage.getItem("refresh_token");
+  // Wer sich vor dem Abspielen-Update angemeldet hat, hat die neuen Rechte noch nicht.
+  const granted = (localStorage.getItem("granted_scope") || "").split(" ");
+  return !!localStorage.getItem("refresh_token") &&
+    SCOPES.split(" ").every((s) => granted.includes(s));
 }
 
 export function logout() {
-  ["access_token", "refresh_token", "expires_at", "mix_playlist_id"].forEach((k) =>
+  ["access_token", "refresh_token", "expires_at", "mix_playlist_id", "granted_scope"].forEach((k) =>
     localStorage.removeItem(k));
 }
 
@@ -63,6 +68,7 @@ async function requestToken(body) {
   localStorage.setItem("access_token", data.access_token);
   localStorage.setItem("expires_at", String(Date.now() + (data.expires_in - 60) * 1000));
   if (data.refresh_token) localStorage.setItem("refresh_token", data.refresh_token);
+  if (data.scope) localStorage.setItem("granted_scope", data.scope);
 }
 
 // Schritt 2: Spotify schickt sie mit ?code=... zurück. Diesen Code gegen ein Token tauschen.
@@ -133,4 +139,99 @@ export async function fillMix(name, uris) {
     await api(`/playlists/${id}/items`, "POST", { uris: uris.slice(i, i + 100) });
   }
   return id;
+}
+
+// ---------- Abspielen und Warteschlange ----------
+// Spotify spielt auf dem Gerät, auf dem die Spotify-App gerade läuft (Handy, Mac, Box).
+// Läuft gerade nichts, nehmen wir das erste Gerät, das Spotify kennt. Gibt es keines,
+// muss zuerst die Spotify-App geöffnet werden.
+
+export class NoDeviceError extends Error {}
+
+async function withDevice(run) {
+  try {
+    return await run("");
+  } catch (e) {
+    if (e.status !== 404) throw e; // 404 = kein aktives Gerät
+  }
+  const { devices } = await api("/me/player/devices");
+  const device = (devices || []).find((d) => !d.is_restricted);
+  if (!device) throw new NoDeviceError("Spotify ist auf keinem Gerät offen.");
+  return run(`device_id=${encodeURIComponent(device.id)}`);
+}
+
+// Spielt den ersten Song und danach die übrigen (max. 100, so viel nimmt Spotify auf einmal).
+export function play(uris) {
+  return withDevice((q) => api(`/me/player/play${q ? "?" + q : ""}`, "PUT", { uris: uris.slice(0, 100) }));
+}
+
+export function addToQueue(uri) {
+  return withDevice((q) => api(`/me/player/queue?uri=${encodeURIComponent(uri)}${q ? "&" + q : ""}`, "POST"));
+}
+
+// ---------- Playlists lesen und ändern (nur eigene Playlists) ----------
+
+const toSong = (t) => ({
+  uri: t.uri,
+  title: t.name,
+  artist: (t.artists || []).map((a) => a.name).join(", "),
+});
+
+export async function playlistSongs(id) {
+  const songs = [];
+  let path = `/playlists/${id}/items?limit=50`;
+  while (path) {
+    const page = await api(path);
+    for (const entry of page.items || []) {
+      const t = entry.item || entry.track; // neues Feld "item", altes "track"
+      if (t && t.type === "track" && t.uri) songs.push(toSong(t));
+    }
+    path = page.next ? page.next.replace(API, "") : null;
+  }
+  return songs;
+}
+
+export async function addSongs(id, uris) {
+  for (let i = 0; i < uris.length; i += 100) {
+    await api(`/playlists/${id}/items`, "POST", { uris: uris.slice(i, i + 100) });
+  }
+}
+
+export async function removeSongs(id, uris) {
+  for (let i = 0; i < uris.length; i += 100) {
+    await api(`/playlists/${id}/items`, "DELETE", { items: uris.slice(i, i + 100).map((uri) => ({ uri })) });
+  }
+}
+
+// Eigene Playlist mit diesem Namen finden (z.B. auf einem neuen Handy) oder neu anlegen.
+export async function ownPlaylist(storageKey, name, description) {
+  const saved = localStorage.getItem(storageKey);
+  if (saved) {
+    try {
+      await api(`/playlists/${saved}?fields=id`);
+      return saved;
+    } catch (e) {
+      if (e.status !== 404) throw e;
+    }
+  }
+  const me = await api("/me");
+  let path = "/me/playlists?limit=50";
+  while (path) {
+    const page = await api(path);
+    const found = (page.items || []).find((p) => p && p.name === name && p.owner && p.owner.id === me.id);
+    if (found) { localStorage.setItem(storageKey, found.id); return found.id; }
+    path = page.next ? page.next.replace(API, "") : null;
+  }
+  const pl = await api("/me/playlists", "POST", { name, public: false, description });
+  localStorage.setItem(storageKey, pl.id);
+  return pl.id;
+}
+
+// ---------- Suche in ganz Spotify ----------
+// Spotify gibt seit 2026 höchstens 10 Treffer pro Anfrage zurück, darum "Mehr laden" mit offset.
+export async function search(query, offset = 0) {
+  const params = new URLSearchParams({ q: query, type: "track", limit: "10", offset: String(offset) });
+  const data = await api(`/search?${params}`);
+  const tracks = data.tracks || { items: [], total: 0 };
+  return { songs: tracks.items.filter(Boolean).map(toSong), more: !!tracks.next };
 }

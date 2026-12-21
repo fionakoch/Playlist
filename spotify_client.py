@@ -49,6 +49,8 @@ def load_settings():
         "master": os.getenv("MASTER_PLAYLIST"),
         "prefix": os.getenv("PLAYLIST_PREFIX", ""),
         "public": os.getenv("PLAYLISTS_PUBLIC", "true").strip().lower() == "true",
+        # Gemeinsame Playlists: beide können Songs hinzufügen/entfernen (immer privat)
+        "shared": os.getenv("PLAYLISTS_SHARED", "true").strip().lower() == "true",
         "redirect_uri": os.getenv("SPOTIPY_REDIRECT_URI", "http://127.0.0.1:8888/callback"),
     }
 
@@ -94,11 +96,30 @@ def read_playlist_songs(sp, playlist):
                 "uri": uri,
                 "title": item["name"],
                 "artist": ", ".join(a["name"] for a in item.get("artists", [])),
+                "artist_ids": [a["id"] for a in item.get("artists", []) if a.get("id")],
             })
         page = sp.next(page) if page.get("next") else None
     for s in skipped:
         print(f"  übersprungen: {s}")
     return songs
+
+
+def artist_genres(sp, artist_ids):
+    """
+    Holt die Spotify-Genres pro Interpret. Gibt {artist_id: [genres]} zurück.
+    Die Abfrage für mehrere Interpreten auf einmal hat Spotify 2026 entfernt,
+    darum eine Anfrage pro Interpret (bei ~300 Interpreten dauert das etwa eine Minute).
+    """
+    result = {}
+    for n, aid in enumerate(artist_ids, 1):
+        try:
+            result[aid] = sp.artist(aid).get("genres") or []
+        except spotipy.SpotifyException as e:
+            print(f"  Interpret {aid} übersprungen: {e.http_status}")
+            result[aid] = []
+        if n % 50 == 0:
+            print(f"  {n} von {len(artist_ids)} Interpreten ...")
+    return result
 
 
 def find_my_playlist(sp, name):
@@ -125,6 +146,12 @@ def playlist_exists(sp, playlist_id):
         return True
     except spotipy.SpotifyException:
         return False
+
+
+def add_songs(sp, playlist, uris):
+    """Hängt Songs hinten an eine Playlist an (in 100er-Paketen)."""
+    for start in range(0, len(uris), CHUNK):
+        sp.playlist_add_items(playlist, uris[start:start + CHUNK])
 
 
 def set_playlist_songs(sp, playlist_id, uris):

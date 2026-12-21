@@ -83,3 +83,104 @@ und für iPhone/Android als PNG gerendert).
 - [ ] Login in der Homescreen-App auf iPhone testen (iOS behandelt Weiterleitungen in
       Homescreen-Apps speziell)
 - [ ] Optional: eigene Cover-Bilder pro Kategorie
+
+---
+
+## 17. Dezember 2026: Echte Master-Playlist, schnelles Tagging
+
+### Ausgangslage
+Die Master-Playlist ist fertig: rund 500 bis 600 Songs, schon grob vorsortiert.
+Dazu 16 Kategorien, von "classics" über "🐐" (Kanye) bis "dütschi lieder".
+Ein Song kann in mehreren Kategorien sein.
+
+### Entscheid: Ein Song nach dem anderen statt Liste
+Die Listenansicht vom 9. Dezember zeigt pro Song 16 Knöpfe, bei 600 Songs viel Scrollen
+und Zielen mit der Maus. Neu ist die Hauptansicht ein einzelner Song mit Player,
+jede Kategorie hat eine Taste (`1`–`0`, `q`–`z`), `Enter` geht zum nächsten Song.
+So bleiben die Hände auf der Tastatur. Die Liste gibt es weiter unter `/liste`.
+
+- **Sofort speichern** statt ⌘S: jede Änderung geht direkt in `tags.csv`, Fortschritt
+  ("erledigt") in `tagger_progress.json`. Ein Song ohne Kategorie kann trotzdem
+  "erledigt" sein, darum zählt nicht "hat ein Kreuz", sondern "wurde mit Enter bestätigt".
+- **"Wie vorheriger Song" (`-`)**: Die Playlist ist vorsortiert, ähnliche Songs stehen
+  hintereinander. Ein Tastendruck übernimmt die Kategorien des vorherigen Songs.
+- **Kategorien in `kategorien.txt`**: eine Datei, die Reihenfolge bestimmt die Tasten.
+- **Genre-Hinweis**: `python sync.py genres` holt die Spotify-Genres der Interpreten.
+  Spotify hat die Sammelabfrage für mehrere Interpreten 2026 entfernt, darum eine
+  Anfrage pro Interpret.
+- **Player**: offizielle Spotify-Einbettung (iFrame API), steuerbar mit Leertaste.
+  Stolperstein: Klickt man in den Player, bekommt er die Tastatur. Die Seite zeigt dann
+  einen Hinweis, dass man kurz auf die Seite klicken soll.
+
+### Tests
+Neue Tests für das Tagging-Tool (`tests/test_tagger.py`), ausserdem mit 560 Testsongs
+im Browser durchgespielt.
+
+### Umbenennen mitten im Taggen
+Nach 32 Songs: "chill" heisst neu "r&b", dazu kommt "hässig". Umbenannt direkt in
+`tags.csv` (Spalte und Kreuze), während das Tool lief, vorher Kopie
+`tags.vor-umbenennen.csv`. Das Tool liest die Datei bei jedem Speichern neu, also reichte
+ein Neuladen der Seite. Für weitere Kategorien gibt es jetzt die Tasten `u i o p`. Kurz danach kam noch "feel-good" dazu (Taste `i`).
+
+### Review und Update-Ablauf
+Nach dem Taggen (549 Songs, 18 Kategorien) eine Durchsicht: Lo & Leduc zu "schwizer lieder",
+Kanye-Features mit 🐐 ergänzt, "dinner party" geschärft (Faustregel: passt es bei halber
+Lautstärke, während man redet?).
+
+Damit Änderungen später einfach sind, gibt es jetzt **einen Befehl: `python sync.py update`**
+(export mit Aufräumen, sync, Web-Daten). Zum Veröffentlichen reicht es, `web/songs.json` auf
+der GitHub-Upload-Seite hineinzuziehen; GitHub Actions stellt die App dann neu bereit.
+Kein git auf dem Mac nötig.
+
+**Überraschung schützen:** Die Playlists bleiben bis zur Übergabe privat. `sync` setzt Name
+und öffentlich/privat bei jedem Lauf neu, also reicht am Tag X `PLAYLISTS_PUBLIC=true` und
+ein `update`.
+
+---
+
+## 21. Dezember 2026: Songlisten mit Abspielen und Warteschlange
+
+### Wunsch
+Nicht nur ganze Playlists öffnen, sondern in jede Playlist hineinschauen, einzelne Songs
+abspielen und in die Warteschlange stellen.
+
+### Umsetzung
+- Ein Tipp auf eine Playlist öffnet jetzt eine **Songliste in der App** (mit Suche) statt
+  direkt Spotify. "In Spotify öffnen" und "Zufällig abspielen" gibt es oben in der Liste.
+  Auch der eigene Mix hat eine Liste ("Songs im Mix ansehen").
+- **Abspielen**: `PUT /me/player/play` mit dem gewählten Song und den folgenden der Liste
+  (max. 100). So läuft nach dem Song die Liste weiter, auch bei privaten Playlists.
+- **Warteschlange**: `POST /me/player/queue`.
+- Die Liste hat eine eigene Adresse (`#/liste/hip-hop`), damit "Zurück" und der Login
+  wieder auf derselben Liste landen.
+
+### Herausforderung: "kein aktives Gerät"
+Die Spotify-API steuert nur ein Gerät, auf dem Spotify gerade läuft. Lösung: Bei Fehler 404
+fragt die App die Geräteliste ab und nimmt das erste. Gibt es keines, öffnet sie die
+Spotify-App beim Song, danach reicht nochmals tippen.
+
+### Herausforderung: neue Rechte für alte Logins
+Abspielen braucht zwei zusätzliche Berechtigungen (`user-modify-playback-state`,
+`user-read-playback-state`). Die App merkt sich die gewährten Rechte und verlangt einen
+neuen Login, wenn eines fehlt, statt mit einem unverständlichen Fehler abzubrechen.
+
+### Favoriten, Suche, Playlists bearbeiten
+- **Favoriten**: ♡ bei jedem Song. Gespeichert als private Playlist im Account der angemeldeten
+  Person, darum auch auf einem neuen Handy wieder da (die App sucht sie per Name).
+- **Suche**: zuerst lokal in den eigenen Songs, dann `GET /search`. Seit Februar 2026 gibt
+  Spotify höchstens 10 Treffer pro Anfrage zurück, darum "Mehr laden".
+- **Bearbeiten**: ⋯ bei jedem Song öffnet die Liste der Kategorien zum An- und Abwählen.
+
+### Entscheid: gemeinsame Playlists statt Playlists in ihrem Account
+Yannick wollte, dass beide bearbeiten können und der andere es sieht. Spotify erlaubt
+Änderungen nur Besitzer und Mitwirkenden, und im Development Mode liefert die API die
+Songs einer Playlist nur dem Besitzer. Lösung: Die Playlists bleiben in Yannicks Account,
+werden aber "collaborative"; sie wird einmal per Link als Mitwirkende eingeladen.
+
+### Herausforderung: Sync darf Änderungen nicht überschreiben
+Bisher hat `sync` jede Playlist komplett aus `tags.csv` neu geschrieben. Jetzt merkt sich
+`playlists.json` nach jedem Sync den Inhalt jeder Playlist (Snapshot). Beim nächsten Sync
+werden zuerst die Unterschiede Snapshot → Spotify als Kreuze in die Tabelle übernommen
+(Drei-Wege-Abgleich: Änderungen im Tagging-Tool und in Spotify bleiben beide erhalten).
+Die App merkt sich eigene Änderungen bis zum nächsten Update selbst, damit die Listen
+sofort stimmen.

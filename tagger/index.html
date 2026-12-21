@@ -6,161 +6,242 @@
 <title>Songs taggen</title>
 <style>
   :root { --bg:#121212; --card:#1c1c1c; --text:#f2f2f2; --muted:#9a9a9a; --green:#1ed760; --accent:#e8a0bf; }
-  * { box-sizing: border-box; }
+  * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--text); font:15px -apple-system, BlinkMacSystemFont, sans-serif; }
-  header { position:sticky; top:0; z-index:2; background:#181818; padding:14px 20px; border-bottom:1px solid #2a2a2a; }
-  .bar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
-  h1 { font-size:20px; margin:0 12px 0 0; color:var(--accent); }
-  input[type=search], input[type=text], select {
-    background:#262626; color:var(--text); border:1px solid #3a3a3a; border-radius:8px; padding:8px 10px; font-size:14px; }
-  input[type=search] { width:240px; }
-  button { cursor:pointer; font-size:14px; }
-  .btn { background:#2c2c2c; color:var(--text); border:1px solid #444; border-radius:8px; padding:8px 12px; }
-  .save { background:var(--green); color:#000; border:0; font-weight:700; }
-  .save:disabled { opacity:.4; cursor:default; }
-  .stats { color:var(--muted); font-size:13px; margin-top:10px; display:flex; flex-wrap:wrap; gap:6px 14px; }
-  .stats b { color:var(--text); font-weight:600; }
-  main { padding:10px 20px 60px; }
-  .song { display:grid; grid-template-columns: 28px minmax(220px, 340px) 1fr; gap:12px; align-items:center;
-          padding:8px 10px; border-radius:10px; }
-  .song:nth-child(odd) { background:var(--card); }
-  .song.untagged .title::before { content:"● "; color:var(--accent); }
-  .play { color:var(--muted); text-decoration:none; font-size:16px; text-align:center; }
-  .play:hover { color:var(--green); }
-  .title { font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .artist { color:var(--muted); font-size:13px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .chips { display:flex; flex-wrap:wrap; gap:6px; }
-  .chip { background:transparent; color:#bbb; border:1px solid #444; border-radius:999px; padding:4px 10px; font-size:13px; }
-  .chip.on { background:var(--green); border-color:var(--green); color:#000; font-weight:600; }
-  .msg { margin-left:auto; color:var(--muted); font-size:13px; }
+  header { display:flex; align-items:center; gap:14px; padding:12px 20px; background:#181818; border-bottom:1px solid #2a2a2a; }
+  h1 { font-size:18px; margin:0; color:var(--accent); white-space:nowrap; }
+  .progress { flex:1; height:8px; background:#2a2a2a; border-radius:99px; overflow:hidden; }
+  .progress div { height:100%; background:var(--green); width:0; transition:width .2s; }
+  .count { color:var(--muted); font-size:13px; white-space:nowrap; }
+  .count b { color:var(--text); }
+  header a, .link { color:var(--muted); font-size:13px; }
+  main { max-width:860px; margin:0 auto; padding:22px 20px 40px; }
+  .pos { color:var(--muted); font-size:13px; margin-bottom:4px; display:flex; gap:10px; align-items:center; }
+  .badge { font-size:12px; border-radius:99px; padding:2px 8px; background:#2a2a2a; }
+  .badge.done { background:#1d3b27; color:var(--green); }
+  .title { font-size:28px; font-weight:700; margin:2px 0; overflow-wrap:anywhere; }
+  .artist { font-size:17px; color:#cfcfcf; }
+  .genres { margin-top:8px; display:flex; flex-wrap:wrap; gap:6px; min-height:4px; }
+  .genres span { font-size:12px; color:var(--muted); border:1px dashed #444; border-radius:99px; padding:2px 8px; }
+  #player { margin:16px 0 6px; min-height:80px; }
+  .playerbar { display:flex; flex-wrap:wrap; gap:14px; align-items:center; color:var(--muted); font-size:13px; margin-bottom:18px; }
+  .grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:8px; }
+  @media (max-width:700px) { .grid { grid-template-columns:repeat(2, 1fr); } }
+  .cat { position:relative; text-align:left; cursor:pointer; background:var(--card); color:#ddd; border:1px solid #3a3a3a;
+         border-radius:12px; padding:12px 12px 10px 40px; font-size:14px; min-height:56px; }
+  .cat kbd { position:absolute; left:10px; top:11px; width:22px; height:22px; border-radius:6px; background:#2e2e2e;
+             color:var(--muted); font:600 12px ui-monospace, monospace; display:flex; align-items:center; justify-content:center; }
+  .cat small { display:block; color:var(--muted); font-size:11px; margin-top:2px; }
+  .cat.on { background:var(--green); border-color:var(--green); color:#000; font-weight:700; }
+  .cat.on kbd { background:#0b7a35; color:#fff; }
+  .cat.on small { color:#0d4a23; }
+  .nav { display:flex; flex-wrap:wrap; gap:10px; margin-top:20px; align-items:center; }
+  .btn { cursor:pointer; background:#2c2c2c; color:var(--text); border:1px solid #444; border-radius:10px; padding:10px 14px; font-size:14px; }
+  .btn.primary { background:var(--green); color:#000; border:0; font-weight:700; margin-left:auto; }
+  .help { margin-top:26px; color:var(--muted); font-size:12px; line-height:1.9; }
+  kbd.k { background:#2a2a2a; border-radius:4px; padding:1px 6px; font:12px ui-monospace, monospace; color:#ddd; }
+  .msg { font-size:13px; color:var(--muted); }
   .msg.err { color:#f15e6c; }
-  .empty { color:var(--muted); padding:40px; text-align:center; }
+  .paused { display:none; position:fixed; bottom:16px; left:50%; transform:translateX(-50%); background:#3b2a12; color:#ffcf8a;
+            padding:10px 16px; border-radius:10px; font-size:13px; }
+  body.blurred .paused { display:block; }
 </style>
 </head>
 <body>
 <header>
-  <div class="bar">
-    <h1>Songs taggen</h1>
-    <input type="search" id="search" placeholder="Suchen (Titel oder Interpret)">
-    <select id="show">
-      <option value="all">Alle Songs</option>
-      <option value="untagged">Nur ohne Kreuz</option>
-    </select>
-    <input type="text" id="newCat" placeholder="Neue Kategorie" size="14">
-    <button class="btn" id="addCat">+ Hinzufügen</button>
-    <button class="btn save" id="save" disabled>Speichern (⌘S)</button>
-    <span class="msg" id="msg"></span>
-  </div>
-  <div class="stats" id="stats"></div>
+  <h1>Songs taggen</h1>
+  <div class="progress"><div id="bar"></div></div>
+  <span class="count" id="count"></span>
+  <a href="/liste">Listenansicht</a>
 </header>
-<main id="list"></main>
+
+<main>
+  <div class="pos"><span id="pos"></span><span class="badge" id="state"></span><span class="msg" id="msg"></span></div>
+  <div class="title" id="title"></div>
+  <div class="artist" id="artist"></div>
+  <div class="genres" id="genres"></div>
+
+  <div id="player"><div id="embed"></div></div>
+  <div class="playerbar">
+    <label><input type="checkbox" id="autoplay"> Nächsten Song automatisch abspielen</label>
+    <a class="link" id="open" target="_blank">In Spotify öffnen</a>
+  </div>
+
+  <div class="grid" id="grid"></div>
+
+  <div class="nav">
+    <button class="btn" id="prev">← Zurück</button>
+    <button class="btn" id="copy">Wie vorheriger Song (-)</button>
+    <button class="btn" id="jump">Zum nächsten offenen</button>
+    <button class="btn primary" id="next">Fertig, weiter (Enter)</button>
+  </div>
+
+  <div class="help">
+    <kbd class="k">1</kbd>…<kbd class="k">0</kbd> <kbd class="k">q</kbd>…<kbd class="k">p</kbd> Kategorie an/aus ·
+    <kbd class="k">Enter</kbd> oder <kbd class="k">→</kbd> fertig, nächster Song ·
+    <kbd class="k">←</kbd> zurück ·
+    <kbd class="k">-</kbd> Kategorien vom vorherigen Song übernehmen ·
+    <kbd class="k">Leertaste</kbd> Play/Pause ·
+    <kbd class="k">↑</kbd> 30 Sekunden vorspulen<br>
+    Alles wird sofort gespeichert. Du kannst das Fenster jederzeit schliessen und später weitermachen.
+  </div>
+</main>
+<div class="paused">Tasten pausiert, weil der Player angeklickt wurde. Klick irgendwo auf die Seite.</div>
 
 <script>
-let data = { categories: [], songs: [] };
-let dirty = false;
+const KEYS = "1234567890qwertzuiop".split("");
 const $ = (id) => document.getElementById(id);
+let data, seen, i = 0, controller = null;
+let saving = Promise.resolve();
 
-function setDirty(v) {
-  dirty = v;
-  $("save").disabled = !v;
-  if (v) msg("Ungespeicherte Änderungen");
-}
+const song = () => data.songs[i];
+const trackId = (uri) => uri.split(":").pop();
+
 function msg(text, err = false) { $("msg").textContent = text; $("msg").className = "msg" + (err ? " err" : ""); }
 
-function trackUrl(uri) { return "https://open.spotify.com/track/" + uri.split(":").pop(); }
-
-function renderStats() {
-  const untagged = data.songs.filter((s) => !s.tags.length).length;
-  const parts = [`<span><b>${data.songs.length}</b> Songs</span>`, `<span><b>${untagged}</b> ohne Kreuz</span>`];
-  for (const c of data.categories) {
-    const n = data.songs.filter((s) => s.tags.includes(c)).length;
-    parts.push(`<span>${c}: <b>${n}</b></span>`);
-  }
-  $("stats").innerHTML = parts.join("");
-  // Kategorie-Filter im Dropdown aktuell halten
-  const sel = $("show"), cur = sel.value;
-  sel.innerHTML = '<option value="all">Alle Songs</option><option value="untagged">Nur ohne Kreuz</option>' +
-    data.categories.map((c) => `<option value="in:${c}">Nur in ${c}</option><option value="out:${c}">Nicht in ${c}</option>`).join("");
-  sel.value = [...sel.options].some((o) => o.value === cur) ? cur : "all";
+function save(markSeen) {
+  const s = song();
+  if (markSeen) seen.add(s.uri);
+  const body = JSON.stringify({ uri: s.uri, tags: s.tags, seen: seen.has(s.uri) });
+  // Nacheinander speichern, damit keine Änderung eine andere überholt
+  saving = saving.then(() => fetch("/api/song", { method: "POST", body }))
+    .then(async (res) => { if (!res.ok) throw new Error((await res.json()).error); msg("gespeichert ✓"); })
+    .catch((e) => msg("Nicht gespeichert: " + e.message + " (läuft tagger.py noch?)", true));
 }
 
-function visibleSongs() {
-  const q = $("search").value.trim().toLowerCase();
-  const show = $("show").value;
-  return data.songs.filter((s) => {
-    if (q && !(s.title + " " + s.artist).toLowerCase().includes(q)) return false;
-    if (show === "untagged") return !s.tags.length;
-    if (show.startsWith("in:")) return s.tags.includes(show.slice(3));
-    if (show.startsWith("out:")) return !s.tags.includes(show.slice(4));
-    return true;
+function renderHeader() {
+  const done = data.songs.filter((s) => seen.has(s.uri)).length;
+  $("bar").style.width = (100 * done / data.songs.length) + "%";
+  $("count").innerHTML = `<b>${done}</b> von ${data.songs.length} erledigt`;
+}
+
+function renderGrid() {
+  const s = song();
+  $("grid").innerHTML = "";
+  data.categories.forEach((c, n) => {
+    const b = document.createElement("button");
+    b.className = "cat" + (s.tags.includes(c) ? " on" : "");
+    const total = data.songs.filter((x) => x.tags.includes(c)).length;
+    b.innerHTML = `<kbd>${KEYS[n] || ""}</kbd><span></span><small>${total} Songs</small>`;
+    b.querySelector("span").textContent = c;
+    b.onclick = () => toggle(c);
+    $("grid").appendChild(b);
   });
 }
 
 function render() {
-  renderStats();
-  const list = $("list");
-  const songs = visibleSongs();
-  if (!songs.length) { list.innerHTML = '<p class="empty">Keine Songs gefunden.</p>'; return; }
-  list.innerHTML = "";
-  for (const s of songs) {
-    const row = document.createElement("div");
-    row.className = "song" + (s.tags.length ? "" : " untagged");
-    row.innerHTML = `<a class="play" href="${trackUrl(s.uri)}" target="_blank" title="In Spotify anhören">▶</a>
-      <div><div class="title"></div><div class="artist"></div></div><div class="chips"></div>`;
-    row.querySelector(".title").textContent = s.title;
-    row.querySelector(".artist").textContent = s.artist;
-    const chips = row.querySelector(".chips");
-    for (const c of data.categories) {
-      const b = document.createElement("button");
-      b.className = "chip" + (s.tags.includes(c) ? " on" : "");
-      b.textContent = c;
-      b.onclick = () => {
-        s.tags = s.tags.includes(c) ? s.tags.filter((t) => t !== c) : [...s.tags, c];
-        b.classList.toggle("on");
-        row.classList.toggle("untagged", !s.tags.length);
-        setDirty(true);
-        renderStats();
-      };
-      chips.appendChild(b);
-    }
-    list.appendChild(row);
+  const s = song();
+  $("pos").textContent = `Song ${i + 1} von ${data.songs.length}`;
+  $("state").textContent = seen.has(s.uri) ? "erledigt" : "offen";
+  $("state").className = "badge" + (seen.has(s.uri) ? " done" : "");
+  $("title").textContent = s.title;
+  $("artist").textContent = s.artist;
+  $("genres").innerHTML = "";
+  for (const g of data.genres[s.uri] || []) {
+    const el = document.createElement("span"); el.textContent = g; $("genres").appendChild(el);
+  }
+  $("open").href = "https://open.spotify.com/track/" + trackId(s.uri);
+  $("copy").disabled = i === 0;
+  renderGrid();
+  renderHeader();
+}
+
+function toggle(c) {
+  const s = song();
+  s.tags = s.tags.includes(c) ? s.tags.filter((t) => t !== c) : [...s.tags, c];
+  s.tags = data.categories.filter((x) => s.tags.includes(x)); // Reihenfolge wie Spalten
+  save(false);
+  renderGrid();
+}
+
+function go(to) {
+  if (to < 0 || to >= data.songs.length) return;
+  i = to;
+  localStorage.setItem("tagger-pos", song().uri);
+  render();
+  if (controller) {
+    controller.loadUri(song().uri);
+    if ($("autoplay").checked) controller.play();
   }
 }
+
+function next() {
+  save(true);
+  if (i === data.songs.length - 1) { render(); msg("Das war der letzte Song 🎉"); return; }
+  go(i + 1);
+}
+
+function jumpToOpen() {
+  for (let k = 1; k <= data.songs.length; k++) {
+    const n = (i + k) % data.songs.length;
+    if (!seen.has(data.songs[n].uri)) return go(n);
+  }
+  msg("Alle Songs sind erledigt 🎉");
+}
+
+function copyPrevious() {
+  if (i === 0) return;
+  song().tags = [...data.songs[i - 1].tags];
+  save(false);
+  renderGrid();
+}
+
+document.addEventListener("keydown", (e) => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const k = e.key.toLowerCase();
+  const n = KEYS.indexOf(k);
+  if (n >= 0 && n < data.categories.length) { e.preventDefault(); toggle(data.categories[n]); }
+  else if (k === "enter" || k === "arrowright") { e.preventDefault(); next(); }
+  else if (k === "arrowleft" || k === "backspace") { e.preventDefault(); go(i - 1); }
+  else if (k === "-") { e.preventDefault(); copyPrevious(); }
+  else if (k === " ") { e.preventDefault(); controller && controller.togglePlay(); }
+  else if (k === "arrowup") { e.preventDefault(); seekForward(); }
+});
+
+// Für ↑: Position aus dem Player merken
+let playback = { position: 0 };
+function seekForward() {
+  if (controller) controller.seek(Math.floor(playback.position / 1000) + 30);
+}
+
+// Wenn der Spotify-Player angeklickt wird, bekommt er die Tasten. Hinweis anzeigen.
+window.addEventListener("blur", () => document.body.classList.add("blurred"));
+window.addEventListener("focus", () => document.body.classList.remove("blurred"));
+
+$("prev").onclick = () => go(i - 1);
+$("next").onclick = next;
+$("jump").onclick = jumpToOpen;
+$("copy").onclick = copyPrevious;
+$("autoplay").checked = localStorage.getItem("tagger-autoplay") === "1";
+$("autoplay").onchange = () => localStorage.setItem("tagger-autoplay", $("autoplay").checked ? "1" : "0");
+// Buttons sollen nach dem Klick keine Enter-Taste "schlucken"
+document.querySelectorAll("button, input").forEach((el) => el.addEventListener("mouseup", () => el.blur()));
+
+// Spotify-Player (offizielle Einbettung). Ohne Spotify-Login im Browser spielt er 30-Sekunden-Ausschnitte.
+window.onSpotifyIframeApiReady = (IFrameAPI) => {
+  const start = () => {
+    if (!data) return setTimeout(start, 100);
+    IFrameAPI.createController($("embed"), { uri: song().uri, width: "100%", height: 80 }, (c) => {
+      controller = c;
+      c.addListener("playback_update", (e) => { playback = e.data; });
+    });
+  };
+  start();
+};
 
 async function load() {
   const res = await fetch("/api/data");
   data = await res.json();
+  seen = new Set(data.seen);
+  if (!data.songs.length) { $("title").textContent = "tags.csv ist leer. Zuerst 'python sync.py export'."; return; }
+  // Weitermachen: beim ersten offenen Song, sonst beim zuletzt bearbeiteten
+  const firstOpen = data.songs.findIndex((s) => !seen.has(s.uri));
+  const last = data.songs.findIndex((s) => s.uri === (data.last || localStorage.getItem("tagger-pos")));
+  i = firstOpen >= 0 ? firstOpen : Math.max(last, 0);
   render();
-  if (!data.categories.length) msg("Noch keine Kategorien: oben eine hinzufügen.");
 }
-
-async function save() {
-  if (!dirty) return;
-  const res = await fetch("/api/save", { method: "POST", body: JSON.stringify(data) });
-  if (res.ok) { setDirty(false); msg("Gespeichert ✓ (tags.csv)"); }
-  else msg("Fehler: " + (await res.json()).error, true);
-}
-
-$("addCat").onclick = () => {
-  const name = $("newCat").value.trim();
-  if (!name) return;
-  if (data.categories.includes(name)) return msg("Gibt es schon.", true);
-  if (/[;,"]/.test(name)) return msg("Bitte ohne ; , oder \" im Namen.", true);
-  data.categories.push(name);
-  $("newCat").value = "";
-  setDirty(true);
-  render();
-};
-$("newCat").addEventListener("keydown", (e) => { if (e.key === "Enter") $("addCat").click(); });
-$("search").addEventListener("input", render);
-$("show").addEventListener("change", render);
-$("save").onclick = save;
-document.addEventListener("keydown", (e) => {
-  if ((e.metaKey || e.ctrlKey) && e.key === "s") { e.preventDefault(); save(); }
-});
-window.addEventListener("beforeunload", (e) => { if (dirty) { e.preventDefault(); e.returnValue = ""; } });
-
 load();
 </script>
+<script src="https://open.spotify.com/embed/iframe-api/v1" async></script>
 </body>
 </html>

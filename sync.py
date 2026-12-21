@@ -5,6 +5,9 @@ Hauptprogramm. Aufruf im Terminal (im Projektordner, mit aktivierter Umgebung):
     python sync.py export       Songs aus der Master-Playlist in tags.csv übernehmen
     python sync.py sync         Pro Kategorie eine Unter-Playlist erstellen/aktualisieren
     python sync.py web          Daten für die Web-App erzeugen (web/songs.json)
+    python sync.py update       Alles in einem: export --aufraeumen, sync, Web-Daten,
+                                danach web/songs.json auf GitHub hochladen
+    python sync.py genres       Spotify-Genres als Hinweis fürs Tagging-Tool holen (genres.json)
     python sync.py mix ...      Einen gefilterten Mix als Playlist erstellen (zum Testen)
 
 Beispiele für mix:
@@ -18,7 +21,9 @@ ohne etwas bei Spotify zu ändern.
 import argparse
 import json
 import os
+import subprocess
 import sys
+import webbrowser
 from datetime import date
 
 import filters
@@ -28,6 +33,7 @@ import webdata
 
 TAGS_FILE = "tags.csv"
 STATE_FILE = "playlists.json"      # merkt sich, welche Kategorie welche Playlist-ID hat
+GENRES_FILE = "genres.json"        # optionaler Genre-Hinweis fürs Tagging-Tool
 WEB_DATA_FILE = os.path.join("web", "songs.json")
 WEB_CONFIG_FILE = os.path.join("web", "config.js")
 MIX_NAME = "Mix"
@@ -64,7 +70,7 @@ def get_or_create_playlist(sp, state, key, name, settings, probe):
         print(f"  (würde neue Playlist '{name}' erstellen)")
         return None
     print(f"  Neue Playlist erstellt: {name}")
-    new_id = spc.create_playlist(sp, name, settings["public"])
+    new_id = spc.create_playlist(sp, name, settings["public"] and not settings["shared"])
     state["playlists"][key] = new_id
     return new_id
 
@@ -123,12 +129,19 @@ def cmd_export(args, settings):
     print("Lese Master-Playlist ...")
     master = spc.read_playlist_songs(sp, settings["master"])
     merged, new_count, orphans = tags.merge_with_master(categories, tagged, master)
+    if args.aufraeumen and orphans:
+        merged = merged[:len(merged) - len(orphans)]
+        print(f"{len(orphans)} Songs entfernt, die nicht mehr in der Master-Playlist sind:")
+        for s in orphans:
+            print(f"  - {s['title']} – {s['artist']}")
+        orphans = []
     tags.write_tags(TAGS_FILE, categories, merged)
 
     print(f"{TAGS_FILE} gespeichert: {len(master)} Songs, davon {new_count} neu.")
     if orphans:
         print(f"{len(orphans)} Songs stehen noch in der Tabelle, sind aber nicht mehr in der "
-              "Master-Playlist (am Ende der Tabelle, du kannst sie dort löschen):")
+              "Master-Playlist (am Ende der Tabelle). Entfernen mit "
+              "'python sync.py export --aufraeumen':")
         for s in orphans:
             print(f"  - {s['title']} – {s['artist']}")
     untagged = sum(1 for s in merged if not s["tags"])
@@ -136,10 +149,40 @@ def cmd_export(args, settings):
         print(f"{untagged} Songs haben noch kein Kreuz.")
 
 
+def pull_playlist_edits(sp, settings, state):
+    """
+    Holt Änderungen aus den Unter-Playlists zurück in tags.csv, bevor sie neu
+    geschrieben werden. So gehen Songs, die du oder sie in Spotify oder in der App
+    hinzugefügt oder entfernt haben, nicht verloren.
+    """
+    snapshots = state.get("snapshots", {})
+    categories, tagged = tags.read_tags(TAGS_FILE)
+    new_songs, changed = [], False
+    for cat in categories:
+        pid = state["playlists"].get(cat)
+        if not pid or cat not in snapshots or not spc.playlist_exists(sp, pid):
+            continue
+        current = spc.read_playlist_songs(sp, pid)
+        added, removed, new = tags.apply_playlist_edits(tagged, cat, snapshots[cat], current)
+        new_songs += [s for s in new if s not in new_songs]
+        if added or removed:
+            changed = True
+            print(f"  {cat}: {added} hinzugefügt, {removed} entfernt (in Spotify geändert)")
+    if new_songs:
+        print(f"  {len(new_songs)} neue Songs kommen auch in die Master-Playlist:")
+        for s in new_songs:
+            print(f"    + {s['title']} – {s['artist']}")
+        spc.add_songs(sp, settings["master"], [s["uri"] for s in new_songs])
+    if changed:
+        tags.write_tags(TAGS_FILE, categories, tagged)
+
+
 def cmd_sync(args, settings):
     sp = spc.connect(settings)
-    categories, songs = load_tagged_songs_in_master_order(sp, settings)
     state = load_state()
+    if not args.probe:
+        pull_playlist_edits(sp, settings, state)
+    categories, songs = load_tagged_songs_in_master_order(sp, settings)
 
     for cat in categories:
         uris = [s["uri"] for s in songs if cat in s["tags"]]
@@ -149,7 +192,14 @@ def cmd_sync(args, settings):
             continue
         pid = get_or_create_playlist(sp, state, cat, name, settings, args.probe)
         spc.set_playlist_songs(sp, pid, uris)
-        sp.playlist_change_details(pid, description=f"{cat} · {len(uris)} Songs · "
+        state.setdefault("snapshots", {})[cat] = uris  # Stand merken für pull_playlist_edits
+        # Name und Freigabe jedes Mal setzen: so wirken Änderungen an PLAYLIST_PREFIX,
+        # PLAYLISTS_SHARED oder PLAYLISTS_PUBLIC in .env auch auf bestehende Playlists.
+        # Gemeinsame ("collaborative") Playlists sind bei Spotify immer privat.
+        sp.playlist_change_details(pid, name=name,
+                                   public=False if settings["shared"] else settings["public"],
+                                   collaborative=settings["shared"],
+                                   description=f"{cat} · {len(uris)} Songs · "
                                    f"aktualisiert am {date.today():%d.%m.%Y}")
         save_state(state)  # nach jeder Playlist speichern, falls etwas schiefgeht
 
@@ -185,6 +235,50 @@ def cmd_mix(args, settings):
     spc.set_playlist_songs(sp, pid, [s["uri"] for s in result])
     save_state(state)
     print(f"Playlist '{name}' aktualisiert: https://open.spotify.com/playlist/{pid}")
+
+
+GITHUB_UPLOAD = "https://github.com/{repo}/upload/main/web"
+
+
+def cmd_update(args, settings):
+    """
+    Der normale Weg nach jeder Änderung (Songs in Spotify oder Kategorien im Tagging-Tool):
+    1. Master-Playlist neu einlesen, gelöschte Songs entfernen
+    2. Unter-Playlists aktualisieren und web/songs.json schreiben
+    3. GitHub-Upload-Seite und den Ordner mit songs.json öffnen
+    """
+    print("== 1/3 Master-Playlist einlesen")
+    cmd_export(argparse.Namespace(kategorien=None, aufraeumen=True), settings)
+    print("\n== 2/3 Unter-Playlists und Web-Daten")
+    cmd_sync(argparse.Namespace(probe=False), settings)
+    print("\n== 3/3 Web-App aktualisieren")
+    url = GITHUB_UPLOAD.format(repo=os.getenv("GITHUB_REPO", "yakoch16/Spotify-playlist"))
+    print(f"Ziehe die Datei web/songs.json auf diese Seite und klicke 'Commit changes':\n  {url}")
+    print("Nach etwa einer Minute ist die App auf dem Handy aktuell.")
+    webbrowser.open(url)
+    if sys.platform == "darwin":
+        subprocess.run(["open", "-R", WEB_DATA_FILE])  # zeigt songs.json im Finder
+
+
+def cmd_genres(args, settings):
+    """
+    Schreibt genres.json: pro Song die Spotify-Genres seiner Interpreten.
+    Das Tagging-Tool zeigt sie als kleinen Hinweis an. Rein optional.
+    """
+    sp = spc.connect(settings)
+    print("Lese Master-Playlist ...")
+    master = spc.read_playlist_songs(sp, settings["master"])
+    artist_ids = list(dict.fromkeys(a for s in master for a in s["artist_ids"]))
+    print(f"Hole Genres für {len(artist_ids)} Interpreten ...")
+    by_artist = spc.artist_genres(sp, artist_ids)
+    genres = {}
+    for s in master:
+        merged = [g for a in s["artist_ids"] for g in by_artist.get(a, [])]
+        genres[s["uri"]] = list(dict.fromkeys(merged))[:6]
+    with open(GENRES_FILE, "w", encoding="utf-8") as f:
+        json.dump(genres, f, ensure_ascii=False, indent=1)
+    with_genre = sum(1 for g in genres.values() if g)
+    print(f"{GENRES_FILE} gespeichert: {with_genre} von {len(genres)} Songs haben ein Genre.")
 
 
 def cmd_web(args, settings):
@@ -230,6 +324,8 @@ def main():
 
     p = sub.add_parser("export", help="Master-Playlist in tags.csv übernehmen")
     p.add_argument("--kategorien", help='Neue Kategorie-Spalten, z.B. "Dinner,Reggae"')
+    p.add_argument("--aufraeumen", action="store_true",
+                   help="Songs, die nicht mehr in der Master-Playlist sind, aus tags.csv entfernen")
 
     p = sub.add_parser("sync", help="Unter-Playlists erstellen/aktualisieren")
     p.add_argument("--probe", action="store_true", help="nur anzeigen, nichts ändern")
@@ -240,13 +336,15 @@ def main():
     p.add_argument("--probe", action="store_true", help="nur anzeigen, nichts ändern")
 
     sub.add_parser("web", help="Daten für die Web-App erzeugen")
+    sub.add_parser("genres", help="Spotify-Genres fürs Tagging-Tool holen")
+    sub.add_parser("update", help="export + sync + Web-Daten, danach songs.json hochladen")
 
     args = parser.parse_args()
     # Immer im Projektordner arbeiten, egal von wo aus das Skript gestartet wird
     os.chdir(os.path.dirname(os.path.abspath(__file__)))
     settings = spc.load_settings()
     commands = {"check": cmd_check, "export": cmd_export, "sync": cmd_sync,
-                "mix": cmd_mix, "web": cmd_web}
+                "mix": cmd_mix, "web": cmd_web, "genres": cmd_genres, "update": cmd_update}
     commands[args.befehl](args, settings)
 
 
