@@ -254,3 +254,22 @@ Playlists bearbeiten. Geblieben ist ein Bildschirm: Kategorien mit / ohne / auss
   geben. Die App prüft vor dem Öffnen, ob alle Songs drin sind, und entfernt dann den
   vorherigen Mix (`DELETE /me/library`). Umbenannte Mixe bleiben erhalten.
 - Auf einem echten iPhone noch zu bestätigen.
+
+### Diagnose: Mix beim ersten Mal leer, zweiter Versuch 10 bis 15 Sekunden
+Die neue Playlist pro Mix hat nicht gereicht. Der erste Mix war in Spotify leer, obwohl die App
+vorher über die API geprüft hatte, dass alle Songs drin sind. Der Fehler entsteht also zwischen
+Spotifys Servern und der Spotify-App. Andere Entwickler beschreiben dasselbe (spotify/web-api #1404).
+- **Belegt im Code:** Ein zweites Tippen legte jedes Mal eine ganz neue Playlist an und begann
+  damit von vorne. Neu öffnet es denselben Mix nochmals.
+- **Gemessen (simuliert):** 10 Anfragen nacheinander. Bei 0,9 s pro Anfrage sind das 9 s, mit
+  Verzug bei Spotify 14 s. Keine Zeitgrenzen, keine Wiederholung bei 429 oder toter Verbindung.
+  Neu: Zeitgrenzen, Wiederholungen, Anmeldung und Verbindung werden schon beim Öffnen aufgefrischt.
+- **Vermutung, im Test:** Spotify erfährt von der Playlist, solange sie noch leer ist, weil sie
+  beim Anlegen in die Bibliothek kommt. Neu wird sie gleich wieder herausgenommen. Das erfüllt
+  auch den Wunsch, dass Mixe einmalig sind und die Bibliothek nicht füllen.
+- **Test auf dem Handy:** "Diagnose" vergleicht drei Arten je zweimal und schreibt einen Bericht.
+
+### Gelöschte Unter-Playlist
+"Löschen" nimmt eine Playlist bei Spotify nur aus der Bibliothek. `sync` hat sie zwar weiter
+gefüllt, aber nicht zurückgeholt. Jetzt stellt es sie wieder her und wertet das Löschen nicht
+als entfernte Songs (Test in `tests/test_sync.py`).

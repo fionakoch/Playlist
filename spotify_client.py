@@ -141,6 +141,21 @@ def find_my_playlist(sp, name):
     return None
 
 
+def library_playlist_ids(sp):
+    """IDs aller Playlists in deiner Bibliothek."""
+    ids = set()
+    page = sp.current_user_playlists(limit=50)
+    while page:
+        ids.update(pl["id"] for pl in page["items"] if pl)
+        page = sp.next(page) if page.get("next") else None
+    return ids
+
+
+def restore_to_library(sp, playlist_id):
+    """Holt eine gelöschte Playlist zurück ("Löschen" entfernt sie bei Spotify nur aus der Bibliothek)."""
+    sp.current_user_follow_playlist(playlist_id)
+
+
 def create_playlist(sp, name, public, description=""):
     """Erstellt eine neue Playlist auf deinem Account und gibt die ID zurück."""
     pl = sp.current_user_playlist_create(name, public=public, description=description)

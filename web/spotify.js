@@ -55,7 +55,7 @@ export async function login() {
 }
 
 async function requestToken(body) {
-  const res = await fetch(TOKEN_URL, {
+  const res = await fetchWithTimeout(TOKEN_URL, {
     method: "POST",
     headers: { "Content-Type": "application/x-www-form-urlencoded" },
     body: new URLSearchParams({ client_id: clientId(), ...body }),
@@ -89,81 +89,148 @@ export async function handleRedirect() {
   localStorage.removeItem("pkce_verifier");
 }
 
+// Nur eine Erneuerung gleichzeitig: Spotify tauscht dabei das Refresh-Token aus,
+// zwei parallele Anfragen würden sich gegenseitig ungültig machen.
+let refreshing = null;
+
 async function accessToken() {
   if (Date.now() > Number(localStorage.getItem("expires_at") || 0)) {
-    await requestToken({ grant_type: "refresh_token", refresh_token: localStorage.getItem("refresh_token") });
+    refreshing ||= timed("Anmeldung erneuern", () =>
+      requestToken({ grant_type: "refresh_token", refresh_token: localStorage.getItem("refresh_token") }))
+      .finally(() => { refreshing = null; });
+    await refreshing;
   }
   return localStorage.getItem("access_token");
 }
 
-async function api(path, method = "GET", body) {
-  const res = await fetch(API + path, {
+const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+// Zeitmessung für die Diagnose: recorder bekommt (Schritt, Dauer in ms, Ergebnis)
+let recorder = null;
+export const setRecorder = (fn) => { recorder = fn; };
+
+async function timed(step, run) {
+  const t0 = Date.now();
+  try {
+    const result = await run();
+    if (recorder) recorder(step, Date.now() - t0, "ok");
+    return result;
+  } catch (e) {
+    if (recorder) recorder(step, Date.now() - t0, e.message);
+    throw e;
+  }
+}
+
+// Kommt man auf dem iPhone in die App zurück, kann die erste Anfrage auf einer toten
+// Verbindung hängen bleiben. Darum hat jede Anfrage eine Zeitgrenze.
+async function fetchWithTimeout(url, options, ms = 12000) {
+  const abort = new AbortController();
+  const timer = setTimeout(() => abort.abort(), ms);
+  try {
+    return await fetch(url, { ...options, signal: abort.signal });
+  } catch (e) {
+    const err = new Error(e.name === "AbortError" ? "Spotify antwortet nicht. Bitte nochmals versuchen."
+      : "Keine Verbindung zu Spotify. Bitte nochmals versuchen.");
+    err.network = true;
+    throw err;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function apiOnce(path, method, body, ms) {
+  const res = await fetchWithTimeout(API + path, {
     method,
     headers: { Authorization: `Bearer ${await accessToken()}`, "Content-Type": "application/json" },
     body: body ? JSON.stringify(body) : undefined,
-  });
+  }, ms);
   if (res.status === 204) return null;
   const data = await res.json().catch(() => null);
   if (!res.ok) {
     const err = new Error((data && data.error && data.error.message) || `Spotify-Fehler ${res.status}`);
     err.status = res.status;
+    err.retryAfter = Number(res.headers.get("Retry-After")) || 2;
     throw err;
   }
   return data;
 }
 
+// step = Name für die Diagnose. Zu viele Anfragen (429): kurz warten, dann nochmals.
+// Bei Netzfehlern nur wiederholen, was man gefahrlos zweimal schicken kann (also kein POST).
+async function api(step, path, method = "GET", body) {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      return await timed(step, () => apiOnce(path, method, body, method === "POST" ? 12000 : 4000));
+    } catch (e) {
+      if (attempt >= 2) throw e;
+      if (e.status === 429 && e.retryAfter <= 10) await wait(e.retryAfter * 1000);
+      else if (!e.network || method === "POST") throw e;
+    }
+  }
+}
+
 // ---------- Mix ----------
-// Jeder Mix ist eine NEUE Playlist. Früher wurde immer dieselbe neu gefüllt, aber die
-// Spotify-App merkt sich den Inhalt einer Playlist, die sie schon kennt, und zeigte darum
-// manchmal zuerst noch den alten Mix. Eine neue Playlist kann sie noch nicht gespeichert haben.
-// Der vorherige Mix wird danach aus der Bibliothek entfernt, damit es immer nur einen gibt.
+// Ein Mix ist einmalig: eine neue Playlist, die gleich nach dem Anlegen wieder aus der
+// Bibliothek genommen wird. Es gibt sie weiterhin (Öffnen über den Link geht), aber sie
+// verstopft die Bibliothek nicht. Und die Spotify-App erfährt nicht schon von der Playlist,
+// solange sie noch leer ist.
+// Wer einen Mix behalten will, speichert ihn in Spotify selbst.
 
-const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+const libraryPath = (id) => `/me/library?uris=${encodeURIComponent(`spotify:playlist:${id}`)}`;
 
-// Mix-Playlists, die diese App angelegt hat (nur die darf sie wieder entfernen)
-function ownMixes() {
+// Mixe, die noch aus der Bibliothek müssen (aus früheren Versionen oder weil es nicht geklappt hat)
+function pendingMixes() {
   const ids = JSON.parse(localStorage.getItem("mix_ids") || "[]");
-  const old = localStorage.getItem("mix_playlist_id"); // aus früheren Versionen
+  const old = localStorage.getItem("mix_playlist_id");
   return old && !ids.includes(old) ? [old, ...ids] : ids;
 }
 
-function saveMixes(ids) {
+function savePending(ids) {
   localStorage.setItem("mix_ids", JSON.stringify(ids));
   localStorage.removeItem("mix_playlist_id");
 }
 
-async function removeOldMixes(name, keepId) {
-  for (const id of ownMixes()) {
-    if (id === keepId) continue;
+const forget = (id) => savePending(pendingMixes().filter((x) => x !== id));
+
+// Beim Öffnen der App: Verbindung und Anmeldung auffrischen und alte Mixe aufräumen.
+// Umbenannte Mixe bleiben, die wollte jemand behalten.
+export async function warmUp(names) {
+  await api("Verbindung aufwärmen", "/me/playlists?limit=1");
+  for (const id of pendingMixes()) {
     try {
-      const pl = await api(`/playlists/${id}?fields=name`);
-      // Umbenannt heisst: sie will ihn behalten. Dann nicht anrühren.
-      if (pl.name === name) await api(`/me/library?uris=${encodeURIComponent(`spotify:playlist:${id}`)}`, "DELETE");
+      const pl = await api("Alten Mix prüfen", `/playlists/${id}?fields=name`);
+      if (names.includes(pl.name)) await api("Alten Mix entfernen", libraryPath(id), "DELETE");
+      forget(id);
     } catch (e) {
-      if (e.status !== 404) continue; // z.B. kein Netz: beim nächsten Mix nochmals versuchen
+      if (e.status === 404) forget(id);
     }
-    saveMixes(ownMixes().filter((x) => x !== id));
   }
 }
 
 // Spotify braucht manchmal einen Moment. Erst weitermachen, wenn wirklich alle Songs drin sind.
-async function waitUntilComplete(id, uris) {
+async function waitUntilComplete(id, count) {
   for (let attempt = 0; attempt < 6; attempt++) {
     if (attempt) await wait(400 * attempt);
-    const page = await api(`/playlists/${id}/items?limit=1`);
-    if (page && page.total === uris.length) return;
+    const page = await api("Songs zählen", `/playlists/${id}/items?limit=1`);
+    if (page && page.total === count) return;
   }
   throw new Error("Spotify hat nicht alle Songs übernommen. Bitte nochmals versuchen.");
 }
 
 // Neuen Mix anlegen, füllen und prüfen. Gibt die Playlist-ID zurück.
-export async function createMix(name, uris) {
-  const pl = await api("/me/playlists", "POST", { name, public: false, description: "Mit der App erstellt." });
-  saveMixes([...ownMixes(), pl.id]); // sofort merken, damit auch ein abgebrochener Mix später verschwindet
+// keepInLibrary und waitMs braucht nur der Test in diag.js.
+export async function createMix(name, uris, { keepInLibrary = false, waitMs = 0 } = {}) {
+  const { id } = await api("Playlist anlegen", "/me/playlists", "POST",
+    { name, public: false, description: "Mit der App erstellt." });
+  savePending([...pendingMixes(), id]); // falls etwas abbricht, räumt warmUp() später auf
+
+  if (!keepInLibrary) await api("Aus Bibliothek nehmen", libraryPath(id), "DELETE");
   for (let i = 0; i < uris.length; i += 100) {
-    await api(`/playlists/${pl.id}/items`, "POST", { uris: uris.slice(i, i + 100) });
+    await api(`Songs ab ${i + 1}`, `/playlists/${id}/items`, "POST", { uris: uris.slice(i, i + 100) });
   }
-  await waitUntilComplete(pl.id, uris);
-  await removeOldMixes(name, pl.id);
-  return pl.id;
+  await waitUntilComplete(id, uris.length);
+
+  if (!keepInLibrary) forget(id);
+  if (waitMs) await wait(waitMs);
+  return id;
 }

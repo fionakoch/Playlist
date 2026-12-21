@@ -25,8 +25,9 @@ Unter-Playlists auf Spotify          web/songs.json → Web-App (PWA)
   JavaScript, geprüft mit gemeinsamen Testfällen.
 - **Web-App** (`web/`): statische Seite, als App auf dem Homescreen, mit genau einer Aufgabe:
   Kategorien wählen (mit, ohne, Ausnahmen) und daraus einen Mix in Spotify machen. Login
-  einmalig per PKCE, ohne Server und ohne Secret. Jeder Mix ist eine neue Playlist, der
-  vorherige wird entfernt. So zeigt Spotify nie einen veralteten, zwischengespeicherten Mix.
+  einmalig per PKCE, ohne Server und ohne Secret. Jeder Mix ist einmalig: eine neue
+  Playlist, die nicht in der Bibliothek landet. Behalten: in Spotify selbst speichern.
+  Unter "Diagnose" misst die App jeden Schritt (vorübergehend, für die Fehlersuche).
 - **Tagging-Tool** (`tagger.py`): lokale Browser-Oberfläche zum Kreuze-Setzen.
 
 ## Setup
@@ -76,7 +77,7 @@ bestehende Playlists (Name und öffentlich/privat werden jedes Mal gesetzt).
 Die Unter-Playlists sind **gemeinsame Playlists** (Spotify: "collaborative", immer privat).
 Beide können Songs hinzufügen und entfernen, direkt in Spotify.
 `python sync.py update` holt diese Änderungen zuerst in `tags.csv` zurück und schreibt die
-Playlists erst danach neu. Ein Song, der dort neu dazukommt, landet auch in der Master-Playlist.
+Playlists erst danach neu. Aus der Bibliothek gelöschte Unter-Playlists stellt es wieder her. Ein Song, der dort neu dazukommt, landet auch in der Master-Playlist.
 Abschalten mit `PLAYLISTS_SHARED=false` in `.env`.
 
 ### Übergabe-Checkliste

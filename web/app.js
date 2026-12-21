@@ -1,6 +1,7 @@
 // Die ganze App: Kategorien wählen (mit / ohne / ausser) und daraus einen Mix in Spotify machen.
 import { filterSongs } from "./filter.js";
 import * as spotify from "./spotify.js";
+import * as diag from "./diag.js";
 
 const $ = (id) => document.getElementById(id);
 
@@ -25,17 +26,11 @@ function describe(rule) {
   return (rule.include.join(", ") || "Alles") + (out.length ? `, ohne ${out.join(", ")}` : "");
 }
 
-function setStatus(text, { error = false, link = null } = {}) {
+function setStatus(text, { error = false } = {}) {
   const el = $("status");
   el.textContent = text;
   el.className = "status" + (error ? " error" : "");
   el.hidden = !text;
-  if (link) {
-    const a = document.createElement("a");
-    a.href = link;
-    a.textContent = "Mix öffnen";
-    el.append(" ", a);
-  }
 }
 
 function changed() {
@@ -95,6 +90,8 @@ function render() {
   $("count").textContent = `${n} ${n === 1 ? "Song" : "Songs"}`;
   $("rule").textContent = describe(rule);
   $("create").disabled = busy || n === 0;
+  $("create").textContent = busy ? "Einen Moment ..." : readyMix() ? "Mix nochmals öffnen" : "Mix in Spotify öffnen";
+  $("again").hidden = busy || !readyMix();
   $("reset").hidden = !Object.keys(state.modes).length;
   $("shuffle").setAttribute("aria-pressed", String(shuffleOn()));
   $("logout").hidden = !spotify.isLoggedIn();
@@ -111,29 +108,65 @@ function shuffled(list) {
   return a;
 }
 
+const mixUris = () => {
+  const uris = filterSongs(data.songs, currentRule()).map((s) => s.uri);
+  return shuffleOn() ? shuffled(uris) : uris;
+};
+
+// Der zuletzt erstellte Mix. Solange die Auswahl gleich bleibt, öffnet der Knopf wieder genau
+// diesen, statt nochmals von vorne anzufangen.
+const mixKey = () => JSON.stringify([currentRule(), shuffleOn(), data.generated]);
+function readyMix() {
+  const m = JSON.parse(localStorage.getItem("ready_mix") || "null");
+  return m && m.key === mixKey() && Date.now() - m.t < 30 * 60 * 1000 ? m : null;
+}
+
+function openInSpotify(id) {
+  diag.opened();
+  location.href = `spotify:playlist:${id}`;
+}
+
+function needLogin() {
+  if (spotify.isLoggedIn()) return false;
+  sessionStorage.setItem("after_login", "1");
+  setStatus("Einmalig bei Spotify anmelden ...");
+  spotify.login().catch((e) => setStatus(e.message, { error: true })); // verlässt die Seite und kommt zurück
+  return true;
+}
+
 async function createMix() {
-  if (busy) return;
+  if (busy || needLogin()) return;
+  const ready = readyMix();
+  if (ready) {
+    diag.start("nochmals geöffnet", 0);
+    openInSpotify(ready.id);
+    return;
+  }
   busy = true;
+  setStatus("Mix wird erstellt ...");
   render();
+  const key = mixKey(), uris = mixUris();
+  diag.start("normal", uris.length);
   try {
-    if (!spotify.isLoggedIn()) {
-      sessionStorage.setItem("after_login", "1");
-      setStatus("Einmalig bei Spotify anmelden ...");
-      await spotify.login(); // verlässt die Seite und kommt zurück
-      return;
-    }
-    setStatus("Mix wird erstellt ...");
-    const uris = filterSongs(data.songs, currentRule()).map((s) => s.uri);
-    const id = await spotify.createMix(`${data.prefix}Mix`, shuffleOn() ? shuffled(uris) : uris);
-    const link = `spotify:playlist:${id}`;
-    setStatus("Fertig! Spotify geht nicht auf?", { link });
-    location.href = link;
+    const id = await spotify.createMix(`${data.prefix}Mix`, uris);
+    localStorage.setItem("ready_mix", JSON.stringify({ id, key, t: Date.now() }));
+    setStatus("Fertig! Mit dem Knopf öffnest du den gleichen Mix nochmals.");
+    openInSpotify(id);
   } catch (e) {
+    diag.failed(e.message);
     setStatus("Hat nicht geklappt: " + e.message, { error: true });
   } finally {
     busy = false;
     render();
   }
+}
+
+// Beim Öffnen und bei jeder Rückkehr: Anmeldung und Verbindung auffrischen, bevor jemand tippt.
+let lastWarmUp = 0;
+function warmUp() {
+  if (busy || !spotify.isLoggedIn() || Date.now() - lastWarmUp < 20000) return;
+  lastWarmUp = Date.now();
+  spotify.warmUp([`${data.prefix}Mix`, ...diag.TEST_NAMES]).catch(() => {}).finally(render);
 }
 
 // Updates: beim Öffnen und bei jeder Rückkehr in die App nach einer neuen Version fragen.
@@ -188,8 +221,17 @@ async function main() {
     localStorage.setItem("shuffle", shuffleOn() ? "0" : "1");
     changed();
   });
+  $("again").addEventListener("click", () => { localStorage.removeItem("ready_mix"); createMix(); });
+  diag.init({
+    isBusy: () => busy, setBusy: (b) => { busy = b; render(); },
+    needLogin, openInSpotify, uris: mixUris,
+  });
   $("logout").addEventListener("click", () => { spotify.logout(); location.reload(); });
   render();
+  warmUp();
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible") { render(); warmUp(); }
+  });
 }
 
 main();

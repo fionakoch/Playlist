@@ -32,7 +32,10 @@
     <p class="hint">Einmal tippen: <b class="g">mit</b>, zweimal: <b class="r">ohne</b>, dreimal: egal.</p>
     <div id="chips" class="chips"></div>
     <div id="exceptions"></div>
-    <button id="logout" class="textbtn center" hidden>Von Spotify abmelden</button>
+    <div class="links">
+      <button id="diagOpen" class="textbtn">Diagnose</button>
+      <button id="logout" class="textbtn" hidden>Von Spotify abmelden</button>
+    </div>
   </main>
 
   <footer>
@@ -48,7 +51,18 @@
       </button>
     </div>
     <button id="create" class="primary">Mix in Spotify öffnen</button>
+    <button id="again" class="textbtn center" hidden>Neuen Mix mit dieser Auswahl machen</button>
   </footer>
+
+  <!-- Vorübergehend: Test, wie sich ein neuer Mix am zuverlässigsten öffnet -->
+  <section id="diag" class="diag" hidden>
+    <div class="headrow"><h2>Diagnose</h2><button id="diagClose" class="textbtn">Schliessen</button></div>
+    <p id="diagText" class="hint"></p>
+    <div id="diagAsk" class="answers" hidden></div>
+    <button id="diagRun" class="primary"></button>
+    <button id="diagCopy" class="textbtn center">Bericht kopieren</button>
+    <textarea id="diagLog" readonly rows="14" aria-label="Bericht"></textarea>
+  </section>
 
   <script type="module" src="app.js"></script>
 </body>
