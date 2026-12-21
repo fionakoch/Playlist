@@ -29,8 +29,11 @@ Unter-Playlists auf Spotify          web/songs.json → Web-App (PWA)
   Lieblings-Mixe lassen sich als Favoriten speichern.
 - **Songlisten in der App**: Jede Playlist (auch "Alles" und der eigene Mix) lässt sich in der
   App als Liste öffnen und durchsuchen. Tippen spielt den Song (danach geht es in der Liste
-  weiter), ＋ hängt ihn an die Spotify-Warteschlange. Braucht Spotify Premium und eine
-  offene Spotify-App auf irgendeinem Gerät.
+  weiter), nach rechts wischen hängt ihn an die Warteschlange. Braucht Spotify Premium.
+- **Abspielen direkt in der App**: Die App startet beim ersten Tippen einen eigenen
+  Spotify-Player (Web Playback SDK) und spielt dort. Geht das im Browser nicht, spielt sie
+  über die Spotify-App (Spotify Connect). Im grossen Player lässt sich das umstellen.
+  Auf dem iPhone ist das Spielen im Hintergrund / bei gesperrtem Bildschirm nicht verlässlich.
 - **Favoriten**: ♡ bei jedem Song, gespeichert als private Playlist "… Favoriten" im Account
   der Person, die in der App angemeldet ist.
 - **Suche**: zuerst in der eigenen Sammlung, dann in ganz Spotify (10 Treffer pro Seite,
