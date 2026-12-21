@@ -16,28 +16,17 @@ Master-Playlist (Spotify)
         │  python sync.py sync          python sync.py web
         ▼                                    ▼
 Unter-Playlists auf Spotify          web/songs.json → Web-App (PWA)
-"Für … – Dinner", "– Reggae" …       Knöpfe + eigener Filter-Mix
+"Für … – Dinner", "– Reggae" …       eigener Filter-Mix
 ```
 
 - **Python-Skript** (`sync.py`): liest die Master-Playlist, pflegt die Tabelle und
   erstellt pro Kategorie eine Spotify-Playlist.
 - **Filter-Logik** (`filters.py` und `web/filter.js`): gleiche Regeln in Python und
   JavaScript, geprüft mit gemeinsamen Testfällen.
-- **Web-App** (`web/`): statische Seite, als App auf dem Homescreen. Feste
-  Playlists öffnen direkt in Spotify; ein eigener Mix wird per einmaligem
-  Spotify-Login (PKCE, ohne Server und ohne Secret) in eine "Mix"-Playlist geschrieben.
-  Lieblings-Mixe lassen sich als Favoriten speichern.
-- **Songlisten in der App**: Jede Playlist (auch "Alles" und der eigene Mix) lässt sich in der
-  App als Liste öffnen und durchsuchen. Tippen spielt den Song (danach geht es in der Liste
-  weiter), nach rechts wischen hängt ihn an die Warteschlange. Braucht Spotify Premium.
-- **Abspielen direkt in der App**: Die App startet beim ersten Tippen einen eigenen
-  Spotify-Player (Web Playback SDK) und spielt dort. Geht das im Browser nicht, spielt sie
-  über die Spotify-App (Spotify Connect). Im grossen Player lässt sich das umstellen.
-  Auf dem iPhone ist das Spielen im Hintergrund / bei gesperrtem Bildschirm nicht verlässlich.
-- **Favoriten**: ♡ bei jedem Song, gespeichert als private Playlist "… Favoriten" im Account
-  der Person, die in der App angemeldet ist.
-- **Suche**: zuerst in der eigenen Sammlung, dann in ganz Spotify (10 Treffer pro Seite,
-  so viel erlaubt Spotify seit 2026).
+- **Web-App** (`web/`): statische Seite, als App auf dem Homescreen, mit genau einer Aufgabe:
+  Kategorien wählen (mit, ohne, Ausnahmen) und daraus einen Mix in Spotify machen. Login
+  einmalig per PKCE, ohne Server und ohne Secret. Jeder Mix ist eine neue Playlist, der
+  vorherige wird entfernt. So zeigt Spotify nie einen veralteten, zwischengespeicherten Mix.
 - **Tagging-Tool** (`tagger.py`): lokale Browser-Oberfläche zum Kreuze-Setzen.
 
 ## Setup
@@ -85,17 +74,16 @@ bestehende Playlists (Name und öffentlich/privat werden jedes Mal gesetzt).
 
 ### Gemeinsame Playlists
 Die Unter-Playlists sind **gemeinsame Playlists** (Spotify: "collaborative", immer privat).
-Beide können Songs hinzufügen und entfernen, in Spotify oder in der App (⋯ bei jedem Song).
+Beide können Songs hinzufügen und entfernen, direkt in Spotify.
 `python sync.py update` holt diese Änderungen zuerst in `tags.csv` zurück und schreibt die
 Playlists erst danach neu. Ein Song, der dort neu dazukommt, landet auch in der Master-Playlist.
 Abschalten mit `PLAYLISTS_SHARED=false` in `.env`.
 
 ### Übergabe-Checkliste
 - [ ] Ihre Spotify-E-Mail im Developer Dashboard unter User Management eintragen
-      (für Abspielen, Favoriten, Suche und Bearbeiten in der App).
+      (damit sie in der App Mixe erstellen kann).
 - [ ] In der Spotify-App bei jeder Unter-Playlist: ⋯ → "Mitwirkende einladen" → Link an sie.
       Sie tippt jeden Link einmal an. (Spotify bietet dafür keine Schnittstelle.)
-- [ ] Master-Playlist ebenfalls gemeinsam machen oder öffentlich, damit "Alles" für sie aufgeht.
 - [ ] Auf ihrem Handy https://yakoch16.github.io/Spotify-playlist/ öffnen,
       "Zum Home-Bildschirm" hinzufügen.
 

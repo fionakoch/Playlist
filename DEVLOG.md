@@ -239,3 +239,18 @@ Rückmeldung Yannick: Die Animation beim Hinzufügen zur Warteschlange war "pret
   und ein Wischen startet keinen Song mehr.
 - ⋯-Menü: Das Menü gleitet nach unten weg, dann kommt die Bestätigung.
 - Bestätigung jetzt unten über dem Mini-Player (weisser Balken mit Cover), gleitet hoch und blendet aus.
+
+## 21. Dezember 2026 (später Abend): Zurück zum Kern
+
+Entscheid Yannick nach dem Test: zu ambitioniert. Die App soll nur noch Mixe erstellen, das
+dafür sauber. Entfernt: Player in der App, Songlisten, Warteschlange, Suche, Favoriten,
+Playlists bearbeiten. Geblieben ist ein Bildschirm: Kategorien mit / ohne / ausser, Zufall, Knopf.
+
+### Problem: Spotify zeigte manchmal erst beim 2. oder 3. Öffnen den neuen Mix
+- **Vermutete Ursache:** Die App hat immer dieselbe Playlist neu gefüllt. Die Spotify-App speichert
+  bekannte Playlists zwischen und zeigt beim Öffnen zuerst den gespeicherten Stand. Im
+  Spotify-Forum ist das für iOS beschrieben: aktuell erst nach Öffnen und Schliessen.
+- **Lösung:** Jeder Mix ist eine neue Playlist mit neuer ID, davon kann es keinen alten Stand
+  geben. Die App prüft vor dem Öffnen, ob alle Songs drin sind, und entfernt dann den
+  vorherigen Mix (`DELETE /me/library`). Umbenannte Mixe bleiben erhalten.
+- Auf einem echten iPhone noch zu bestätigen.
