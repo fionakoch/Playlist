@@ -119,14 +119,28 @@ const listLink = (key) => `#/liste/${encodeURIComponent(key)}`;
 const songsLabel = (n) => `${n} ${n === 1 ? "Song" : "Songs"}`;
 
 // ---------- Hinweis oben ----------
+// Wie in Spotify unten über dem Player: kurz hochgleiten, stehen bleiben, wegblenden.
 let toastTimer = null;
-function toast(text, error = false) {
+function toast(text, error = false, song = null) {
   const el = $("toast");
-  el.textContent = text;
   el.className = "toast" + (error ? " error" : "");
+  el.innerHTML = "";
+  if (song) {
+    const c = songCover(song);
+    c.classList.add("tcv");
+    el.appendChild(c);
+  }
+  const t = document.createElement("span");
+  t.textContent = text;
+  el.appendChild(t);
   el.hidden = false;
+  void el.offsetWidth; // Animation neu starten
+  el.classList.add("show");
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => { el.hidden = true; }, error ? 6000 : 2200);
+  toastTimer = setTimeout(() => {
+    el.classList.remove("show");
+    toastTimer = setTimeout(() => { el.hidden = true; }, 250);
+  }, error ? 5000 : 2200);
 }
 
 // Vor dem ersten Abspielen einmal bei Spotify anmelden; danach geht es auf derselben Seite weiter.
@@ -200,7 +214,7 @@ async function queueSong(song) {
   if (!ensureLogin()) return;
   try {
     await spotify.addToQueue(song.uri);
-    toast(`In der Warteschlange: ${song.title}`);
+    toast("Zur Warteschlange hinzugefügt", false, song);
   } catch (e) { reportError(e, song.uri); }
 }
 
@@ -236,7 +250,7 @@ async function toggleFavorite(song) {
       await spotify.addSongs(favId, [song.uri]);
       favUris.add(song.uri);
       favSongs = [song, ...favSongs.filter((s) => s.uri !== song.uri)];
-      toast("Zu Favoriten hinzugefügt");
+      toast("Zu Favoriten hinzugefügt", false, song);
     }
     document.querySelectorAll(`.songs li[data-uri="${CSS.escape(song.uri)}"] .h`)
       .forEach((h) => { h.innerHTML = favUris.has(song.uri) ? icon("heartOn", 16) : ""; });
@@ -250,9 +264,10 @@ async function toggleFavorite(song) {
 function songRow(song, following, from) {
   const li = document.createElement("li");
   li.dataset.uri = song.uri;
-  li.innerHTML = `<button class="play"><span class="txt"><div class="t"></div><div class="a"></div></span></button>
+  li.innerHTML = `<div class="qbg">${icon("queue", 24)}</div>
+    <div class="row"><button class="play"><span class="txt"><div class="t"></div><div class="a"></div></span></button>
     <span class="h"></span>
-    <button class="iconbtn m" aria-label="Mehr">${icon("more", 20)}</button>`;
+    <button class="iconbtn m" aria-label="Mehr">${icon("more", 20)}</button></div>`;
   const cv = songCover(song);
   cv.classList.add("cv");
   li.querySelector(".play").prepend(cv);
@@ -260,25 +275,67 @@ function songRow(song, following, from) {
   li.querySelector(".t").textContent = cleanTitle(song.title);
   li.querySelector(".a").textContent = song.artist;
   if (favUris.has(song.uri)) li.querySelector(".h").innerHTML = icon("heartOn", 16);
-  li.querySelector(".play").addEventListener("click", () => playSongs([song, ...following], from));
-  li.querySelector(".m").addEventListener("click", () => openSongSheet(song));
-  // Nach rechts wischen = Warteschlange (wie in Spotify)
-  let x0 = null, y0 = null;
-  li.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
-  li.addEventListener("touchmove", (e) => {
-    if (x0 === null) return;
-    const dx = e.touches[0].clientX - x0, dy = Math.abs(e.touches[0].clientY - y0);
-    if (dy > 20 && dx < 20) { x0 = null; li.style.transform = ""; return; } // scrollt nur
-    const d = Math.max(0, Math.min(90, dx));
-    li.style.transform = `translateX(${d}px)`;
-    li.classList.toggle("swipe", d > 70);
-  }, { passive: true });
-  li.addEventListener("touchend", () => {
-    if (li.classList.contains("swipe")) queueSong(song);
-    li.style.transform = "";
-    li.classList.remove("swipe");
-    x0 = null;
+  li.querySelector(".play").addEventListener("click", () => {
+    if (li.dataset.swiped) return; // war ein Wischen, kein Tippen
+    playSongs([song, ...following], from);
   });
+  li.querySelector(".m").addEventListener("click", () => openSongSheet(song));
+  addSwipeToQueue(li, song);
+  return li;
+}
+
+// Nach rechts wischen = Warteschlange (wie in Spotify):
+// Die Zeile folgt dem Finger, darunter erscheint ein grüner Streifen mit dem Warteschlangen-Icon.
+// Ab 80 px "rastet" es ein (Icon springt, Handy vibriert, wo möglich). Loslassen: Zeile federt zurück.
+const SWIPE_ARM = 80;
+function addSwipeToQueue(li, song) {
+  const row = li.querySelector(".row");
+  let x0 = 0, y0 = 0, mode = null, armed = false, dx = 0;
+  const setX = (x) => {
+    row.style.transform = `translate3d(${x}px,0,0)`;
+    li.style.setProperty("--p", Math.min(1, x / SWIPE_ARM).toFixed(3));
+  };
+  li.addEventListener("touchstart", (e) => {
+    x0 = e.touches[0].clientX; y0 = e.touches[0].clientY;
+    mode = null; armed = false; dx = 0;
+    delete li.dataset.swiped;
+    row.style.transition = "none";
+  }, { passive: true });
+  li.addEventListener("touchmove", (e) => {
+    const mx = e.touches[0].clientX - x0, my = e.touches[0].clientY - y0;
+    if (!mode) {
+      if (Math.abs(mx) < 8 && Math.abs(my) < 8) return;
+      mode = mx > 0 && Math.abs(mx) > Math.abs(my) * 1.2 ? "swipe" : "scroll";
+      if (mode === "swipe") li.classList.add("swiping");
+    }
+    if (mode !== "swipe") return;
+    if (e.cancelable) e.preventDefault(); // Seite nicht seitlich mitziehen
+    // bis zur Schwelle 1:1, danach mit Widerstand (Gummiband)
+    dx = mx <= SWIPE_ARM ? Math.max(0, mx) : SWIPE_ARM + (mx - SWIPE_ARM) * 0.35;
+    setX(dx);
+    const nowArmed = dx >= SWIPE_ARM;
+    if (nowArmed !== armed) {
+      armed = nowArmed;
+      li.classList.toggle("armed", armed);
+      if (armed && navigator.vibrate) navigator.vibrate(8);
+    }
+  }, { passive: false });
+  const end = () => {
+    if (mode !== "swipe") { mode = null; return; }
+    li.dataset.swiped = "1";
+    setTimeout(() => delete li.dataset.swiped, 400);
+    row.style.transition = "transform .38s cubic-bezier(.2,.8,.2,1)";
+    setX(0);
+    li.classList.remove("swiping", "armed");
+    if (armed) {
+      li.classList.add("queued");
+      setTimeout(() => li.classList.remove("queued"), 700);
+      queueSong(song);
+    }
+    mode = null; armed = false;
+  };
+  li.addEventListener("touchend", end);
+  li.addEventListener("touchcancel", end);
   return li;
 }
 
@@ -322,7 +379,10 @@ function openSheet({ head, items }) {
 }
 
 function closeSheet() {
-  $("sheet").hidden = true;
+  const sh = $("sheet");
+  if (sh.hidden || sh.classList.contains("closing")) return;
+  sh.classList.add("closing");
+  setTimeout(() => { sh.hidden = true; sh.classList.remove("closing"); }, 220);
   if (location.hash.startsWith("#/liste/")) renderListSongs(); // z.B. entfernte Songs ausblenden
 }
 
@@ -330,7 +390,7 @@ function openSongSheet(song) {
   const known = data.songs.find((s) => s.uri === song.uri);
   const tagsNow = known ? known.tags : [];
   const items = [
-    { icon: "queue", text: "Zur Warteschlange hinzufügen", run: () => { queueSong(song); closeSheet(); } },
+    { icon: "queue", text: "Zur Warteschlange hinzufügen", run: () => { closeSheet(); setTimeout(() => queueSong(song), 120); } },
     { icon: favUris.has(song.uri) ? "heartOn" : "heart", on: favUris.has(song.uri),
       text: favUris.has(song.uri) ? "Aus Favoriten entfernen" : "Zu Favoriten hinzufügen",
       run: async () => { closeSheet(); await toggleFavorite(song); } },

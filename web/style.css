@@ -132,12 +132,26 @@ i[data-icon] { display: inline-flex; }
 .toptitle { font-size: 16px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 .songs { list-style: none; margin: 0; padding: 0; }
-.songs li {
+.songs li { position: relative; overflow: hidden; }
+.songs .row {
   display: grid; grid-template-columns: 1fr auto auto; align-items: center;
-  height: 64px; padding: 0 4px 0 16px; position: relative; transition: transform .15s, background .15s;
+  height: 64px; padding: 0 4px 0 16px; position: relative; z-index: 1; background: var(--bg);
+  will-change: transform;
 }
-.songs li:active { background: #1a1a1a; }
-.songs li.swipe { background: linear-gradient(90deg, #1d6b37, transparent 70%); }
+.songs .row:active { background: #1a1a1a; }
+.songs li.swiping .row { background: #1a1a1a; }
+/* grüner Streifen unter der Zeile beim Wischen */
+.qbg {
+  position: absolute; inset: 0; display: flex; align-items: center; padding-left: 26px;
+  background: #1a3d27; color: #fff; opacity: 0; transition: background .15s, opacity .15s;
+}
+.songs li.swiping .qbg { opacity: 1; }
+.qbg .ic { transform: scale(calc(.6 + .4 * var(--p, 0))); opacity: calc(.35 + .65 * var(--p, 0)); transition: transform .18s cubic-bezier(.3,1.6,.5,1); }
+.songs li.armed .qbg { background: var(--green); color: #000; }
+.songs li.armed .qbg .ic { transform: scale(1.18); opacity: 1; }
+/* kurzes Aufleuchten nach dem Hinzufügen */
+.songs li.queued .row { animation: queued .7s ease-out; }
+@keyframes queued { 0% { background: #1d4a2c; } 100% { background: var(--bg); } }
 .songs .play { display: flex; align-items: center; gap: 12px; min-width: 0; text-align: left; height: 100%; }
 .txt { min-width: 0; flex: 1; }
 .t { font-size: 16px; line-height: 20px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -276,10 +290,22 @@ i[data-icon] { display: inline-flex; }
 .devicebtn { margin: 18px auto 0; display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; color: var(--green); }
 .devicebtn.ext { color: rgba(255,255,255,.75); }
 
-/* ---------- Hinweis oben ---------- */
+/* ---------- Hinweis unten (über Player und Tabs), wie in Spotify ---------- */
 .toast {
-  position: fixed; left: 12px; right: 12px; top: calc(10px + var(--safe-t)); z-index: 40;
-  background: #fff; color: #000; padding: 12px 16px; border-radius: 8px; font-size: 14px; font-weight: 600;
-  box-shadow: 0 8px 24px rgba(0,0,0,.5);
+  position: fixed; left: 8px; right: 8px; z-index: 40;
+  bottom: calc(var(--nav) + var(--safe-b) + 12px);
+  display: flex; align-items: center; gap: 12px; min-height: 48px;
+  background: #fff; color: #000; padding: 8px 16px 8px 8px; border-radius: 8px;
+  font-size: 14px; font-weight: 600; box-shadow: 0 8px 24px rgba(0,0,0,.5);
+  opacity: 0; transform: translateY(16px) scale(.98);
+  transition: opacity .2s ease, transform .28s cubic-bezier(.2,.9,.3,1.2);
 }
+.toast:not(:has(.tcv)) { padding-left: 16px; }
+body.has-player .toast { bottom: calc(var(--nav) + var(--safe-b) + 72px); }
+.toast.show { opacity: 1; transform: none; }
 .toast.error { background: #f3c1c6; }
+.toast .tcv { width: 32px; height: 32px; border-radius: 2px; flex: none; }
+.sheet.closing { animation: fade .22s ease forwards; }
+.sheet.closing .sheetbox { animation: down .22s cubic-bezier(.4,0,1,1) forwards; }
+@keyframes down { to { transform: translateY(100%); } }
+@keyframes fade { to { background: rgba(0,0,0,0); } }

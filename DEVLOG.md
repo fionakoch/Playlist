@@ -228,3 +228,14 @@ Rückmeldung Yannick: "sieht schrecklich aus". Überarbeitet nach dem Vorbild de
 - Suche mit weissem Suchfeld und farbigen Playlist-Karten.
 - Der Mix-Filter hat einen eigenen Tab und spielt jetzt in der App statt eine Playlist zu öffnen.
 - SVG-Icons statt Emoji, einheitliche Schrift, Bottom-Sheet-Menü mit Häkchen pro Playlist.
+
+### Warteschlange: Animation wie in Spotify
+Rückmeldung Yannick: Die Animation beim Hinzufügen zur Warteschlange war "pretty bad"
+(Zeile ruckte nur seitlich, Hinweis oben am Bildschirmrand).
+- Wischen nach rechts: Die Zeile folgt dem Finger, darunter erscheint ein Streifen mit dem
+  Warteschlangen-Icon, das mitwächst. Ab 80 px rastet es ein (Streifen wird grün, Icon springt,
+  kurze Vibration auf Android), danach Gummiband-Widerstand. Loslassen: Zeile gleitet weich zurück,
+  kurzes grünes Aufleuchten. Senkrechtes Scrollen wird erkannt und nicht als Wischen gezählt,
+  und ein Wischen startet keinen Song mehr.
+- ⋯-Menü: Das Menü gleitet nach unten weg, dann kommt die Bestätigung.
+- Bestätigung jetzt unten über dem Mini-Player (weisser Balken mit Cover), gleitet hoch und blendet aus.
