@@ -196,3 +196,46 @@ sofort stimmen.
   Warteschlange, Favorit, in Spotify öffnen, zu Playlists hinzufügen/entfernen.
   Nach rechts wischen stellt den Song in die Warteschlange.
 - **Mini-Player** unten: zeigt, was gerade läuft (`GET /me/player`), mit Zurück/Pause/Weiter.
+
+## 21./22. Dezember 2026: Abspielen in der App, neues Design
+
+### Kann die App selbst Musik abspielen?
+Abklärung (Spotify-Doku, Entwickler-Forum, WebKit-Bugs):
+- Der einzige erlaubte Weg ist das **Web Playback SDK**: die Web-App wird selbst zu einem
+  Spotify-Gerät. Laut Doku auch auf Android und iOS, nur mit Premium.
+- Auf dem iPhone gibt es viele Berichte, dass es stumm bleibt oder hängt; der erste Song muss
+  mit einem Tippen starten (Autoplay-Regel von Apple). Im Hintergrund / bei gesperrtem
+  Bildschirm ist es nicht verlässlich. Auf Android klappt es meist.
+- Spotify-Embeds spielen auf dem iPhone nur 30-Sekunden-Vorschauen, `preview_url` ist für
+  neue Apps weg. Andere Wege (Streams abgreifen) verbieten die Nutzungsbedingungen.
+- **Warum die App bisher zu Spotify sprang:** Sie hat nur die Spotify-App ferngesteuert.
+  Ist dort nichts aktiv, meldet Spotify "kein Gerät", und die App hat dann Spotify geöffnet.
+
+Lösung: `web/player.js` erstellt den Player im ersten Tippen (iPhone-Regel), wartet bis
+6 Sekunden auf "bereit" und spielt dann mit `device_id` dort. Klappt das nicht, geht es wie
+bisher über Spotify Connect. Im grossen Player kann man "In dieser App" oder "Über die
+Spotify-App" wählen. Neue Login-Rechte `streaming user-read-email user-read-private`
+(einmal neu anmelden).
+
+### Neues Design
+Rückmeldung Yannick: "sieht schrecklich aus". Überarbeitet nach dem Vorbild der Spotify-App:
+- Navigation unten (Start / Suche / Mix) statt "Zurück"-Links, Mini-Player darüber,
+  antippen öffnet den grossen Player (Cover, Fortschritt, Steuerung, Gerät).
+- Start: Begrüssung, 2-spaltige Schnellzugriff-Kacheln, horizontale Reihe mit allen Playlists.
+  Playlist-Cover = Mosaik aus 4 Album-Covern (Spotify-Bilder in 64/300/640 px).
+- Playlist-Seite mit Farbverlauf, grossem Cover, Shuffle-Schalter und grünem Play-Knopf,
+  Titelleiste erscheint beim Scrollen. Song-Zeilen 64 px, Titel ohne "- 2013 Remaster".
+- Suche mit weissem Suchfeld und farbigen Playlist-Karten.
+- Der Mix-Filter hat einen eigenen Tab und spielt jetzt in der App statt eine Playlist zu öffnen.
+- SVG-Icons statt Emoji, einheitliche Schrift, Bottom-Sheet-Menü mit Häkchen pro Playlist.
+
+### Warteschlange: Animation wie in Spotify
+Rückmeldung Yannick: Die Animation beim Hinzufügen zur Warteschlange war "pretty bad"
+(Zeile ruckte nur seitlich, Hinweis oben am Bildschirmrand).
+- Wischen nach rechts: Die Zeile folgt dem Finger, darunter erscheint ein Streifen mit dem
+  Warteschlangen-Icon, das mitwächst. Ab 80 px rastet es ein (Streifen wird grün, Icon springt,
+  kurze Vibration auf Android), danach Gummiband-Widerstand. Loslassen: Zeile gleitet weich zurück,
+  kurzes grünes Aufleuchten. Senkrechtes Scrollen wird erkannt und nicht als Wischen gezählt,
+  und ein Wischen startet keinen Song mehr.
+- ⋯-Menü: Das Menü gleitet nach unten weg, dann kommt die Bestätigung.
+- Bestätigung jetzt unten über dem Mini-Player (weisser Balken mit Cover), gleitet hoch und blendet aus.

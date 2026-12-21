@@ -10,8 +10,10 @@ const AUTH_URL = "https://accounts.spotify.com/authorize";
 const TOKEN_URL = "https://accounts.spotify.com/api/token";
 const API = "https://api.spotify.com/v1";
 // Abspielen und Warteschlange brauchen die beiden "playback"-Rechte (und Spotify Premium).
+// "streaming" + "user-read-email/private" braucht der Player, der direkt in der App spielt.
 const SCOPES = "playlist-modify-private playlist-modify-public playlist-read-private " +
-               "user-modify-playback-state user-read-playback-state";
+               "user-modify-playback-state user-read-playback-state " +
+               "streaming user-read-email user-read-private";
 
 const clientId = () => (window.APP_CONFIG || {}).clientId;
 // Die Adresse der Web-App selbst. Genau diese muss im Dashboard als Redirect URI stehen.
@@ -88,7 +90,7 @@ export async function handleRedirect() {
   localStorage.removeItem("pkce_verifier");
 }
 
-async function accessToken() {
+export async function accessToken() {
   if (Date.now() > Number(localStorage.getItem("expires_at") || 0)) {
     await requestToken({ grant_type: "refresh_token", refresh_token: localStorage.getItem("refresh_token") });
   }
@@ -161,8 +163,19 @@ async function withDevice(run) {
 }
 
 // Spielt den ersten Song und danach die übrigen (max. 100, so viel nimmt Spotify auf einmal).
-export function play(uris) {
-  return withDevice((q) => api(`/me/player/play${q ? "?" + q : ""}`, "PUT", { uris: uris.slice(0, 100) }));
+// Mit deviceId spielt es genau dort (z.B. im Player in der App), sonst auf dem aktiven Gerät.
+export async function play(uris, deviceId) {
+  const body = { uris: uris.slice(0, 100) };
+  if (!deviceId) return withDevice((q) => api(`/me/player/play${q ? "?" + q : ""}`, "PUT", body));
+  const q = `device_id=${encodeURIComponent(deviceId)}`;
+  try {
+    return await api(`/me/player/play?${q}`, "PUT", body);
+  } catch (e) {
+    if (e.status !== 404) throw e;
+    // Frisch gestarteter Player ist Spotify manchmal noch nicht bekannt: zuerst dorthin wechseln
+    await api("/me/player", "PUT", { device_ids: [deviceId], play: false });
+    return api(`/me/player/play?${q}`, "PUT", body);
+  }
 }
 
 export function addToQueue(uri) {
