@@ -17,12 +17,14 @@ def playlist_id(link_or_id):
     return m.group(1) if m else link_or_id.strip()
 
 
-def build(categories, songs, playlists, prefix="", master_id=""):
+def build(categories, songs, playlists, prefix="", master_id="", covers=None):
     """
     categories: Liste der Kategorie-Namen
     songs:      Liste von {"uri", "title", "artist", "tags"}
     playlists:  {Kategorie: Playlist-ID} aus playlists.json
+    covers:     {uri: Bild-URL} aus covers.json (optional, für die Songlisten)
     """
+    covers = covers or {}
     return {
         "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "prefix": prefix,
@@ -34,7 +36,8 @@ def build(categories, songs, playlists, prefix="", master_id=""):
         ],
         "songs": [
             {"uri": s["uri"], "title": s["title"], "artist": s["artist"],
-             "tags": [c for c in categories if c in s["tags"]]}
+             "tags": [c for c in categories if c in s["tags"]],
+             **({"image": covers[s["uri"]]} if s["uri"] in covers else {})}
             for s in songs
         ],
     }

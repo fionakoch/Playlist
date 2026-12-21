@@ -12,3 +12,4 @@ __pycache__/
 tags.csv.bak
 tagger_progress.json
 genres.json
+covers.json

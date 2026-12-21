@@ -192,39 +192,65 @@ function setHeart(button, on) {
   button.classList.toggle("fav-on", on);
 }
 
-// Eine Zeile in einer Songliste: Tippen = abspielen (danach geht es mit "following" weiter),
-// ♡ = Favorit, ＋ = Warteschlange
+function cover(song, cls = "cv") {
+  const el = document.createElement(song.image ? "img" : "div");
+  el.className = cls;
+  if (song.image) { el.src = song.image; el.alt = ""; el.loading = "lazy"; }
+  else el.textContent = "♪";
+  return el;
+}
+
+async function playSongs(songs, first) {
+  if (await playback(() => spotify.play(songs.map((s) => s.uri)), first.uri)) {
+    playingUri = first.uri;
+    markPlaying();
+    toast(`▶ ${first.title}`);
+    setTimeout(refreshPlayer, 800);
+  }
+}
+
+function markPlaying() {
+  document.querySelectorAll(".songs li").forEach((li) => li.classList.toggle("playing", li.dataset.uri === playingUri));
+}
+
+async function queueSong(song) {
+  if (await playback(() => spotify.addToQueue(song.uri), song.uri)) {
+    queued.add(song.uri);
+    toast(`In der Warteschlange: ${song.title}`);
+  }
+}
+
+// Eine Zeile wie in Spotify: Cover, Titel, Interpret, ♡ und ⋯ (alle weiteren Aktionen).
+// Tippen spielt den Song, danach geht es mit "following" weiter.
 function songRow(song, following) {
   const li = document.createElement("li");
-  li.innerHTML = `<button class="play"><span class="t"></span><span class="a"></span></button>
+  li.dataset.uri = song.uri;
+  li.innerHTML = `<button class="play"><span class="txt"><span class="t"></span><span class="a"></span></span></button>
     <button class="h" aria-label="Favorit"></button>
-    <button class="m" aria-label="In Playlists">⋯</button>
-    <button class="q" aria-label="Zur Warteschlange">＋</button>`;
+    <button class="m" aria-label="Mehr">⋯</button>`;
+  li.querySelector(".play").prepend(cover(song));
   if (song.uri === playingUri) li.classList.add("playing");
   li.querySelector(".t").textContent = song.title;
   li.querySelector(".a").textContent = song.artist;
-  li.querySelector(".play").addEventListener("click", async () => {
-    const uris = [song.uri, ...following.map((s) => s.uri)];
-    if (await playback(() => spotify.play(uris), song.uri)) {
-      document.querySelectorAll("li.playing").forEach((x) => x.classList.remove("playing"));
-      li.classList.add("playing");
-      playingUri = song.uri;
-      toast(`▶ ${song.title}`);
-    }
-  });
+  li.querySelector(".play").addEventListener("click", () => playSongs([song, ...following], song));
   const hb = li.querySelector(".h");
   setHeart(hb, favUris.has(song.uri));
   hb.addEventListener("click", () => toggleFavorite(song, hb));
   li.querySelector(".m").addEventListener("click", () => openSheet(song));
-  const qb = li.querySelector(".q");
-  if (queued.has(song.uri)) { qb.classList.add("done"); qb.textContent = "✓"; }
-  qb.addEventListener("click", async () => {
-    if (await playback(() => spotify.addToQueue(song.uri), song.uri)) {
-      queued.add(song.uri);
-      qb.classList.add("done");
-      qb.textContent = "✓";
-      toast(`In der Warteschlange: ${song.title}`);
-    }
+  // Nach rechts wischen = Warteschlange (wie in Spotify)
+  let x0 = null;
+  li.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  li.addEventListener("touchmove", (e) => {
+    if (x0 === null) return;
+    const dx = Math.max(0, Math.min(90, e.touches[0].clientX - x0));
+    li.style.transform = `translateX(${dx}px)`;
+    li.classList.toggle("swipe", dx > 70);
+  }, { passive: true });
+  li.addEventListener("touchend", () => {
+    if (li.classList.contains("swipe")) queueSong(song);
+    li.style.transform = "";
+    li.classList.remove("swipe");
+    x0 = null;
   });
   return li;
 }
@@ -259,19 +285,27 @@ function applyPendingEdits() {
   recount();
 }
 
+// ⋯-Menü eines Songs: Warteschlange, Favorit, Playlists, Spotify
 let sheetSong = null;
 function openSheet(song) {
   sheetSong = song;
   const known = data.songs.find((s) => s.uri === song.uri);
   const tagsNow = known ? known.tags : [];
+  $("sheetCover").replaceChildren(cover(song, "cvbig"));
   $("sheetTitle").textContent = song.title;
+  $("sheetArtist").textContent = song.artist;
+  $("sheetQueue").onclick = () => { queueSong(song); closeSheet(); };
+  const fav = $("sheetFav");
+  fav.textContent = favUris.has(song.uri) ? "♥  Aus Favoriten entfernen" : "♡  Zu Favoriten";
+  fav.onclick = async () => { await toggleFavorite(song, document.createElement("button")); closeSheet(); };
+  $("sheetSpotify").onclick = () => { location.href = `spotify:track:${song.uri.split(":").pop()}`; };
   const box = $("sheetChips");
   box.innerHTML = "";
   for (const c of data.categories) {
     const b = document.createElement("button");
     const on = tagsNow.includes(c.name);
     b.className = "chip" + (on ? " in" : "");
-    b.textContent = c.name;
+    b.textContent = (on ? "✓ " : "＋ ") + c.name;
     b.disabled = !c.playlist;
     b.addEventListener("click", () => toggleInPlaylist(song, c, b));
     box.appendChild(b);
@@ -293,6 +327,7 @@ async function toggleInPlaylist(song, cat, button) {
     applyEdit(edit);
     recount();
     button.classList.toggle("in", !on);
+    button.textContent = (!on ? "✓ " : "＋ ") + cat.name;
     toast(on ? `Aus "${cat.name}" entfernt` : `Zu "${cat.name}" hinzugefügt`);
     renderPlaylists();
   } catch (e) {
@@ -356,13 +391,14 @@ async function showList(key) {
   $("listOpen").hidden = !list.playlist && key !== "mix";
   $("listOpen").onclick = () => (key === "mix" ? playMix() : openInSpotify(list.playlist));
   $("listShuffle").onclick = () => {
-    const uris = list.songs.map((s) => s.uri);
-    for (let i = uris.length - 1; i > 0; i--) {
+    const songs = [...list.songs];
+    for (let i = songs.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
-      [uris[i], uris[j]] = [uris[j], uris[i]];
+      [songs[i], songs[j]] = [songs[j], songs[i]];
     }
-    if (uris.length) playback(() => spotify.play(uris), uris[0]).then((ok) => ok && toast("🔀 Läuft"));
+    if (songs.length) playSongs(songs.slice(0, 100), songs[0]);
   };
+  $("listPlay").onclick = () => list.songs.length && playSongs(list.songs.slice(0, 100), list.songs[0]);
   renderList(list);
   window.scrollTo(0, 0);
 }
@@ -370,6 +406,46 @@ async function showList(key) {
 function showHome() {
   showView("home");
   renderFilter(); // Zahlen aktuell halten
+}
+
+// ---------- Mini-Player unten (zeigt, was gerade in Spotify läuft) ----------
+let playerState = null;
+let playerTimer = null;
+
+async function refreshPlayer() {
+  if (!spotify.isLoggedIn() || document.visibilityState !== "visible") return;
+  try {
+    playerState = await spotify.playerState();
+  } catch (e) {
+    playerState = null;
+  }
+  const bar = $("player");
+  const item = playerState && playerState.item;
+  bar.hidden = !item;
+  document.body.classList.toggle("has-player", !!item);
+  if (!item) return;
+  const song = { uri: item.uri, title: item.name, artist: (item.artists || []).map((a) => a.name).join(", "),
+                 image: ((item.album || {}).images || []).slice(-1).map((i) => i.url)[0] };
+  $("playerCover").replaceChildren(cover(song));
+  $("playerTitle").textContent = song.title;
+  $("playerArtist").textContent = song.artist;
+  $("playerToggle").textContent = playerState.is_playing ? "⏸" : "▶";
+  if (playingUri !== song.uri) { playingUri = song.uri; markPlaying(); }
+}
+
+async function playerAction(fn) {
+  try { await fn(); } catch (e) { toast("Hat nicht geklappt: " + e.message, true); }
+  setTimeout(refreshPlayer, 500);
+}
+
+function startPlayer() {
+  $("playerToggle").addEventListener("click", () =>
+    playerAction(() => (playerState && playerState.is_playing ? spotify.pause() : spotify.resume())));
+  $("playerNext").addEventListener("click", () => playerAction(spotify.next));
+  $("playerPrev").addEventListener("click", () => playerAction(spotify.previous));
+  refreshPlayer();
+  playerTimer = setInterval(refreshPlayer, 5000);
+  document.addEventListener("visibilitychange", refreshPlayer);
 }
 
 // ---------- Suche: zuerst in ihrer Playlist, dann in ganz Spotify ----------
@@ -540,6 +616,7 @@ async function main() {
   });
   $("mixList").addEventListener("click", () => { location.hash = "#/liste/mix"; });
   $("sheetClose").addEventListener("click", closeSheet);
+  startPlayer();
   $("sheet").addEventListener("click", (e) => { if (e.target.id === "sheet") closeSheet(); });
   $("openSearch").addEventListener("click", () => { location.hash = "#/suche"; });
   $("searchBack").addEventListener("click", () => {
@@ -561,7 +638,21 @@ async function main() {
   $("logout").hidden = !spotify.isLoggedIn();
   $("logout").addEventListener("click", () => { spotify.logout(); location.reload(); });
 
-  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+  // Updates: beim Öffnen und jedes Mal, wenn die App wieder in den Vordergrund kommt,
+  // nach einer neuen Version fragen. Ist eine da, lädt die Seite einmal neu.
+  if ("serviceWorker" in navigator) {
+    const hadController = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.register("sw.js").then((reg) => {
+      reg.update();
+      document.addEventListener("visibilitychange", () => {
+        if (document.visibilityState === "visible") reg.update();
+      });
+    });
+    let reloaded = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (hadController && !reloaded) { reloaded = true; location.reload(); }
+    });
+  }
 }
 
 main();

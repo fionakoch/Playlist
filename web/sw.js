@@ -1,6 +1,6 @@
 // Service Worker: macht die App schneller und lässt sie auch ohne Netz starten.
 // songs.json und config.js werden immer zuerst frisch aus dem Netz geholt.
-const CACHE = "musik-v7";
+const CACHE = "musik-v9";
 const FILES = ["./", "index.html", "style.css", "app.js", "filter.js", "spotify.js",
                "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png"];
 
@@ -20,9 +20,9 @@ self.addEventListener("fetch", (e) => {
   if (url.origin !== location.origin || e.request.method !== "GET") return;
   // Netz zuerst, bei Offline der gespeicherte Stand
   // Bei normalen Dateien den Browser-Cache umgehen, damit Updates sofort ankommen
-  const req = e.request.mode === "navigate" ? e.request : new Request(e.request.url, { cache: "no-cache" });
+  // (auch bei der Seite selbst: GitHub Pages erlaubt Browsern sonst 10 Minuten alte Kopien)
   e.respondWith(
-    fetch(req)
+    fetch(e.request.url, { cache: "no-cache" })
       .then((res) => {
         const copy = res.clone();
         caches.open(CACHE).then((c) => c.put(e.request, copy));
