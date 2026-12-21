@@ -31,17 +31,17 @@ function saveState() {
 function renderPlaylists() {
   const box = $("playlists");
   box.innerHTML = "";
-  const add = (label, sub, id, cls = "") => {
+  const add = (label, sub, key, cls = "") => {
     const a = document.createElement("a");
-    a.href = `https://open.spotify.com/playlist/${id}`;
+    a.href = `#/liste/${encodeURIComponent(key)}`; // öffnet die Songliste in der App
     a.className = cls;
-    a.innerHTML = `${label}<small>${sub}</small>`;
-    a.addEventListener("click", (e) => { e.preventDefault(); openInSpotify(id); });
+    a.innerHTML = `<span></span><small>${sub}</small>`;
+    a.querySelector("span").textContent = label;
     box.appendChild(a);
   };
-  add("Alles", `${data.songs.length} Songs`, data.master, "all");
+  add("Alles", `${data.songs.length} Songs`, "alle", "all");
   for (const c of data.categories) {
-    if (c.playlist) add(c.name, `${c.count} Songs`, c.playlist);
+    if (c.count) add(c.name, `${c.count} Songs`, c.name);
   }
 }
 
@@ -94,6 +94,133 @@ function renderFilter() {
   const n = filterSongs(data.songs, currentRule()).length;
   $("count").textContent = `${n} Songs im Mix`;
   $("play").disabled = n === 0;
+}
+
+// ---------- Songliste: ansehen, einzeln abspielen, Warteschlange ----------
+
+function listFor(key) {
+  if (key === "alle") return { title: "Alles", songs: data.songs, playlist: data.master };
+  if (key === "mix") return { title: "Eigener Mix", songs: filterSongs(data.songs, currentRule()), playlist: null };
+  const cat = data.categories.find((c) => c.name === key);
+  if (!cat) return null;
+  return { title: cat.name, songs: data.songs.filter((s) => s.tags.includes(cat.name)), playlist: cat.playlist };
+}
+
+let toastTimer = null;
+function toast(text, error = false) {
+  const el = $("toast");
+  el.textContent = text;
+  el.className = "toast" + (error ? " error" : "");
+  el.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { el.hidden = true; }, error ? 6000 : 2500);
+}
+
+// Vor dem ersten Abspielen einmal bei Spotify anmelden; danach geht es auf derselben Liste weiter.
+async function ensureLogin() {
+  if (spotify.isLoggedIn()) return true;
+  sessionStorage.setItem("return_hash", location.hash);
+  toast("Einmalig bei Spotify anmelden ...");
+  await spotify.login();
+  return false;
+}
+
+async function playback(action, uri) {
+  if (!(await ensureLogin())) return false;
+  try {
+    await action();
+    return true;
+  } catch (e) {
+    if (e instanceof spotify.NoDeviceError) {
+      // Spotify-App öffnen, damit es ein Gerät gibt. Danach nochmals tippen.
+      toast("Öffne Spotify kurz, dann nochmals tippen.", true);
+      setTimeout(() => { location.href = `spotify:track:${uri.split(":").pop()}`; }, 800);
+    } else if (e.status === 403) {
+      toast("Spotify erlaubt das nur mit Premium (oder der Account ist nicht freigeschaltet).", true);
+    } else {
+      toast("Hat nicht geklappt: " + e.message, true);
+    }
+    return false;
+  }
+}
+
+// Merkt sich, was gerade läuft und was schon in der Warteschlange ist (für die Anzeige)
+let playingUri = null;
+const queued = new Set();
+
+function renderList(list) {
+  const q = $("listSearch").value.trim().toLowerCase();
+  const shown = list.songs.filter((s) => !q || (s.title + " " + s.artist).toLowerCase().includes(q));
+  const ol = $("songs");
+  ol.innerHTML = "";
+  const frag = document.createDocumentFragment();
+  shown.forEach((song, i) => {
+    const li = document.createElement("li");
+    li.innerHTML = `<button class="play"><span class="t"></span><span class="a"></span></button>
+      <button class="q" aria-label="Zur Warteschlange">＋</button>`;
+    if (song.uri === playingUri) li.classList.add("playing");
+    li.querySelector(".t").textContent = song.title;
+    li.querySelector(".a").textContent = song.artist;
+    li.querySelector(".play").addEventListener("click", async () => {
+      // Diesen Song spielen, danach geht es in der Liste weiter
+      const uris = shown.slice(i).map((s) => s.uri);
+      if (await playback(() => spotify.play(uris), song.uri)) {
+        ol.querySelectorAll("li.playing").forEach((x) => x.classList.remove("playing"));
+        li.classList.add("playing");
+        playingUri = song.uri;
+        toast(`▶ ${song.title}`);
+      }
+    });
+    const qb = li.querySelector(".q");
+    if (queued.has(song.uri)) { qb.classList.add("done"); qb.textContent = "✓"; }
+    qb.addEventListener("click", async () => {
+      if (await playback(() => spotify.addToQueue(song.uri), song.uri)) {
+        queued.add(song.uri);
+        qb.classList.add("done");
+        qb.textContent = "✓";
+        toast(`In der Warteschlange: ${song.title}`);
+      }
+    });
+    frag.appendChild(li);
+  });
+  ol.appendChild(frag);
+  $("listCount").textContent = q ? `${shown.length} von ${list.songs.length} Songs` : `${list.songs.length} Songs`;
+}
+
+function showList(key) {
+  const list = listFor(key);
+  if (!list) { location.hash = ""; return; }
+  $("home").hidden = true;
+  document.querySelector("header").hidden = true;
+  $("listView").hidden = false;
+  $("listTitle").textContent = list.title;
+  $("listSearch").value = "";
+  $("listSearch").oninput = () => renderList(list);
+  $("listOpen").hidden = !list.playlist && key !== "mix";
+  $("listOpen").onclick = () => (key === "mix" ? playMix() : openInSpotify(list.playlist));
+  $("listShuffle").onclick = () => {
+    const uris = list.songs.map((s) => s.uri);
+    for (let i = uris.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [uris[i], uris[j]] = [uris[j], uris[i]];
+    }
+    if (uris.length) playback(() => spotify.play(uris), uris[0]).then((ok) => ok && toast("🔀 Läuft"));
+  };
+  renderList(list);
+  window.scrollTo(0, 0);
+}
+
+function showHome() {
+  $("listView").hidden = true;
+  $("home").hidden = false;
+  document.querySelector("header").hidden = false;
+  renderFilter(); // Zahlen aktuell halten
+}
+
+function route() {
+  const m = location.hash.match(/^#\/liste\/(.+)$/);
+  if (m) showList(decodeURIComponent(m[1]));
+  else showHome();
 }
 
 // ---------- Favoriten: gespeicherte Mix-Einstellungen ----------
@@ -209,6 +336,15 @@ async function main() {
     if (!spotify.isLoggedIn()) sessionStorage.setItem("play_after_login", "1");
     playMix();
   });
+  $("mixList").addEventListener("click", () => { location.hash = "#/liste/mix"; });
+  $("back").addEventListener("click", () => {
+    if (history.length > 1 && location.hash) history.back(); else location.hash = "";
+  });
+  window.addEventListener("hashchange", route);
+  const back = sessionStorage.getItem("return_hash");
+  if (back) { sessionStorage.removeItem("return_hash"); location.hash = back; }
+  route();
+
   $("logout").hidden = !spotify.isLoggedIn();
   $("logout").addEventListener("click", () => { spotify.logout(); location.reload(); });
 

@@ -1,6 +1,6 @@
 // Service Worker: macht die App schneller und lässt sie auch ohne Netz starten.
 // songs.json und config.js werden immer zuerst frisch aus dem Netz geholt.
-const CACHE = "musik-v4";
+const CACHE = "musik-v5";
 const FILES = ["./", "index.html", "style.css", "app.js", "filter.js", "spotify.js",
                "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png"];
 

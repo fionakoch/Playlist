@@ -27,6 +27,10 @@ Unter-Playlists auf Spotify          web/songs.json → Web-App (PWA)
   Playlists öffnen direkt in Spotify; ein eigener Mix wird per einmaligem
   Spotify-Login (PKCE, ohne Server und ohne Secret) in eine "Mix"-Playlist geschrieben.
   Lieblings-Mixe lassen sich als Favoriten speichern.
+- **Songlisten in der App**: Jede Playlist (auch "Alles" und der eigene Mix) lässt sich in der
+  App als Liste öffnen und durchsuchen. Tippen spielt den Song (danach geht es in der Liste
+  weiter), ＋ hängt ihn an die Spotify-Warteschlange. Braucht Spotify Premium und eine
+  offene Spotify-App auf irgendeinem Gerät.
 - **Tagging-Tool** (`tagger.py`): lokale Browser-Oberfläche zum Kreuze-Setzen.
 
 ## Setup

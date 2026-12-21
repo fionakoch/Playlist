@@ -135,3 +135,31 @@ Kein git auf dem Mac nötig.
 **Überraschung schützen:** Die Playlists bleiben bis zur Übergabe privat. `sync` setzt Name
 und öffentlich/privat bei jedem Lauf neu, also reicht am Tag X `PLAYLISTS_PUBLIC=true` und
 ein `update`.
+
+---
+
+## 21. Dezember 2026: Songlisten mit Abspielen und Warteschlange
+
+### Wunsch
+Nicht nur ganze Playlists öffnen, sondern in jede Playlist hineinschauen, einzelne Songs
+abspielen und in die Warteschlange stellen.
+
+### Umsetzung
+- Ein Tipp auf eine Playlist öffnet jetzt eine **Songliste in der App** (mit Suche) statt
+  direkt Spotify. "In Spotify öffnen" und "Zufällig abspielen" gibt es oben in der Liste.
+  Auch der eigene Mix hat eine Liste ("Songs im Mix ansehen").
+- **Abspielen**: `PUT /me/player/play` mit dem gewählten Song und den folgenden der Liste
+  (max. 100). So läuft nach dem Song die Liste weiter, auch bei privaten Playlists.
+- **Warteschlange**: `POST /me/player/queue`.
+- Die Liste hat eine eigene Adresse (`#/liste/hip-hop`), damit "Zurück" und der Login
+  wieder auf derselben Liste landen.
+
+### Herausforderung: "kein aktives Gerät"
+Die Spotify-API steuert nur ein Gerät, auf dem Spotify gerade läuft. Lösung: Bei Fehler 404
+fragt die App die Geräteliste ab und nimmt das erste. Gibt es keines, öffnet sie die
+Spotify-App beim Song, danach reicht nochmals tippen.
+
+### Herausforderung: neue Rechte für alte Logins
+Abspielen braucht zwei zusätzliche Berechtigungen (`user-modify-playback-state`,
+`user-read-playback-state`). Die App merkt sich die gewährten Rechte und verlangt einen
+neuen Login, wenn eines fehlt, statt mit einem unverständlichen Fehler abzubrechen.
