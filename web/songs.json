@@ -1,549 +1,4614 @@
 {
- "generated": "demo",
- "prefix": "Für Name – ",
- "master": "demo-master",
+ "generated": "2026-12-21T21:37:12+00:00",
+ "prefix": "Für Alina – ",
+ "master": "7hhoUBJtYLdIpOVBKTjwuz",
  "categories": [
   {
-   "name": "Dinner",
-   "playlist": "demo-dinner",
+   "name": "classics",
+   "playlist": "57tTZPH2U2Q2Rd86FxihtY",
+   "count": 93
+  },
+  {
+   "name": "hip-hop",
+   "playlist": "7mhMsVpQRrHSGRzjdJqCQ3",
+   "count": 85
+  },
+  {
+   "name": "white girl music",
+   "playlist": "32gALK6tJCSobfgmw9JJZh",
+   "count": 62
+  },
+  {
+   "name": "for sad days",
+   "playlist": "1ImVcJDVcyOKREsWM7ztjK",
    "count": 13
   },
   {
-   "name": "Chill",
-   "playlist": "demo-chill",
-   "count": 9
+   "name": "dinner party",
+   "playlist": "6xdAzR1PO77M6d62eY8gDt",
+   "count": 39
   },
   {
-   "name": "Party",
-   "playlist": "demo-party",
-   "count": 10
+   "name": "r&b",
+   "playlist": "3qQKx68Rqv9ZbxzlywBne5",
+   "count": 57
   },
   {
-   "name": "Hip-Hop",
-   "playlist": "demo-hip-hop",
-   "count": 26
+   "name": "🐐",
+   "playlist": "6DVhd2mCbbxR78w6Amd6vq",
+   "count": 33
   },
   {
-   "name": "Reggae",
-   "playlist": "demo-reggae",
+   "name": "reggae",
+   "playlist": "0D6cb1U9mxWUBg71MzoJB8",
+   "count": 41
+  },
+  {
+   "name": "indie",
+   "playlist": "19YXVTAfCSAhsKXP2biaSg",
+   "count": 69
+  },
+  {
+   "name": "niche songs to seem cool",
+   "playlist": "6TJhTUnHiNI8CzPtjCDViz",
+   "count": 25
+  },
+  {
+   "name": "house",
+   "playlist": "57UFQtzqgiasGTspZGgHZN",
+   "count": 51
+  },
+  {
+   "name": "latin",
+   "playlist": "3f5nwwfKhydVVD5Zn4nCdo",
    "count": 16
   },
   {
-   "name": "Kanye",
-   "playlist": "demo-kanye",
-   "count": 15
+   "name": "reggaeton",
+   "playlist": "709athQC9cMeGzxD05MYE4",
+   "count": 22
   },
   {
-   "name": "Roadtrip",
-   "playlist": "demo-roadtrip",
-   "count": 12
+   "name": "songs to sing your heart out",
+   "playlist": "1YJlpoYcQ5L0UVQYZTl3wP",
+   "count": 24
+  },
+  {
+   "name": "schwizer lieder",
+   "playlist": "6WMYdnofDb0b3keh1CyKFu",
+   "count": 8
+  },
+  {
+   "name": "dütschi lieder",
+   "playlist": "5IK9gAC0tQlSNtneRJdFcS",
+   "count": 16
+  },
+  {
+   "name": "hässig",
+   "playlist": "3kYFHAbjfG7aFMLaCtSyCc",
+   "count": 4
+  },
+  {
+   "name": "feel-good",
+   "playlist": "4JnQXUJrHUlIfjRERWejCU",
+   "count": 6
   }
  ],
  "songs": [
   {
-   "uri": "spotify:track:demo001",
-   "title": "Demo-Song 1",
-   "artist": "Demo",
+   "uri": "spotify:track:40riOy7x9W7GXjyGp4pjAv",
+   "title": "Hotel California - 2013 Remaster",
+   "artist": "Eagles",
    "tags": [
-    "Reggae"
+    "classics"
    ]
   },
   {
-   "uri": "spotify:track:demo002",
-   "title": "Demo-Song 2",
-   "artist": "Demo",
+   "uri": "spotify:track:1fDsrQ23eTAVFElUMaf38X",
+   "title": "American Pie",
+   "artist": "Don McLean",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:7ppPZa3TRUSGKaks9wH7VT",
+   "title": "Don't Look Back In Anger",
+   "artist": "Oasis",
+   "tags": [
+    "songs to sing your heart out"
+   ]
+  },
+  {
+   "uri": "spotify:track:2X6gdRlGOQgfaXU9ALUQFQ",
+   "title": "The Chain",
+   "artist": "Fleetwood Mac",
+   "tags": [
+    "classics",
+    "dinner party",
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:2U2ByqoO82fnayaPzO4x2d",
+   "title": "Lady In Black",
+   "artist": "Uriah Heep",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:0nLiqZ6A27jJri2VCalIUs",
+   "title": "Nothing Else Matters",
+   "artist": "Metallica",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:5CQ30WqJwcep0pYcV4AMNc",
+   "title": "Stairway to Heaven - Remaster",
+   "artist": "Led Zeppelin",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:5TbzAWWc5eJaANpA9kfGCd",
+   "title": "Love Me Again",
+   "artist": "John Newman",
+   "tags": [
+    "white girl music",
+    "songs to sing your heart out"
+   ]
+  },
+  {
+   "uri": "spotify:track:389QX9Q1eUOEZ19vtzzI9O",
+   "title": "While My Guitar Gently Weeps - Remastered 2009",
+   "artist": "The Beatles",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:4nXkbcTj3nyww1cHkw5RAP",
+   "title": "Long Train Runnin'",
+   "artist": "The Doobie Brothers",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:3NlLmKBJozwoi0k03Feb1N",
+   "title": "Isn't She Lovely",
+   "artist": "Stevie Wonder",
+   "tags": [
+    "classics",
+    "dinner party"
+   ]
+  },
+  {
+   "uri": "spotify:track:18GiV1BaXzPVYpp9rmOg0E",
+   "title": "Blowin' in the Wind",
+   "artist": "Bob Dylan",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:3d9DChrdc6BOeFsbrZ3Is0",
+   "title": "Under the Bridge",
+   "artist": "Red Hot Chili Peppers",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:3ZOEytgrvLwQaqXreDs2Jx",
+   "title": "Can't Stop",
+   "artist": "Red Hot Chili Peppers",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:2aibwv5hGXSgw7Yru8IYTO",
+   "title": "Snow (Hey Oh)",
+   "artist": "Red Hot Chili Peppers",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:6vZZtivPrtpggT5SSXsYTy",
+   "title": "Solsbury Hill",
+   "artist": "Peter Gabriel",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:6hleUCx3E4gB2urwRvx1QT",
+   "title": "Time of the Season - Mono Version",
+   "artist": "The Zombies",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:1Eolhana7nKHYpcYpdVcT5",
+   "title": "Little Wing",
+   "artist": "Jimi Hendrix",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:4bEb3KE4mSKlTFjtWJQBqO",
+   "title": "Don't Stop - 2004 Remaster",
+   "artist": "Fleetwood Mac",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:07GvNcU1WdyZJq3XxP0kZa",
+   "title": "Go Your Own Way - 2004 Remaster",
+   "artist": "Fleetwood Mac",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:5sbw5zIz9ck2pOEDXUR0QU",
+   "title": "Chan Chan",
+   "artist": "Buena Vista Social Club",
+   "tags": [
+    "latin"
+   ]
+  },
+  {
+   "uri": "spotify:track:51eon17ORhIyKoTGURZXdL",
+   "title": "Vivo Mi Vida",
+   "artist": "Lil Chris, Calle x Vida, Made X La Calle",
+   "tags": [
+    "latin"
+   ]
+  },
+  {
+   "uri": "spotify:track:34hdSVv86pIWQ0ObwgMnHl",
+   "title": "Ojalá Que Llueva Café",
+   "artist": "Juan Luis Guerra 4.40",
+   "tags": [
+    "latin"
+   ]
+  },
+  {
+   "uri": "spotify:track:37Tmv4NnfQeb0ZgUC4fOJj",
+   "title": "Sultans Of Swing",
+   "artist": "Dire Straits",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:2IrXyIb3NSMihMa6ilsuQt",
+   "title": "Cortez the killer",
+   "artist": "Neil Young, Vanja Orlandic",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:7LLzFri2MjbbujWN0IH7RB",
+   "title": "La Calle Está Difícil",
+   "artist": "Calle x Vida",
+   "tags": [
+    "latin"
+   ]
+  },
+  {
+   "uri": "spotify:track:0QgR03vMDoBoLgcu08EtKl",
+   "title": "Burning",
+   "artist": "The Whitest Boy Alive",
+   "tags": [
+    "classics",
+    "dinner party",
+    "indie",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:6Qyc6fS4DsZjB2mRW9DsQs",
+   "title": "Iris",
+   "artist": "The Goo Goo Dolls",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:1xHCRVIXbGRX5dQpQNncl3",
+   "title": "Buddy Bradley",
+   "artist": "Adam Green",
+   "tags": [
+    "dinner party",
+    "indie",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:4Pz7iN649aBn2TwcxBRF8Z",
+   "title": "Golden Cage",
+   "artist": "The Whitest Boy Alive",
+   "tags": [
+    "dinner party",
+    "indie",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:0DMRKqrpd0QO4RWiEdMib0",
+   "title": "You Know I'm No Good",
+   "artist": "Amy Winehouse",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:0ofHAoxe9vBkTCp2UQIavz",
+   "title": "Dreams - 2004 Remaster",
+   "artist": "Fleetwood Mac",
+   "tags": [
+    "classics",
+    "dinner party"
+   ]
+  },
+  {
+   "uri": "spotify:track:6EgxkzAKvlM8sfTKWBZbZv",
+   "title": "Und was ist jetzt",
+   "artist": "Curse",
+   "tags": [
+    "dütschi lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:7MDfN1ldfTMtuXXdVz2Pzc",
+   "title": "Tears Dry On Their Own",
+   "artist": "Amy Winehouse",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:1HzDhHApjdjXPLHF6GGYhu",
+   "title": "Wish You Were Here",
+   "artist": "Pink Floyd",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:6L89mwZXSOwYl76YXfX13s",
+   "title": "Basket Case",
+   "artist": "Green Day",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:20I8RduZC2PWMWTDCZuuAN",
+   "title": "Take Me Out",
+   "artist": "Franz Ferdinand",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:1prZ0pr6XoRCxcrC3MCL0M",
+   "title": "Everywhere",
+   "artist": "Fleetwood Mac",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:5RgFlk1fcClZd0Y4SGYhqH",
+   "title": "She's Always a Woman",
+   "artist": "Billy Joel",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:48UPSzbZjgc449aqz8bxox",
+   "title": "Californication",
+   "artist": "Red Hot Chili Peppers",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:11X6PsP3iQYySHOk8QLe1R",
+   "title": "Weißes Papier",
+   "artist": "Element Of Crime",
+   "tags": [
+    "dütschi lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:39sdlCugrGBsoC4Flos0HO",
+   "title": "Love's In Need Of Love Today",
+   "artist": "Stevie Wonder",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:4qYHnP5AmKzXbJhciPV8si",
+   "title": "Ain't No Love In The Heart Of The City - Single Version",
+   "artist": "Bobby \"Blue\" Bland",
+   "tags": [
+    "classics",
+    "dinner party"
+   ]
+  },
+  {
+   "uri": "spotify:track:18AXbzPzBS8Y3AkgSxzJPb",
+   "title": "In the Air Tonight - 2015 Remaster",
+   "artist": "Phil Collins",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:4xHWH1jwV5j4mBYRhxPbwZ",
+   "title": "Time - 2011 Remastered Version",
+   "artist": "Pink Floyd",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:7EUEl5wJb8VI777UAUvRnH",
+   "title": "Brain Damage - 2011 Remastered Version",
+   "artist": "Pink Floyd",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:1tDWVeCR9oWGX8d5J9rswk",
+   "title": "Eclipse",
+   "artist": "Pink Floyd",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:59P1nrdEImkAKa1nyW9X2e",
+   "title": "Pain",
+   "artist": "The War On Drugs",
+   "tags": [
+    "classics",
+    "dinner party"
+   ]
+  },
+  {
+   "uri": "spotify:track:2h5CXy8Pme1lTY3CUAEI1i",
+   "title": "Holding On",
+   "artist": "The War On Drugs",
+   "tags": [
+    "classics",
+    "dinner party"
+   ]
+  },
+  {
+   "uri": "spotify:track:413CBplTN03RNZD8H34B6q",
+   "title": "Strangest Thing",
+   "artist": "The War On Drugs",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:7GI9upbyDZyExwOtQTCMd1",
+   "title": "Knocked Down",
+   "artist": "The War On Drugs",
+   "tags": [
+    "classics",
+    "dinner party"
+   ]
+  },
+  {
+   "uri": "spotify:track:25tZHMv3ctlzqDaHAeuU9c",
+   "title": "The Great Gig In The Sky - 2011 Remastered Version",
+   "artist": "Pink Floyd",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:7Gx2q0ueNwvDp2BOZYGCMO",
+   "title": "Money - 2011 Remastered Version",
+   "artist": "Pink Floyd",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:4YyIcE6UYsEIdywfIeakTd",
+   "title": "Best for Last",
+   "artist": "Adele",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:2hw47GMKL6LXwp5BJgPxXf",
+   "title": "He Won't Go",
+   "artist": "Adele",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:0MYNeFsKpzBHwrJGfWZysV",
+   "title": "Locomotive Breath",
+   "artist": "Jethro Tull",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:273QnyCvJB65rScHJ1nPZb",
+   "title": "Make You Feel My Love",
+   "artist": "Adele",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:09Nck1nvRcg1Y14SNfWwtJ",
+   "title": "Waiting In Vain",
+   "artist": "Bob Marley & The Wailers",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:6JRLFiX9NJSoRRKxowlBYr",
+   "title": "Is This Love",
+   "artist": "Bob Marley & The Wailers",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:1XjUvJv6w3aTu8o6XszTHS",
+   "title": "Stir It Up - Jamaican Version",
+   "artist": "Bob Marley & The Wailers",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:13toFl1UwJPsRxDiD9jgtn",
+   "title": "As",
+   "artist": "Stevie Wonder",
+   "tags": [
+    "classics",
+    "dinner party"
+   ]
+  },
+  {
+   "uri": "spotify:track:3PkvYP6223QO3xlW2THd1x",
+   "title": "Would I Lie To You?",
+   "artist": "Charles & Eddie",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:3Lk7RWStfLaHG7lXsuS87j",
+   "title": "One",
+   "artist": "Mary J. Blige, U2",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:244AvzGQ4Ksa5637JQu5Gy",
+   "title": "You've Got The Love",
+   "artist": "Florence + The Machine",
+   "tags": [
+    "classics",
+    "songs to sing your heart out"
+   ]
+  },
+  {
+   "uri": "spotify:track:5W63Zcirj6bvnTxhVIKTSK",
+   "title": "One And Only",
+   "artist": "Adele",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:4yugZvBYaoREkJKtbG08Qr",
+   "title": "Take It Easy - 2013 Remaster",
+   "artist": "Eagles",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:26QKxvjlCo2fSd3T4c8Zpb",
+   "title": "Heart of Gold",
+   "artist": "Neil Young",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:6HSXNV0b4M4cLJ7ljgVVeh",
+   "title": "Knockin' On Heaven's Door",
+   "artist": "Bob Dylan",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:5vfjUAhefN7IjHbTvVCT4Z",
+   "title": "Holiday",
+   "artist": "Green Day",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:2iUmqdfGZcHIhS3b9E9EWq",
+   "title": "Everybody Talks",
+   "artist": "Neon Trees",
+   "tags": [
+    "white girl music",
+    "feel-good"
+   ]
+  },
+  {
+   "uri": "spotify:track:2SL0h7FKhJ1O5DcvmvPqU5",
+   "title": "Black Magic Woman",
+   "artist": "Fleetwood Mac",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:0zxj7dVhYZq5ACyaDx5XIo",
+   "title": "Layla - Acoustic Live",
+   "artist": "Eric Clapton",
+   "tags": [
+    "classics",
+    "dinner party"
+   ]
+  },
+  {
+   "uri": "spotify:track:6VnpKLtfNH4Dk09YSGPSyR",
+   "title": "It Ain't Over 'Til It's Over",
+   "artist": "Lenny Kravitz",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:0gmbgwZ8iqyMPmXefof8Yf",
+   "title": "How You Remind Me",
+   "artist": "Nickelback",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:64BbK9SFKH2jk86U3dGj2P",
+   "title": "Otherside",
+   "artist": "Red Hot Chili Peppers",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:6ORqU0bHbVCRjXm9AjyHyZ",
+   "title": "Good Riddance (Time of Your Life)",
+   "artist": "Green Day",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:5HNCy40Ni5BZJFw1TKzRsC",
+   "title": "Comfortably Numb",
+   "artist": "Pink Floyd",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:7w5AOd6HrDIHewHfpABEss",
+   "title": "Wicked Game",
+   "artist": "Chris Isaak",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:0c7XKJjw6heRqQX7PzkUIj",
+   "title": "Catalina",
+   "artist": "ROSALÍA",
+   "tags": [
+    "latin"
+   ]
+  },
+  {
+   "uri": "spotify:track:5ihS6UUlyQAfmp48eSkxuQ",
+   "title": "Landslide",
+   "artist": "Fleetwood Mac",
+   "tags": [
+    "classics",
+    "dinner party"
+   ]
+  },
+  {
+   "uri": "spotify:track:1h2xVEoJORqrg71HocgqXd",
+   "title": "Superstition - Single Version",
+   "artist": "Stevie Wonder",
+   "tags": [
+    "classics",
+    "dinner party"
+   ]
+  },
+  {
+   "uri": "spotify:track:4GhtDORJiSRYxj6M1bv0vX",
+   "title": "Love Really Hurts Without You",
+   "artist": "Billy Ocean",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:557cxXIeiwh03kI2F2jKdh",
+   "title": "Red Light Spells Danger",
+   "artist": "Billy Ocean",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:7F02x6EKYIQV3VcTaTm7oN",
+   "title": "Hey You",
+   "artist": "Pink Floyd",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:4CoSCPlKNrWli7E5kFtbcl",
+   "title": "Little Lies - 2017 Remaster",
+   "artist": "Fleetwood Mac",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:1SDiiE3v2z89VxC3aVRKHQ",
+   "title": "Since I've Been Loving You - Remaster",
+   "artist": "Led Zeppelin",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:2SHTKB8YYlawTGIuJ2b2ok",
+   "title": "About A Girl",
+   "artist": "Nirvana",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:2UQWW8rhNJo5tBt77LnbZH",
+   "title": "I Need You",
+   "artist": "Lynyrd Skynyrd",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:1HbzxLqpNVPdiBXvpC7Ovb",
+   "title": "Wondering Why",
+   "artist": "The Red Clay Strays",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:6OQWPkRPWVMzTQsHOjIZVD",
+   "title": "Lonely Boy - 2021 Remaster",
+   "artist": "The Black Keys",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:608xszaAxVh4m7NcKJiAbF",
+   "title": "One of These Nights - 2013 Remaster",
+   "artist": "Eagles",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:54eZmuggBFJbV7k248bTTt",
+   "title": "A Horse with No Name",
+   "artist": "America, George Martin",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:4ffoKyYY6ElVpxUpE48jOc",
+   "title": "Thrown Down",
+   "artist": "Fleetwood Mac",
+   "tags": [
+    "classics",
+    "dinner party"
+   ]
+  },
+  {
+   "uri": "spotify:track:6grFWYpLQul3nAHjzzPKT8",
+   "title": "Old Man",
+   "artist": "Neil Young",
+   "tags": [
+    "classics",
+    "dinner party"
+   ]
+  },
+  {
+   "uri": "spotify:track:3dEFa9KjOLEZl980ctEEv1",
+   "title": "Ship To Wreck",
+   "artist": "Florence + The Machine",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:6oMZhY0f1ReI6AJDDYfuSb",
+   "title": "500 Miles",
+   "artist": "Peter, Paul and Mary",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:5VSAonaAPhhGn0G7hMYwWK",
+   "title": "Sister Golden Hair",
+   "artist": "America",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:31AOj9sFz2gM0O3hMARRBx",
+   "title": "Losing My Religion",
+   "artist": "R.E.M.",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:05oETzWbd4SI33qK2gbJfR",
+   "title": "Rhiannon",
+   "artist": "Fleetwood Mac",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:2fuYa3Lx06QQJAm0MjztKr",
+   "title": "Let Down",
+   "artist": "Radiohead",
+   "tags": [
+    "classics",
+    "for sad days"
+   ]
+  },
+  {
+   "uri": "spotify:track:4M4Q3JLsUbyTkd5WHty1WB",
+   "title": "Wild Horses",
+   "artist": "The Rolling Stones",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:4jB3Mw900goYibsFAueHph",
+   "title": "Black Creek",
+   "artist": "Brent Cobb",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:0qRR9d89hIS0MHRkQ0ejxX",
+   "title": "Rich Girl",
+   "artist": "Daryl Hall & John Oates",
+   "tags": [
+    "classics",
+    "dinner party"
+   ]
+  },
+  {
+   "uri": "spotify:track:73CKjW3vsUXRpy3NnX4H7F",
+   "title": "Fake Plastic Trees",
+   "artist": "Radiohead",
+   "tags": [
+    "classics",
+    "for sad days"
+   ]
+  },
+  {
+   "uri": "spotify:track:1uvyZBs4IZYRebHIB1747m",
+   "title": "Purple Rain",
+   "artist": "Prince",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:2cWHN0WK52RGAWHgaDamUA",
+   "title": "Take It to the Limit - 2013 Remaster",
+   "artist": "Eagles",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:5JGEAz15LkPoOtFHttDtVs",
+   "title": "With Or Without You - Remastered 2007",
+   "artist": "U2",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:3MRQ3CSjoiV1HFil8ykM9M",
+   "title": "I Still Haven't Found What I'm Looking For - Remastered 2007",
+   "artist": "U2",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:2udGjDmpK1dH9VGyw7nrei",
+   "title": "Cocaine",
+   "artist": "Eric Clapton",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:5tWPG0AU9LVjONRofHcLD0",
+   "title": "Far from Any Road",
+   "artist": "The Handsome Family",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:4nZi6XNe36Ut4Nij3IQ1yC",
+   "title": "Silver Springs - 2004 Remaster",
+   "artist": "Fleetwood Mac",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:2w3ScXudq4aD3K5HFO5xvx",
+   "title": "Gold Dust Woman - 2004 Remaster",
+   "artist": "Fleetwood Mac",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:5BKKy9fIJL5uM9fz1SnqyP",
+   "title": "Chicago",
+   "artist": "Michael Jackson",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:31ABtQJdfloNaGz7ZhXaN5",
+   "title": "King",
+   "artist": "Florence + The Machine",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:3IxKc2OLHw5ltmUkQKoUkV",
+   "title": "False Direction",
+   "artist": "Dayglow",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:3jfZ9M23l0L7RxzYMTgBTv",
+   "title": "Looking Out for You",
+   "artist": "Joy Again",
+   "tags": [
+    "dinner party",
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:5ruzrDWcT0vuJIOMW7gMnW",
+   "title": "The Adults Are Talking",
+   "artist": "The Strokes",
+   "tags": [
+    "dinner party",
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:2fyIS6GXMgUcSv4oejx63f",
+   "title": "Mardy Bum",
+   "artist": "Arctic Monkeys",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:4NZwInoYxTHqNJnwklmccc",
+   "title": "Situations",
+   "artist": "The Hails",
+   "tags": [
+    "dinner party",
+    "indie",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:2x8evxqUlF0eRabbW2JBJd",
+   "title": "Fluorescent Adolescent",
+   "artist": "Arctic Monkeys",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:4JHg4nNYUJQ5HULcCmI18R",
+   "title": "What You Know",
+   "artist": "Two Door Cinema Club",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:7yNf9YjeO5JXUE3JEBgnYc",
+   "title": "Babydoll",
+   "artist": "Dominic Fike",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:34HgIvucTKJvDgzHVMaGLG",
+   "title": "I Think I Left the Stove On",
+   "artist": "Hotel Ugly",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:0BxE4FqsDD1Ot4YuBXwAPp",
+   "title": "505",
+   "artist": "Arctic Monkeys",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:6cMMZ2pdP4PkYsVJqX2WUh",
+   "title": "Kids",
+   "artist": "Current Joys",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:2zzLRQ78kKfPTx8FJQCdC2",
+   "title": "When The Sun Goes Down",
+   "artist": "Arctic Monkeys",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:6k9M0QSYBi5aX2xr0qwzkh",
+   "title": "Library",
+   "artist": "Rebounder, Purr",
+   "tags": [
+    "indie",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:3SeDS5sSoWnwAZvVgkdKzf",
+   "title": "Better in the Dark",
+   "artist": "Jordana, TV Girl",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:3HlK8txWAdtKMrbsqX40pl",
+   "title": "Freaking Out the Neighborhood",
+   "artist": "Mac DeMarco",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:1QFh8OH1e78dGd3VyJZCAC",
+   "title": "Boys Don't Cry",
+   "artist": "The Cure",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:7BHPGtpuuWWsvE7cCaMuEU",
+   "title": "Naive",
+   "artist": "The Kooks",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:2D85QAziPXN1KMIW50NPpl",
+   "title": "Flashed Junk Mind",
+   "artist": "Milky Chance",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:6zfczP87XO2SxWlQtnjFNa",
+   "title": "The Look",
+   "artist": "Metronomy",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:6kE3BJhZYLIfGLQY2hSzaM",
+   "title": "Younger",
+   "artist": "The Hails",
+   "tags": [
+    "indie",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:4ABxROGzabee4HvqzH8sSn",
+   "title": "Stay",
+   "artist": "The Hails",
+   "tags": [
+    "indie",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:5ruhGBeFkabqrdp9mk2Aia",
+   "title": "Heaven (feat. Kwin)",
+   "artist": "The Hails, kwin",
+   "tags": [
+    "indie",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:66tkDkPsznE5zIHNt4QkXB",
+   "title": "Tieduprightnow",
+   "artist": "Parcels",
+   "tags": [
+    "dinner party",
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:0GO8y8jQk1PkHzS31d699N",
+   "title": "Tongue Tied",
+   "artist": "GROUPLOVE",
+   "tags": [
+    "indie",
+    "feel-good"
+   ]
+  },
+  {
+   "uri": "spotify:track:2IFaUS63AIAr9P46W1lEwt",
+   "title": "IknowhowIfeel",
+   "artist": "Parcels",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:0Ut2VwYD6dt24rS6umx3oB",
+   "title": "Boy Friday",
+   "artist": "Rebounder",
+   "tags": [
+    "indie",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:3IKEgC5BTp0hzQxl5GTujD",
+   "title": "The Keys",
+   "artist": "Matt Duncan",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:1KTObLMW9mwk2iPjP3daHb",
+   "title": "Jungle",
+   "artist": "Tash Sultana",
+   "tags": [
+    "indie",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:4Y668YELGKHZ36nfTE3eBu",
+   "title": "Closetowhy - from Hansa Studios, Berlin",
+   "artist": "Parcels",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:2vQQfWTanvD99OeHLAoyhW",
+   "title": "From The Ritz To The Rubble",
+   "artist": "Arctic Monkeys",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:3YuXIIgbfThb5RtNVKagaS",
+   "title": "Daydreaming",
+   "artist": "Milky Chance, Tash Sultana",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:6TLGmbTgp7hJ7jsDTTHRzw",
+   "title": "Notion",
+   "artist": "Tash Sultana",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:1iFycgjdLFVJJ6xGstOg9V",
+   "title": "Push Off",
+   "artist": "The Palms",
+   "tags": [
+    "indie",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:2M6hxptv4hht21Wc0yTpNA",
+   "title": "Blackbird",
+   "artist": "Tash Sultana",
+   "tags": [
+    "indie",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:7n3WO6ESKS1uCI9fgkGs66",
+   "title": "I'd Love to Change the World - 2004 Remaster",
+   "artist": "Ten Years After",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:6GQLX6Z28fYwDNCrhaKzYF",
+   "title": "Undercover Martyn",
+   "artist": "Two Door Cinema Club",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:6mOiT65GFmXgBAviM3lrsE",
+   "title": "No Buses",
+   "artist": "Arctic Monkeys",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:1qtiESAzfGMw3YqJvI97ki",
+   "title": "Lightenup",
+   "artist": "Parcels",
+   "tags": [
+    "dinner party",
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:0hhXziDUO0wNYPsstDQWN6",
+   "title": "Overnight",
+   "artist": "Parcels",
+   "tags": [
+    "dinner party",
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:0y7g82G5lbboe45P0aEBJt",
+   "title": "Denial",
+   "artist": "The Hails",
+   "tags": [
+    "indie",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:7t7QJFQLHJWCiHBswHnbzZ",
+   "title": "hospital beach",
+   "artist": "Cottonwood Firing Squad",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:7z5R6cbZpB4njz080aA6u2",
+   "title": "Hideout",
+   "artist": "Parcels",
+   "tags": [
+    "dinner party",
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:0rdWkO7ncrh1lrJGDmLq9L",
+   "title": "Gamesofluck",
+   "artist": "Parcels",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:0spju7D9COKViYQAqqGlyM",
+   "title": "Allaround",
+   "artist": "Parcels",
+   "tags": [
+    "dinner party",
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:5w7tljOBBOvWp0991eEoS5",
+   "title": "Japanese Posters",
+   "artist": "Rebounder",
+   "tags": [
+    "indie",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:5cIWkWH6xVdEllQ9ksuu2E",
+   "title": "Sun",
+   "artist": "Two Door Cinema Club",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:6M2ZYgZ2cdu5oCHGI8wamV",
+   "title": "Où va le monde",
+   "artist": "La Femme",
+   "tags": [
+    "indie",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:6QEvbmv2euCQxX54gjlarO",
+   "title": "Elle ne t'aime pas",
+   "artist": "La Femme, Marlon Magnée, Saxa Goth",
+   "tags": [
+    "indie",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:41SMLBWXZM2qCenx23mPSh",
+   "title": "Tatiana",
+   "artist": "La Femme",
+   "tags": [
+    "indie",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:38N652WFlybpjmR0YsPGCp",
+   "title": "Septembre",
+   "artist": "La Femme",
+   "tags": [
+    "indie",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:2qpacEyFxmbxCpIEqZkqvC",
+   "title": "You Are the Right One",
+   "artist": "Sports",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:5UBBJnFxsfjFxfrtvErQoH",
+   "title": "Crystalised",
+   "artist": "The xx",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:6u0x5ad9ewHvs3z6u9Oe3c",
+   "title": "Under Cover of Darkness",
+   "artist": "The Strokes",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:4sNG6zQBmtq7M8aeeKJRMQ",
+   "title": "Brazil",
+   "artist": "Declan McKenna",
+   "tags": [
+    "indie",
+    "feel-good"
+   ]
+  },
+  {
+   "uri": "spotify:track:6xVdHfNIcWB0Bzd1obzcwj",
+   "title": "1517",
+   "artist": "The Whitest Boy Alive",
+   "tags": [
+    "dinner party",
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:3bnVBN67NBEzedqQuWrpP4",
+   "title": "Tear in My Heart",
+   "artist": "Twenty One Pilots",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:2Me5AgLwFI4vAmHFRnMu2Y",
+   "title": "Inflation",
+   "artist": "The Whitest Boy Alive",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:6N7vV9dPvhL4ZO8Ohn5Gna",
+   "title": "Fireworks",
+   "artist": "The Whitest Boy Alive",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:34xGLuxM0rkxhCVyMSqwJO",
+   "title": "Stolen Dance",
+   "artist": "Milky Chance",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:1oqcT3rKnuyGf7gcQU8IXx",
+   "title": "Peaceful Life",
+   "artist": "Guts, Lorine Chia",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:6MtX9yBR4b0AwdNKBawutU",
+   "title": "Ghetto in Paradise",
+   "artist": "Guts",
+   "tags": [
+    "dinner party",
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:6Db8IlZ7YY1pfIjJllejyH",
+   "title": "Hailie's Song",
+   "artist": "Eminem",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:3UmaczJpikHgJFyBTAJVoz",
+   "title": "Stan",
+   "artist": "Eminem, Dido",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:1AHfovSnGPVYKaahRtA0U6",
+   "title": "The Message",
+   "artist": "Nas",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:6WgxXdBZrtdQFGBcxQxpiv",
+   "title": "The Message",
+   "artist": "Dr. Dre, Mary J. Blige, Rell",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:1cA2LExLTdhHLL0FmXoc57",
+   "title": "When It Rains It Pours",
+   "artist": "50 Cent",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:5STdMlrBf6pqWiNE7WqxSi",
+   "title": "Many Men (Wish Death)",
+   "artist": "50 Cent",
+   "tags": [
+    "hip-hop",
+    "hässig"
+   ]
+  },
+  {
+   "uri": "spotify:track:1r3cH3Y1QGe8VseL8GEvn2",
+   "title": "Shit Hits The Fan",
+   "artist": "Obie Trice, Dr. Dre",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:2LQTHb4rEtKpxQgeqdesmc",
+   "title": "Just Another Day",
+   "artist": "The Game, Asia Bryant",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:7yNK27ZTpHew0c55VvIJgm",
+   "title": "Dark Fantasy",
+   "artist": "Kanye West",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:2gZUPNdnz5Y45eiGxpHGSc",
+   "title": "POWER",
+   "artist": "Kanye West",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:23SZWX2IaDnxmhFsSLvkG2",
+   "title": "Gorgeous",
+   "artist": "Kanye West, Kid Cudi, Raekwon",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:4D6TpthzUVNTjWQqfBW5Kb",
+   "title": "All Of The Lights (Interlude)",
+   "artist": "Kanye West",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:22L7bfCiAkJo5xGSQgmiIO",
+   "title": "All Of The Lights",
+   "artist": "Kanye West",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:3DK6m7It6Pw857FcQftMds",
+   "title": "Runaway",
+   "artist": "Kanye West, Pusha T",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:4UQMOPSUVJVicIQzjAcRRZ",
+   "title": "Champion",
+   "artist": "Kanye West",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:6MXXY2eiWkpDCezVCc0cMH",
+   "title": "Good Morning",
+   "artist": "Kanye West",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:0j2T0R9dR9qdJYsB7ciXhf",
+   "title": "Stronger",
+   "artist": "Kanye West",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:4ZPdLEztrlZqbJkgHNw54L",
+   "title": "Good Life",
+   "artist": "Kanye West, T-Pain",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:0mEdbdeRFQwBhN4xfyIeUM",
+   "title": "Can't Tell Me Nothing",
+   "artist": "Kanye West",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:0lWjRSzq5chA9fps3pM8Zr",
+   "title": "The Glory",
+   "artist": "Kanye West",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:4EWCNWgDS8707fNSZ1oaA5",
+   "title": "Heartless",
+   "artist": "Kanye West",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:4iz9lGMjU1lXS51oPmUmTe",
+   "title": "Homecoming",
+   "artist": "Kanye West, Chris Martin",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:2dxjKgT0li4qBI3QwuN9Ih",
+   "title": "Touch The Sky",
+   "artist": "Kanye West, Lupe Fiasco",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:3sNVsP50132BTNlImLx70i",
+   "title": "Bound 2",
+   "artist": "Kanye West",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:5SkRLpaGtvYPhw02vZhQQ9",
+   "title": "All Falls Down",
+   "artist": "Kanye West, Syleena Johnson",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:2Im64pIz6m0EJKdUe6eZ8r",
+   "title": "Lost In The World",
+   "artist": "Kanye West, Bon Iver",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:46OFHBw45fNi7QNjSetITR",
+   "title": "Hey Mama",
+   "artist": "Kanye West",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:4mmkhcEm1Ljy1U9nwtsxUo",
+   "title": "Through The Wire",
+   "artist": "Kanye West",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:1UGD3lW3tDmgZfAVDh6w7r",
+   "title": "Devil In A New Dress",
+   "artist": "Kanye West, Rick Ross",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:0NrtwAmRAdLxua31SzHvXr",
+   "title": "Everything I Am",
+   "artist": "Kanye West, DJ Premier",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:5DBmXF7QO43Cuy9yqva116",
+   "title": "Family Business",
+   "artist": "Kanye West",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:6vegnfDS8DAEaCqWaPYGPy",
+   "title": "Otis",
+   "artist": "JAŸ-Z, Kanye West, Otis Redding",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:2VjXGuPVVxyhMgER3Uz2Fe",
+   "title": "Ex-Factor",
+   "artist": "Ms. Lauryn Hill",
+   "tags": [
+    "hip-hop",
+    "dinner party",
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:0uEp9E98JB5awlA084uaIg",
+   "title": "Doo Wop (That Thing)",
+   "artist": "Ms. Lauryn Hill",
+   "tags": [
+    "hip-hop",
+    "dinner party",
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:7x6hO9VMAee9x1iWaeNkL6",
+   "title": "To Zion (feat. Carlos Santana)",
+   "artist": "Ms. Lauryn Hill, Carlos Santana",
+   "tags": [
+    "hip-hop",
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:6ioEEcJzOpLyIO6Dgn1RYS",
+   "title": "Every Ghetto, Every City",
+   "artist": "Ms. Lauryn Hill",
+   "tags": [
+    "hip-hop",
+    "dinner party",
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:7t86fVeDAd63ThaR0ZkxXS",
+   "title": "Everything Is Everything",
+   "artist": "Ms. Lauryn Hill",
+   "tags": [
+    "hip-hop",
+    "dinner party",
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:2GFExyKXf9383tSRSrEHEt",
+   "title": "Can't Take My Eyes Off of You - (I Love You Baby)",
+   "artist": "Ms. Lauryn Hill",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:2RPhXg9D4JOkryUznL0aaB",
+   "title": "Forgive Them Father",
+   "artist": "Ms. Lauryn Hill",
+   "tags": [
+    "hip-hop",
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:43CKG4Ag1kYOsNUCcHr7nI",
+   "title": "1970 Somethin' (feat. The Game & Faith Evans)",
+   "artist": "The Notorious B.I.G., Faith Evans, The Game",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:34j4OxJxKznBs88cjSL2j9",
+   "title": "Never Let Me Down",
+   "artist": "Kanye West, JAŸ-Z, J. Ivy",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:5p8WbMGPsP2TmcsInVn44u",
+   "title": "Sunshine",
+   "artist": "Atmosphere, Slug, Ant",
+   "tags": [
+    "hip-hop",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:3iyrjnobBKSVcQvXrygk1b",
+   "title": "The Loser Wins",
+   "artist": "Atmosphere, Slug, Ant",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:3vnk9AsovxewWkXdPLZQEW",
+   "title": "Puppets",
+   "artist": "Atmosphere, Slug, Ant",
+   "tags": [
+    "hip-hop",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:2Lj1BSSrmaFPH2aEPCKyth",
+   "title": "Say",
+   "artist": "Method Man",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:3Ls7gjDHSfF3nDyGm3e6Li",
+   "title": "Lost One",
+   "artist": "JAŸ-Z, Chrisette Michele",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:6Ec5LeRzkisa5KJtwLfOoW",
+   "title": "Am I Dreaming (Metro Boomin & A$AP Rocky, Roisee)",
+   "artist": "Metro Boomin, A$AP Rocky, Roisee",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:3vWzyGTu6Ovo1GdrcJqH6e",
+   "title": "Scared of the Dark (feat. XXXTENTACION)",
+   "artist": "Lil Wayne, Ty Dolla $ign, XXXTENTACION",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:2AMysGXOe0zzZJMtH3Nizb",
+   "title": "Formidable",
+   "artist": "Stromae",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:7iCs98iS5n6KCI4q3H7zp9",
+   "title": "Tell Him",
+   "artist": "Ms. Lauryn Hill",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:6gpZSI0xEMTzleBc5ykOVA",
+   "title": "Heart Of The City (Ain't No Love)",
+   "artist": "JAŸ-Z",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:7rbECVPkY5UODxoOUVKZnA",
+   "title": "I Wonder",
+   "artist": "Kanye West",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:5TRPicyLGbAF2LGBFbHGvO",
+   "title": "Flashing Lights",
+   "artist": "Kanye West, Dwele",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:7vgTNTaEz3CsBZ1N4YQalM",
+   "title": "Ghost Town",
+   "artist": "Kanye West, PARTYNEXTDOOR",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:3s7MCdXyWmwjdcWh7GWXas",
+   "title": "Violent Crimes",
+   "artist": "Kanye West",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:3xKsf9qdS1CyvXSMEid6g8",
+   "title": "Pink + White",
+   "artist": "Frank Ocean",
+   "tags": [
+    "hip-hop",
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:0CvUNSDkt0hIRomhm05IMu",
+   "title": "Fuccboi Lullaby",
+   "artist": "LAUSSE THE CAT, B-ahwe",
+   "tags": [
+    "hip-hop",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:4APjoR6Fmrrl707Z1cShHS",
+   "title": "bâtard",
+   "artist": "Stromae",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:02RozCtDH478lix2senHvF",
+   "title": "Belle Bouteille",
+   "artist": "LAUSSE THE CAT",
+   "tags": [
+    "hip-hop",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:17sIAP86GewFcJyKyrq0gb",
+   "title": "I Can't Lose",
+   "artist": "Erick the Architect",
+   "tags": [
+    "hip-hop",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:2z9iuAxKv4TTeCrPAxxKg9",
+   "title": "Love Lost",
+   "artist": "Mac Miller, The Temper Trap",
+   "tags": [
+    "hip-hop",
+    "feel-good"
+   ]
+  },
+  {
+   "uri": "spotify:track:05VHidqx1tV6V7MsCdAIby",
+   "title": "Lucifer",
+   "artist": "JAŸ-Z",
+   "tags": [
+    "hip-hop",
+    "hässig"
+   ]
+  },
+  {
+   "uri": "spotify:track:7eFZGDVNCjcB6j3WLzHeLR",
+   "title": "Picture Me",
+   "artist": "Dave",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:3CA9pLiwRIGtUBiMjbZmRw",
+   "title": "Nice For What",
+   "artist": "Drake",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:3rCNmRonlHN1TXQLcG3dSk",
+   "title": "Hell Of A Life",
+   "artist": "Kanye West",
+   "tags": [
+    "hip-hop",
+    "🐐",
+    "hässig"
+   ]
+  },
+  {
+   "uri": "spotify:track:4VIznE5GISZrFlTxFNE7Pc",
+   "title": "World Champ",
+   "artist": "Marlon Craft",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:3tRCT7YLjTTYPnZxAO99MQ",
+   "title": "Bam (feat. Damian Marley)",
+   "artist": "JAŸ-Z, Damian Marley",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:1WOwGVtrVWtV3WW7X4TZoB",
+   "title": "Public Service Announcement (Interlude)",
+   "artist": "JAŸ-Z",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:3iEUDvanZwQhLCIqUmCR7N",
+   "title": "The Spins",
+   "artist": "Mac Miller, Empire Of The Sun",
+   "tags": [
+    "hip-hop",
+    "feel-good"
+   ]
+  },
+  {
+   "uri": "spotify:track:1i01TfgRbDMRkX2EBCGtxi",
+   "title": "Ne fuis pas",
+   "artist": "2TH",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:5p74HzLCbk948MysCrF85n",
+   "title": "Comfy",
+   "artist": "Bastet, Namaya, 9ICK",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:346Upx1ccInIrXpzuAdQpZ",
+   "title": "DoAnyThing!!!!!",
+   "artist": "9th Wonder",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:7r6PigmGzlB3YPB7wvBBbi",
+   "title": "No Church In The Wild",
+   "artist": "JAŸ-Z, Kanye West, Frank Ocean, THE-DREAM",
+   "tags": [
+    "hip-hop",
+    "🐐",
+    "hässig"
+   ]
+  },
+  {
+   "uri": "spotify:track:4O9t8Qq941SAzdGlex4noA",
+   "title": "What You Need (feat. Charlotte Day Wilson)",
+   "artist": "KAYTRANADA, Charlotte Day Wilson",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:7KPZwV0b7aFQXhIPahLJdZ",
+   "title": "Bittersweet Baby",
+   "artist": "blackwave., Konteks",
+   "tags": [
+    "hip-hop",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:2wSKzkZZJo45qRCBxM13wk",
+   "title": "Elusive",
+   "artist": "blackwave., David Ngyah",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:6n3gJBvi9jZB9kkzHqmZ8P",
+   "title": "Nobody Knows (Ladas Road)",
+   "artist": "Loyle Carner",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:6dEe0H4vjEyy2ukczkB25o",
+   "title": "Loose Ends",
+   "artist": "Loyle Carner, Jorja Smith",
+   "tags": [
+    "hip-hop",
+    "dinner party"
+   ]
+  },
+  {
+   "uri": "spotify:track:5dvpipXxOIH96gcGEKR1Iu",
+   "title": "Ain't Nothing Changed",
+   "artist": "Loyle Carner",
+   "tags": [
+    "hip-hop",
+    "dinner party"
+   ]
+  },
+  {
+   "uri": "spotify:track:6zR3jAXgWCs9wmW1r4XGyk",
+   "title": "Make Me Cry",
+   "artist": "Pip Millett",
+   "tags": [
+    "dinner party",
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:2taVZUaiDcWhbQILRhwPA3",
+   "title": "Hard Life",
+   "artist": "Pip Millett",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:2C2SY9l26IT3guKqQoMMSr",
+   "title": "Tum Rakak",
+   "artist": "Deluxe",
+   "tags": [
+    "indie",
+    "niche songs to seem cool"
+   ]
+  },
+  {
+   "uri": "spotify:track:1t2YGrS7RAznI7zFR0aIIP",
+   "title": "Speed Of Plight",
+   "artist": "Loyle Carner",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:3jSv1ZrTlGhFojQa7vbubm",
+   "title": "Georgetown",
+   "artist": "Loyle Carner, John Agard",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:64I9byMYBlS1ARsC3vtpgW",
+   "title": "Ottolenghi",
+   "artist": "Loyle Carner, Jordan Rakei",
+   "tags": [
+    "hip-hop",
+    "dinner party"
+   ]
+  },
+  {
+   "uri": "spotify:track:5wXZXabu8JyRGNHqgueUHm",
+   "title": "Ice Water",
+   "artist": "Loyle Carner",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:2AYZQuAJIHcM32EBkHgQs3",
+   "title": "Still",
+   "artist": "Loyle Carner",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:1jSAARNT7fzLTcPc4IUQQz",
+   "title": "If I Got It (Your Love Brought It)",
+   "artist": "Aaron Frazer",
+   "tags": [
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:6AdMByuPBsctNY5eBNFXaa",
+   "title": "Lost to the Streets",
+   "artist": "Kofi Stone, Maverick Sabre",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:0pMs1gXODWwGQ1pK3qKVtz",
+   "title": "Closer",
+   "artist": "The Silhouettes Project, Elisa Imperilee, Whoeva?",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:0h6zW0xHy1F3QR6BI4bsc5",
+   "title": "Leaves",
+   "artist": "isaintjames",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:2IqjKEBiz0CdLKdkXhxw84",
+   "title": "Retrograde",
+   "artist": "James Blake",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:4oPNN7syJYSjzDhRerF966",
+   "title": "Untitled (How Does It Feel)",
+   "artist": "D'Angelo",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:6LGwYMXXgURfaequXipzHx",
+   "title": "You Don't Know My Name",
+   "artist": "Alicia Keys",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:1qbmS6ep2hbBRaEZFpn7BX",
+   "title": "Man I Need",
+   "artist": "Olivia Dean",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:6sGIMrtIzQjdzNndVxe397",
+   "title": "So Easy (To Fall In Love)",
+   "artist": "Olivia Dean",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:1fXALB3kb14ngMRGNdV5wD",
+   "title": "The Hardest Part (feat. Leon Bridges)",
+   "artist": "Olivia Dean, Leon Bridges",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:5LIwaG8Wl9LfExcmiRQm7J",
+   "title": "Send It On",
+   "artist": "D'Angelo",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:6FDYvTpaGaGjXqsnNhUPXm",
+   "title": "Send It Back",
+   "artist": "DON WEST",
+   "tags": [
+    "dinner party",
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:1PBUZ6LkNYHSbGW9taWOd7",
+   "title": "Julia",
+   "artist": "DON WEST",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:2Qrd7OU3sCUHfVWQn1RcqW",
+   "title": "Stuck In The Middle",
+   "artist": "Greentea Peng",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:3EL4YcUAmGkfTKXhS49Y3w",
+   "title": "Suzanne",
+   "artist": "Mark Ronson, RAYE",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:3eVo0wD4kGwF3gshtecZso",
+   "title": "He Can Only Hold Her",
+   "artist": "Amy Winehouse",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:456WNXWhDwYOSf5SpTuqxd",
+   "title": "Dog Days Are Over",
+   "artist": "Florence + The Machine",
+   "tags": [
+    "classics",
+    "songs to sing your heart out"
+   ]
+  },
+  {
+   "uri": "spotify:track:5hlINrHlykgnudkJpB1QGp",
+   "title": "2am In Central",
+   "artist": "ENNY",
+   "tags": [
+    "hip-hop"
+   ]
+  },
+  {
+   "uri": "spotify:track:31kxPC3ZB9AYwCLyHaqEVX",
+   "title": "Me & U",
+   "artist": "Tems",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:1eDI5oU04SLsXl0TfxfwYf",
+   "title": "Love Me JeJe",
+   "artist": "Tems",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:3raxjPdY70b4a9ks1Bd0mz",
+   "title": "Get it Right (feat. Asake)",
+   "artist": "Tems, Asake",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:66YywMJbAgzQrGkFKjnSsK",
+   "title": "Ok Love You Bye",
+   "artist": "Olivia Dean",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:0RLl3obXeC2HsCQcI1EglP",
+   "title": "Sweet Serotonin",
+   "artist": "Amber Mark",
+   "tags": [
+    "dinner party",
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:4gdQamULpFs7WeyFGfmTCZ",
+   "title": "Lose My Cool - Franc Moody Remix",
+   "artist": "Amber Mark, Franc Moody",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:3IRdgbdqDcmJBIa6TY2mKX",
+   "title": "I Used to Love Him (feat. Mary J. Blige)",
+   "artist": "Ms. Lauryn Hill, Mary J. Blige",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:4Tzw9IdZbVyzmpWrvsGaNX",
+   "title": "Wildfires",
+   "artist": "SAULT",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:0u834tjHl0zB9xdPO5KrQX",
+   "title": "Perfect Blue",
+   "artist": "Elle Valenci, Lecomte De Brégeot",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:35AGnJtIu3Ctpx5aEstGXs",
+   "title": "Me & Mr Jones",
+   "artist": "Amy Winehouse",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:0MSjS42GIlJQMHB7igvIIW",
+   "title": "The Harder They Come - From The Original BBC Series \"This Town\"",
+   "artist": "Olivia Dean",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:5SruEBX3KpgpDvEcIuN53P",
+   "title": "Baby Steps",
+   "artist": "Olivia Dean",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:7I1v3hLSDCZK4EdGVokFcj",
+   "title": "The Fade Out Line",
+   "artist": "Phoebe Killdeer, The Short Straws",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:6fjvaWMdxYGDEj5xsPlQFC",
+   "title": "Salvation Mountain",
+   "artist": "Tele",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:3xf0Ii2Mc0wEFUG2Mxwurh",
+   "title": "Gun to my head",
+   "artist": "LEILA",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:601rxU2qipds7R6qwee3jh",
+   "title": "Drream",
+   "artist": "JGrrey, Zombie Juice",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:56NkIxSZZiMpFP5ZNSxtnT",
+   "title": "Someday",
+   "artist": "The Strokes",
+   "tags": [
+    "dinner party",
+    "indie"
+   ]
+  },
+  {
+   "uri": "spotify:track:6kopmMZiyLmw7h66uXcXR7",
+   "title": "Valerie (feat. Amy Winehouse) - Version Revisited",
+   "artist": "Mark Ronson, Amy Winehouse",
+   "tags": [
+    "dinner party",
+    "r&b",
+    "songs to sing your heart out",
+    "feel-good"
+   ]
+  },
+  {
+   "uri": "spotify:track:6WfZdN0YlwR8RO15fkTO6u",
+   "title": "Spacer",
+   "artist": "Mooglie, NOEMIE, Agoria",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:50h41j7w8keWHQfnhxZPE4",
+   "title": "The Boy Is Mine",
+   "artist": "James Mac, Vall, Rosalie",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:3ByH15lwJdtXh9bFx4pEvE",
+   "title": "Sing It Back - Mousse T.'s Feel Love Mix",
+   "artist": "Moloko, Mousse T.",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:2hSVC8CYjPWoSge6LtryVO",
+   "title": "Self Control",
+   "artist": "Eelke Kleijn, Lee Cabrera",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:7xF4m3N4NhUeLVbMnnwOnk",
+   "title": "Losing My Religion",
+   "artist": "Samantha Loveridge, Treetalk",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:5NL4Z4UexKu7BDdilyhzQZ",
+   "title": "You Got the Love",
+   "artist": "Rockin Moroccin",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:4SylEKPh0HWqJep7CfISHk",
+   "title": "Your Love - Antdot Remix",
+   "artist": "PLS&TY, Sofiya Nzau, Antdot",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:5u4hhtZ7f4rWkMZEZcTKrH",
+   "title": "Relax My Eyes",
+   "artist": "ANOTR, Abel Balder",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:6J5DMFx2u8pJ9p52eItobl",
+   "title": "Clandestin",
+   "artist": "Gianni Romano, Emanuele Esposito, Aüra, Trick Beat, Thieuf Ndiaye",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:0xoYZ45fgTfyQYREZPN7Sa",
+   "title": "You & Me - Rivo Remix",
+   "artist": "Disclosure, Rivo, Eliza Doolittle",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:3wlEt7tgbcyowpdlcnCwfz",
+   "title": "Sauti",
+   "artist": "Francis Mercier, Faul & Wad, African Children's Choir",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:480j122Gpi252OIfy4SNzm",
+   "title": "Yamore",
+   "artist": "MoBlack, Salif Keita, Benja (NL), Franc Fala, Cesária Evora",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:5PNvgiKSwMdjBsDsgFCFLX",
+   "title": "Slow Down (feat. Jorja Smith) - Vintage Culture & Slow Motion Remix",
+   "artist": "Maverick Sabre, Jorja Smith, Vintage Culture, Slow Motion",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:0QAUgW2vTmlUWhbiNeSkWm",
+   "title": "Vaitimbora",
+   "artist": "Mari Froes, Trinix",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:6dHaqRnODqF4BHuVVIhrTJ",
+   "title": "Maphupho Fezeka",
+   "artist": "French Fuse, Zandimaz, Onset Music Group",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:7hb5jmdxk9qOwZeSkYJpqb",
+   "title": "WACUKA",
+   "artist": "AVAION, Sofiya Nzau",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:4KROMNcJMv5m9gVBacwcYj",
+   "title": "CAN'T FIND YOU",
+   "artist": "AVAION, oskar med k",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:1xZOYV0Z6i7z0nAnyL1zmT",
+   "title": "Out The Fire (At The Hotel) - Radio Edit",
+   "artist": "Franky Rizardo, Ros T, Eunice Collins",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:1YWN4q25f70rdmntlWV2kY",
+   "title": "Ain't Nobody",
+   "artist": "Franky Rizardo",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:5mg9TnSnfc89gcYStpOsVL",
+   "title": "How You Feel (ft Leven Kali)",
+   "artist": "ANOTR, Leven Kali, Erik Bandt",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:0HB4odbGJbgR0ffA4rJoxS",
+   "title": "Vertigo",
+   "artist": "ANOTR, Abel Balder",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:5Z8Dj3LtbyCMiwE86rhg2f",
+   "title": "Marea (we’ve lost dancing)",
+   "artist": "Fred again.., The Blessed Madonna",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:5w9upngVRHNjdZcRC7Xxr2",
+   "title": "Delilah (pull me out of this)",
+   "artist": "Fred again.., Delilah Montagu",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:1rf4SX7dduNbrNnOmupLzi",
+   "title": "adore u",
+   "artist": "Fred again.., Obongjayar",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:1Xwmm4J0BYmSRush63By5y",
+   "title": "Jungle",
+   "artist": "Fred again..",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:752l1xT5G1OHzg71ZBnTyZ",
+   "title": "Superman",
+   "artist": "Black Coffee, Bucie",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:200DiJQhDi69nkGXOrrJgn",
+   "title": "The Rapture Pt.III",
+   "artist": "&ME, Black Coffee, Keinemusik",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:179eax5WtJDUOA0zq071D4",
+   "title": "Off My Mind",
+   "artist": "Mallin",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:4A56h4B9xUuMMXoKuj18HT",
+   "title": "Edge of Desire",
+   "artist": "Jonas Blue, Malive",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:0kl6Ozan3fuUdCl6TlB15v",
+   "title": "Talk To You (ft. 54 Ultra)",
+   "artist": "ANOTR, 54 Ultra",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:4ml1Eq4wmcdfN0Q6pNEly7",
+   "title": "TRIPPIN",
+   "artist": "BUNT., Mapei",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:5nPbKG04fhLkIAjcPFaZq7",
+   "title": "I Adore You (feat. Daecolm)",
+   "artist": "HUGEL, Topic, Arash, Daecolm",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:328qy9jbj17ubGpJZ6Ab71",
+   "title": "Soulful Sunset",
+   "artist": "Retrowaves",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:4L60ULqvJpqFReaNwmq8F0",
+   "title": "Don’t You Want My Love",
+   "artist": "Moodymann",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:0psRbzWPGxIOmvGrmCcAyJ",
+   "title": "Withness",
+   "artist": "ANOTR",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:6HMEYb4ao9EmxZm64rzntC",
+   "title": "Faster (ft. 3DDY)",
+   "artist": "ANOTR, 3DDY",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:4yWvsN2g0srhfT7fplBRee",
+   "title": "Sound of You (ft. TEED)",
+   "artist": "ANOTR, TEED",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:6oUgmZK0McW4706SLJlfDh",
+   "title": "Better",
+   "artist": "nimino, Manta",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:39glDGcpBhLVMSsQhvtqHR",
+   "title": "I Only Smoke When I Drink",
+   "artist": "nimino",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:58o0HSUXC0oHTU7UvhyWuI",
+   "title": "Beside Of Me",
+   "artist": "nimino, Maverick Sabre",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:0GSOQkslDCaHNtFQwVkGzg",
+   "title": "Make Me Feel",
+   "artist": "oskar med k",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:5hLiKFmVc7vRUKTvnlpJYR",
+   "title": "24 (Turn It Up) - Radio Edit",
+   "artist": "ANOTR, Kurtis Wells",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:4uwYYpAbDZ1SFRdde2hJUU",
+   "title": "Falling Feels Like Flying (ft Kabusa Oriental Choir)",
+   "artist": "ANOTR, Kabusa Oriental Choir",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:4hFDFmMnSYZ32ssqNUOCjt",
+   "title": "Magnetic",
+   "artist": "The Bausa",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:5pBcAiIOgK12dxBSpKjulg",
+   "title": "So Many Times",
+   "artist": "Gadjo, Alexandra Prince",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:5J5mQKqZVxMDKZ3xPKgABa",
+   "title": "Rest Easy",
+   "artist": "nimino",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:6ux2llhjAuhSLggEaBoaLY",
+   "title": "i think i'm addicted",
+   "artist": "oskar med k, Haley Joelle",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:7JEoTCshuQE5kGPti4YLS0",
+   "title": "Sweet Nothings",
+   "artist": "oskar med k",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:7IVknx3CTsqJbJbUL9xtjj",
+   "title": "Say No Prayer",
+   "artist": "oskar med k, Izzy Bizu",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:6A9mKXlFRPMPem6ygQSt7z",
+   "title": "Three Little Birds",
+   "artist": "Bob Marley & The Wailers",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:5eCx5098mGhOXc3xY1fbWc",
+   "title": "I Wish You Were Here",
+   "artist": "Alpha Blondy",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:5uBKhKWTJ4E47rcLQqu3YH",
+   "title": "I Shot The Sheriff",
+   "artist": "Bob Marley & The Wailers",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:2Tzk7V1dSVQB3qmOa0WMmg",
+   "title": "Hero",
+   "artist": "Groundation, Ponto De Equilíbrio",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:5O4erNlJ74PIF6kGol1ZrC",
+   "title": "Could You Be Loved",
+   "artist": "Bob Marley & The Wailers",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:2HcyIzVsX45jLIxK7SH2aI",
+   "title": "One Love / People Get Ready - Medley",
+   "artist": "Bob Marley & The Wailers",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:59ByyDNkqRGxBom9nHssxf",
+   "title": "Buffalo Soldier",
+   "artist": "Bob Marley & The Wailers",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:25ugoarRZ6IaZegrjNxGOx",
+   "title": "Get Up, Stand Up",
+   "artist": "Bob Marley & The Wailers",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:2Jko3yQgktaKnFcmyLv3g7",
+   "title": "1865 (96º In The Shade)",
+   "artist": "Third World",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:2rn1ohzWjyhWnLyoSG3yzX",
+   "title": "Rainbow Warrior",
+   "artist": "Martin Jondo",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:42COkdCYyO7t00TUNPbXDz",
+   "title": "Picture on the Wall",
+   "artist": "Groundation, Don Carlos, The Congos",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:5fuJMvVKNeTbIcflFTLqg6",
+   "title": "I Wonder",
+   "artist": "Protassov",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:7qXaTMutiJ2ZbOIamlqcBY",
+   "title": "You're Not the Only One",
+   "artist": "Third World, Damian Marley",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:0t1uStHetivmybat71m0Lv",
+   "title": "My Master's Will",
+   "artist": "Israel Vibration",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:6KGggJ08SRmMuJojRYM4Lv",
+   "title": "Chase The Devil",
+   "artist": "Max Romeo, The Upsetters",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:1jcQCT2IlUuqgEMt1qqc73",
+   "title": "Faith",
+   "artist": "Sebastian Sturm",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:3qQmvmhEsKnCdclPXZcC1A",
+   "title": "Jah Gringo",
+   "artist": "Martin Jondo",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:0LeJ0ENJgTdjiAAAxopQnu",
+   "title": "Get going",
+   "artist": "Sebastian Sturm",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:4uOKFydzAejjSFqYbv1XPt",
+   "title": "Red Red Wine",
+   "artist": "UB40",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:0Og4hTQytc9vv4CCxZ2wpy",
+   "title": "One Draw",
+   "artist": "Rita Marley",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:4PfDS6wcDp7YvikkmbySak",
+   "title": "Everything I Own - 7'' Mix",
+   "artist": "Ken Boothe",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:2IQ4ASLbQ9Ouid9KgGrxtM",
+   "title": "The Color",
+   "artist": "Flox",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:0lOR7BUbKXz8ch4ZYJ788W",
+   "title": "Kick It Out",
+   "artist": "Flox",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:7MKcM6TfaGKQVFfhstCbOw",
+   "title": "Redemption Song",
+   "artist": "Bob Marley & The Wailers",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:47ggohxSMR28lby7qT74gQ",
+   "title": "Find Some Joy",
+   "artist": "Flox",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:0LSHXCQswjJre98L53YrOH",
+   "title": "Here I Come",
+   "artist": "Dennis Brown",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:131sSSMin9GSNXBMCPsJpv",
+   "title": "Vision",
+   "artist": "Mo'Kalamity",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:7nT9lGk3bf5rvnVbzPIE3N",
+   "title": "Love & Reggae",
+   "artist": "Collie Buddz",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:5NNFP3f9nTKsEuVwKlWYZc",
+   "title": "Come Around",
+   "artist": "Collie Buddz",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:1pJFPBsuD7mkANqolDZQR9",
+   "title": "Me say",
+   "artist": "Mo'Kalamity",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:7kXEj9lftHTSNK28Q8vCBS",
+   "title": "Petit bonhomme",
+   "artist": "Mo'Kalamity",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:7vlgDSqfuUlLGvH0r09qr1",
+   "title": "Evolution",
+   "artist": "Mo'Kalamity",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:6tlcqAG1D2D4i7Q8Eyt68u",
+   "title": "Essential",
+   "artist": "The Sunvizors",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:3tlvMnw2YNRGcPsq9MJC93",
+   "title": "Darling",
+   "artist": "Mo'Kalamity",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:5rPnv4gceOGKCqbN06F2aJ",
+   "title": "No Woman, No Cry - Live At The Lyceum, London/1975",
+   "artist": "Bob Marley & The Wailers",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:5exYIfJ8SoQni88Ns4n8YZ",
+   "title": "Running Away",
+   "artist": "Raging Fyah",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:1p2ea5Dy0tOnt9q4wfy4aX",
+   "title": "Bam Bam",
+   "artist": "Sister Nancy",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:244Yi2HL1j8vjuNWkUsjjb",
+   "title": "Come Alive",
+   "artist": "Guts, Lorine Chia",
+   "tags": [
+    "reggae"
+   ]
+  },
+  {
+   "uri": "spotify:track:63OQupATfueTdZMWTxW03A",
+   "title": "Karma Police",
+   "artist": "Radiohead",
+   "tags": [
+    "classics"
+   ]
+  },
+  {
+   "uri": "spotify:track:4OSBTYWVwsQhGLF9NHvIbR",
+   "title": "Rolling in the Deep",
+   "artist": "Adele",
+   "tags": [
+    "r&b",
+    "songs to sing your heart out"
+   ]
+  },
+  {
+   "uri": "spotify:track:5mFMb5OHI3cN0UjITVztCj",
+   "title": "Rumour Has It",
+   "artist": "Adele",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:2eF2x1BkgilhaZ2AipRY8j",
+   "title": "Turning Tables",
+   "artist": "Adele",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:1CRtJS94Hq3PbBZT9LuF90",
+   "title": "Don't You Remember",
+   "artist": "Adele",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:3di5hcvxxciiqwMH1jarhY",
+   "title": "Set Fire to the Rain",
+   "artist": "Adele",
+   "tags": [
+    "r&b",
+    "songs to sing your heart out"
+   ]
+  },
+  {
+   "uri": "spotify:track:43Bcg5ckW8WchRzyPZA0u1",
+   "title": "Take It All",
+   "artist": "Adele",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:42Uw9frN5ZVX40mRU3hHFL",
+   "title": "I'll Be Waiting",
+   "artist": "Adele",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:3bNv3VuUOKgrf5hu3YcuRo",
+   "title": "Someone Like You",
+   "artist": "Adele",
+   "tags": [
+    "r&b",
+    "songs to sing your heart out"
+   ]
+  },
+  {
+   "uri": "spotify:track:7yq4Qj7cqayVTp3FF9CWbm",
+   "title": "Riptide",
+   "artist": "Vance Joy",
+   "tags": [
+    "songs to sing your heart out"
+   ]
+  },
+  {
+   "uri": "spotify:track:2KrN3MCNztKcSleZgHEj83",
+   "title": "Little Lion Man",
+   "artist": "Mumford & Sons",
    "tags": []
   },
   {
-   "uri": "spotify:track:demo003",
-   "title": "Demo-Song 3",
-   "artist": "Demo",
+   "uri": "spotify:track:23ihGIrYOSzNNGJ6STAxI4",
+   "title": "7 Years",
+   "artist": "Lukas Graham",
    "tags": [
-    "Dinner",
-    "Hip-Hop"
+    "songs to sing your heart out"
    ]
   },
   {
-   "uri": "spotify:track:demo004",
-   "title": "Demo-Song 4",
-   "artist": "Demo",
+   "uri": "spotify:track:0nrlsriZeFXhuFno9bVLNg",
+   "title": "secrecy",
+   "artist": "Ethan Regan",
    "tags": [
-    "Hip-Hop",
-    "Kanye",
-    "Roadtrip"
+    "for sad days"
    ]
   },
   {
-   "uri": "spotify:track:demo005",
-   "title": "Demo-Song 5",
-   "artist": "Demo",
+   "uri": "spotify:track:5b9G9i7ErsT9RhjQxiYQbr",
+   "title": "my fault",
+   "artist": "Ethan Regan",
    "tags": [
-    "Dinner"
+    "for sad days"
    ]
   },
   {
-   "uri": "spotify:track:demo006",
-   "title": "Demo-Song 6",
-   "artist": "Demo",
+   "uri": "spotify:track:6MwPouaeKqCllZ9de7rXRe",
+   "title": "spaceman",
+   "artist": "Ethan Regan",
    "tags": [
-    "Dinner",
-    "Hip-Hop",
-    "Kanye"
+    "for sad days"
    ]
   },
   {
-   "uri": "spotify:track:demo007",
-   "title": "Demo-Song 7",
-   "artist": "Demo",
+   "uri": "spotify:track:3vGuwAV3rxD4189HC3p0SD",
+   "title": "get by",
+   "artist": "Ethan Regan",
+   "tags": [
+    "for sad days"
+   ]
+  },
+  {
+   "uri": "spotify:track:5OcGOvljM2qVSlOihpKDdz",
+   "title": "katherine",
+   "artist": "Ethan Regan",
+   "tags": [
+    "for sad days"
+   ]
+  },
+  {
+   "uri": "spotify:track:7MZHqgTVTnN6xZGYAcEEAf",
+   "title": "Rein Me In (with Olivia Dean)",
+   "artist": "Sam Fender, Olivia Dean",
+   "tags": [
+    "r&b"
+   ]
+  },
+  {
+   "uri": "spotify:track:6snrFYrHhd4D8APb9wBmJm",
+   "title": "durham",
+   "artist": "Ethan Regan",
+   "tags": [
+    "for sad days"
+   ]
+  },
+  {
+   "uri": "spotify:track:1B62o4CbdL9ckGvwsz2cgn",
+   "title": "Where's My Love",
+   "artist": "SYML",
+   "tags": [
+    "for sad days"
+   ]
+  },
+  {
+   "uri": "spotify:track:3JvKfv6T31zO0ini8iNItO",
+   "title": "Another Love",
+   "artist": "Tom Odell",
+   "tags": [
+    "for sad days"
+   ]
+  },
+  {
+   "uri": "spotify:track:7qEHsqek33rTcFNT9PFqLf",
+   "title": "Someone You Loved",
+   "artist": "Lewis Capaldi",
+   "tags": [
+    "for sad days"
+   ]
+  },
+  {
+   "uri": "spotify:track:1dp0MRcrgCxEESP1LrF2yA",
+   "title": "Sexo, Violencia y Llantas",
+   "artist": "ROSALÍA",
+   "tags": [
+    "latin"
+   ]
+  },
+  {
+   "uri": "spotify:track:4ORvXsPK9AJmDzm36BYcdy",
+   "title": "Reliquia",
+   "artist": "ROSALÍA",
+   "tags": [
+    "latin"
+   ]
+  },
+  {
+   "uri": "spotify:track:4oVO4fGNRRvEn0CRuFO4qv",
+   "title": "La Perla",
+   "artist": "ROSALÍA, Yahritza Y Su Esencia",
+   "tags": [
+    "latin"
+   ]
+  },
+  {
+   "uri": "spotify:track:6FdOGTRYvLCJ79d55YtGgZ",
+   "title": "Dios Es Un Stalker",
+   "artist": "ROSALÍA",
+   "tags": [
+    "latin"
+   ]
+  },
+  {
+   "uri": "spotify:track:7JKpS5rKsKWeVPZ0ojBqv9",
+   "title": "La Yugular",
+   "artist": "ROSALÍA",
+   "tags": [
+    "latin"
+   ]
+  },
+  {
+   "uri": "spotify:track:7o76sIawH9bRWsltcWfQfd",
+   "title": "La Rumba Del Perdón",
+   "artist": "ROSALÍA, Estrella Morente, Sílvia Pérez Cruz",
+   "tags": [
+    "latin"
+   ]
+  },
+  {
+   "uri": "spotify:track:7GF92haKwJg9WUdnkTxRtr",
+   "title": "Magnolias",
+   "artist": "ROSALÍA",
+   "tags": [
+    "latin"
+   ]
+  },
+  {
+   "uri": "spotify:track:1BncfTJAWxrsxyT9culBrj",
+   "title": "Experience",
+   "artist": "Ludovico Einaudi, Daniel Hope, I Virtuosi Italiani",
    "tags": []
   },
   {
-   "uri": "spotify:track:demo008",
-   "title": "Demo-Song 8",
-   "artist": "Demo",
-   "tags": [
-    "Chill",
-    "Party",
-    "Hip-Hop",
-    "Kanye"
-   ]
-  },
-  {
-   "uri": "spotify:track:demo009",
-   "title": "Demo-Song 9",
-   "artist": "Demo",
+   "uri": "spotify:track:3weNRklVDqb4Rr5MhKBR3D",
+   "title": "Nuvole Bianche",
+   "artist": "Ludovico Einaudi",
    "tags": []
   },
   {
-   "uri": "spotify:track:demo010",
-   "title": "Demo-Song 10",
-   "artist": "Demo",
-   "tags": [
-    "Dinner",
-    "Roadtrip"
-   ]
-  },
-  {
-   "uri": "spotify:track:demo011",
-   "title": "Demo-Song 11",
-   "artist": "Demo",
+   "uri": "spotify:track:0Dkibk70FDp6t7eOZNemNQ",
+   "title": "Una Mattina",
+   "artist": "Ludovico Einaudi",
    "tags": []
   },
   {
-   "uri": "spotify:track:demo012",
-   "title": "Demo-Song 12",
-   "artist": "Demo",
+   "uri": "spotify:track:1vWtTis3VRkkUp8qST4jY5",
+   "title": "Dance For Me Wallis",
+   "artist": "Abel Korzeniowski",
    "tags": []
   },
   {
-   "uri": "spotify:track:demo013",
-   "title": "Demo-Song 13",
-   "artist": "Demo",
-   "tags": [
-    "Chill",
-    "Hip-Hop",
-    "Kanye"
-   ]
-  },
-  {
-   "uri": "spotify:track:demo014",
-   "title": "Demo-Song 14",
-   "artist": "Demo",
+   "uri": "spotify:track:6pWgRkpqVfxnj3WuIcJ7WP",
+   "title": "Cornfield Chase",
+   "artist": "Hans Zimmer",
    "tags": []
   },
   {
-   "uri": "spotify:track:demo015",
-   "title": "Demo-Song 15",
-   "artist": "Demo",
-   "tags": [
-    "Roadtrip"
-   ]
-  },
-  {
-   "uri": "spotify:track:demo016",
-   "title": "Demo-Song 16",
-   "artist": "Demo",
-   "tags": [
-    "Chill",
-    "Hip-Hop",
-    "Reggae"
-   ]
-  },
-  {
-   "uri": "spotify:track:demo017",
-   "title": "Demo-Song 17",
-   "artist": "Demo",
-   "tags": [
-    "Chill",
-    "Hip-Hop",
-    "Kanye"
-   ]
-  },
-  {
-   "uri": "spotify:track:demo018",
-   "title": "Demo-Song 18",
-   "artist": "Demo",
-   "tags": [
-    "Roadtrip"
-   ]
-  },
-  {
-   "uri": "spotify:track:demo019",
-   "title": "Demo-Song 19",
-   "artist": "Demo",
-   "tags": [
-    "Dinner",
-    "Party",
-    "Hip-Hop"
-   ]
-  },
-  {
-   "uri": "spotify:track:demo020",
-   "title": "Demo-Song 20",
-   "artist": "Demo",
+   "uri": "spotify:track:4vwtWzCqbnSrmKE6lZyUL3",
+   "title": "Burning",
+   "artist": "Ludovico Einaudi, I Virtuosi Italiani",
    "tags": []
   },
   {
-   "uri": "spotify:track:demo021",
-   "title": "Demo-Song 21",
-   "artist": "Demo",
+   "uri": "spotify:track:5D7hSm0LjrDq1OcDtXpKbE",
+   "title": "cuídate",
+   "artist": "Valeria Castro",
    "tags": [
-    "Hip-Hop",
-    "Kanye"
+    "latin"
    ]
   },
   {
-   "uri": "spotify:track:demo022",
-   "title": "Demo-Song 22",
-   "artist": "Demo",
+   "uri": "spotify:track:5aqHtT3MtNqNNHj7O8rMxF",
+   "title": "LO MALO QUE HE SIDO CONTIGO",
+   "artist": "Yerai Cortés",
    "tags": [
-    "Dinner",
-    "Hip-Hop",
-    "Kanye"
+    "latin"
    ]
   },
   {
-   "uri": "spotify:track:demo023",
-   "title": "Demo-Song 23",
-   "artist": "Demo",
+   "uri": "spotify:track:49FYlytm3dAAraYgpoJZux",
+   "title": "Umbrella",
+   "artist": "Rihanna, JAŸ-Z",
    "tags": [
-    "Hip-Hop",
-    "Kanye",
-    "Roadtrip"
+    "white girl music"
    ]
   },
   {
-   "uri": "spotify:track:demo024",
-   "title": "Demo-Song 24",
-   "artist": "Demo",
+   "uri": "spotify:track:0qOnSQQF0yzuPWsXrQ9paz",
+   "title": "Stereo Hearts (feat. Adam Levine)",
+   "artist": "Gym Class Heroes, Adam Levine",
    "tags": [
-    "Chill",
-    "Hip-Hop",
-    "Reggae",
-    "Kanye"
+    "white girl music"
    ]
   },
   {
-   "uri": "spotify:track:demo025",
-   "title": "Demo-Song 25",
-   "artist": "Demo",
+   "uri": "spotify:track:15JINEqzVMv3SvJTAXAKED",
+   "title": "Love The Way You Lie",
+   "artist": "Eminem, Rihanna",
    "tags": [
-    "Party",
-    "Reggae"
+    "white girl music"
    ]
   },
   {
-   "uri": "spotify:track:demo026",
-   "title": "Demo-Song 26",
-   "artist": "Demo",
+   "uri": "spotify:track:2A17TySL9lcoRTA28w9yfB",
+   "title": "La La La (Brazil 2014) (feat. Carlinhos Brown)",
+   "artist": "Shakira, Carlinhos Brown",
    "tags": [
-    "Hip-Hop",
-    "Reggae",
-    "Roadtrip"
+    "white girl music"
    ]
   },
   {
-   "uri": "spotify:track:demo027",
-   "title": "Demo-Song 27",
-   "artist": "Demo",
+   "uri": "spotify:track:7LR85XLWw2yXqKBSI5brbG",
+   "title": "Run This Town",
+   "artist": "JAŸ-Z, Rihanna, Kanye West",
+   "tags": [
+    "hip-hop",
+    "white girl music",
+    "🐐"
+   ]
+  },
+  {
+   "uri": "spotify:track:7x5xYW5W42OGPAdHUyyguy",
+   "title": "Locked Away (feat. Adam Levine)",
+   "artist": "R. City, Adam Levine",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:3U5JVgI2x4rDyHGObzJfNf",
+   "title": "Unwritten",
+   "artist": "Natasha Bedingfield",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:6ToFxXRBtl5TJFEyIoYK3f",
+   "title": "Mirrors - Radio Edit",
+   "artist": "Justin Timberlake",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:6O20JhBJPePEkBdrB5sqRx",
+   "title": "Diamonds",
+   "artist": "Rihanna",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:4JehYebiI9JE8sR8MisGVb",
+   "title": "Halo",
+   "artist": "Beyoncé",
+   "tags": [
+    "white girl music",
+    "songs to sing your heart out"
+   ]
+  },
+  {
+   "uri": "spotify:track:7wMq5n8mYSKlQIGECKUgTX",
+   "title": "Hall of Fame (feat. will.i.am)",
+   "artist": "The Script, will.i.am",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:4NZvhN4bENiMBxlxyHujlZ",
+   "title": "Wavin' Flag - Coca-Cola® Celebration Mix",
+   "artist": "K'NAAN",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:2hrUO4drrO63i7FYbCLBl2",
+   "title": "Rockabye (feat. Sean Paul & Anne-Marie)",
+   "artist": "Clean Bandit, Anne-Marie, Sean Paul",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:7ySUcLPVX7KudhnmNcgY2D",
+   "title": "S&M",
+   "artist": "Rihanna",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:78TTtXnFQPzwqlbtbwqN0y",
+   "title": "FourFiveSeconds",
+   "artist": "Rihanna, Kanye West, Paul McCartney",
+   "tags": [
+    "white girl music",
+    "🐐",
+    "songs to sing your heart out"
+   ]
+  },
+  {
+   "uri": "spotify:track:0GNI8K3VATWBABQFAzBAYe",
+   "title": "Stay",
+   "artist": "Rihanna, Mikky Ekko",
+   "tags": [
+    "white girl music",
+    "songs to sing your heart out"
+   ]
+  },
+  {
+   "uri": "spotify:track:1u8c2t2Cy7UBoG4ArRcF5g",
+   "title": "Blank Space",
+   "artist": "Taylor Swift",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:3E7dfMvvCLUddWissuqMwr",
+   "title": "Party In The U.S.A.",
+   "artist": "Miley Cyrus",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:1rIKgCH4H52lrvDcz50hS8",
+   "title": "Lush Life",
+   "artist": "Zara Larsson",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:61dCUoMCg28qEBzrW6htYM",
+   "title": "Rather Be (feat. Jess Glynne)",
+   "artist": "Clean Bandit, Jess Glynne",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:0ByMNEPAPpOR5H69DVrTNy",
+   "title": "Don't Stop The Music",
+   "artist": "Rihanna",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:4kbj5MwxO1bq9wjT5g9HaA",
+   "title": "Shut Up and Dance",
+   "artist": "WALK THE MOON",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:1f8UCzB3RqIgNkW7QIiIeP",
+   "title": "Heart Skips a Beat (feat. Rizzle Kicks)",
+   "artist": "Olly Murs, Rizzle Kicks",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:47Slg6LuqLaX0VodpSCvPt",
+   "title": "Just the Way You Are",
+   "artist": "Bruno Mars",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:6FB3v4YcR57y4tXFcdxI1E",
+   "title": "I Knew You Were Trouble.",
+   "artist": "Taylor Swift",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:6s8nHXTJVqFjXE4yVZPDHR",
+   "title": "Troublemaker (feat. Flo Rida)",
+   "artist": "Olly Murs, Flo Rida",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:4r8lRYnoOGdEi6YyI5OC1o",
+   "title": "Bye Bye Bye",
+   "artist": "*NSYNC",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:6sy3LkhNFjJWlaeSMNwQ62",
+   "title": "Counting Stars",
+   "artist": "OneRepublic",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:1mea3bSkSGXuIRvnydlB5b",
+   "title": "Viva La Vida",
+   "artist": "Coldplay",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:7H6ev70Weq6DdpZyyTmUXk",
+   "title": "Say My Name",
+   "artist": "Destiny's Child",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:0ct6r3EGTcMLPtrXHDvVjc",
+   "title": "The Nights",
+   "artist": "Avicii",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:0AH6WMe3OlAlUb5miXt2FQ",
+   "title": "Only Girl (In The World)",
+   "artist": "Rihanna",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:5oO3drDxtziYU2H1X23ZIp",
+   "title": "Love On The Brain",
+   "artist": "Rihanna",
+   "tags": [
+    "songs to sing your heart out"
+   ]
+  },
+  {
+   "uri": "spotify:track:0LRCcpSgeozipxPpRg5wzx",
+   "title": "Lights",
+   "artist": "Ellie Goulding",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:48QmG1dfvMuYLxMPt7KSRA",
+   "title": "No Lie",
+   "artist": "Sean Paul, Dua Lipa",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:4lLtanYk6tkMvooU0tWzG8",
+   "title": "Grenade",
+   "artist": "Bruno Mars",
+   "tags": [
+    "songs to sing your heart out"
+   ]
+  },
+  {
+   "uri": "spotify:track:3w3y8KPTfNeOKPiqUTakBh",
+   "title": "Locked out of Heaven",
+   "artist": "Bruno Mars",
+   "tags": [
+    "songs to sing your heart out"
+   ]
+  },
+  {
+   "uri": "spotify:track:0nJW01T7XtvILxQgC5J7Wh",
+   "title": "When I Was Your Man",
+   "artist": "Bruno Mars",
+   "tags": [
+    "songs to sing your heart out"
+   ]
+  },
+  {
+   "uri": "spotify:track:455AfCsOhhLPRc68sE01D8",
+   "title": "Last Friday Night (T.G.I.F.)",
+   "artist": "Katy Perry",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:2VOomzT6VavJOGBeySqaMc",
+   "title": "Disturbia",
+   "artist": "Rihanna",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:0iGckQFyv6svOfAbAY9aWJ",
+   "title": "Hot N Cold",
+   "artist": "Katy Perry",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:1mKXFLRA179hdOWQBwUk9e",
+   "title": "Just Give Me a Reason (feat. Nate Ruess)",
+   "artist": "P!nk, Nate Ruess",
+   "tags": [
+    "songs to sing your heart out"
+   ]
+  },
+  {
+   "uri": "spotify:track:4lhqb6JvbHId48OUJGwymk",
+   "title": "Hey Brother",
+   "artist": "Avicii",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:4lCv7b86sLynZbXhfScfm2",
+   "title": "Firework",
+   "artist": "Katy Perry",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:72gv4zhNvRVdQA0eOenCal",
+   "title": "Symphony (feat. Zara Larsson)",
+   "artist": "Clean Bandit, Zara Larsson",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:62pSYErgGri97X9aIyBzHm",
+   "title": "Got 2 Luv U (feat. Alexis Jordan)",
+   "artist": "Sean Paul, Alexis Jordan",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:0TDLuuLlV54CkRRUOahJb4",
+   "title": "Titanium (feat. Sia)",
+   "artist": "David Guetta, Sia",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:2QsZVnbWVSjKMXK6K3uRBL",
+   "title": "U Remind Me",
+   "artist": "USHER",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:6lV2MSQmRIkycDScNtrBXO",
+   "title": "Airplanes (feat. Hayley Williams of Paramore)",
+   "artist": "B.o.B, Hayley Williams",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:1vxw6aYJls2oq3gW0DujAo",
+   "title": "Crazy",
+   "artist": "Gnarls Barkley, CeeLo Green, Danger Mouse",
+   "tags": [
+    "songs to sing your heart out"
+   ]
+  },
+  {
+   "uri": "spotify:track:3oL3XRtkP1WVbMxf7dtTdu",
+   "title": "The One That Got Away",
+   "artist": "Katy Perry",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:55h7vJchibLdUkxdlX3fK7",
+   "title": "Treasure",
+   "artist": "Bruno Mars",
    "tags": []
   },
   {
-   "uri": "spotify:track:demo028",
-   "title": "Demo-Song 28",
-   "artist": "Demo",
-   "tags": [
-    "Chill",
-    "Hip-Hop",
-    "Kanye"
-   ]
-  },
-  {
-   "uri": "spotify:track:demo029",
-   "title": "Demo-Song 29",
-   "artist": "Demo",
-   "tags": [
-    "Chill",
-    "Party",
-    "Hip-Hop",
-    "Kanye"
-   ]
-  },
-  {
-   "uri": "spotify:track:demo030",
-   "title": "Demo-Song 30",
-   "artist": "Demo",
-   "tags": [
-    "Dinner",
-    "Hip-Hop"
-   ]
-  },
-  {
-   "uri": "spotify:track:demo031",
-   "title": "Demo-Song 31",
-   "artist": "Demo",
+   "uri": "spotify:track:386RUes7n1uM1yfzgeUuwp",
+   "title": "The Lazy Song",
+   "artist": "Bruno Mars",
    "tags": []
   },
   {
-   "uri": "spotify:track:demo032",
-   "title": "Demo-Song 32",
-   "artist": "Demo",
+   "uri": "spotify:track:3UGIZ8qcrMTwzLbx6Kttqt",
+   "title": "Boyfriend",
+   "artist": "Justin Bieber",
    "tags": [
-    "Reggae"
+    "white girl music"
    ]
   },
   {
-   "uri": "spotify:track:demo033",
-   "title": "Demo-Song 33",
-   "artist": "Demo",
+   "uri": "spotify:track:47BBI51FKFwOMlIiX6m8ya",
+   "title": "I Want It That Way",
+   "artist": "Backstreet Boys",
    "tags": [
-    "Dinner",
-    "Party",
-    "Hip-Hop"
+    "white girl music"
    ]
   },
   {
-   "uri": "spotify:track:demo034",
-   "title": "Demo-Song 34",
-   "artist": "Demo",
+   "uri": "spotify:track:4odiyU3myG29Ld0wurMfE8",
+   "title": "She Doesn't Mind",
+   "artist": "Sean Paul",
    "tags": [
-    "Dinner",
-    "Party",
-    "Reggae"
+    "white girl music"
    ]
   },
   {
-   "uri": "spotify:track:demo035",
-   "title": "Demo-Song 35",
-   "artist": "Demo",
+   "uri": "spotify:track:4cluDES4hQEUhmXj6TXkSo",
+   "title": "What Makes You Beautiful",
+   "artist": "One Direction",
    "tags": [
-    "Chill",
-    "Hip-Hop",
-    "Kanye",
-    "Roadtrip"
+    "white girl music"
    ]
   },
   {
-   "uri": "spotify:track:demo036",
-   "title": "Demo-Song 36",
-   "artist": "Demo",
+   "uri": "spotify:track:6QFCMUUq1T2Vf5sFUXcuQ7",
+   "title": "Beauty And A Beat",
+   "artist": "Justin Bieber, Nicki Minaj",
    "tags": [
-    "Dinner"
+    "white girl music"
    ]
   },
   {
-   "uri": "spotify:track:demo037",
-   "title": "Demo-Song 37",
-   "artist": "Demo",
+   "uri": "spotify:track:5GYbkDveRD2I8M5ZJ14hWn",
+   "title": "Never Say Never",
+   "artist": "Justin Bieber, Jaden",
    "tags": [
-    "Reggae"
+    "white girl music"
    ]
   },
   {
-   "uri": "spotify:track:demo038",
-   "title": "Demo-Song 38",
-   "artist": "Demo",
+   "uri": "spotify:track:2ixsaeFioXJmMgkkbd4uj1",
+   "title": "Budapest",
+   "artist": "George Ezra",
    "tags": [
-    "Hip-Hop"
+    "songs to sing your heart out"
    ]
   },
   {
-   "uri": "spotify:track:demo039",
-   "title": "Demo-Song 39",
-   "artist": "Demo",
+   "uri": "spotify:track:3tyPOhuVnt5zd5kGfxbCyL",
+   "title": "Where Have You Been",
+   "artist": "Rihanna",
    "tags": [
-    "Reggae",
-    "Roadtrip"
+    "white girl music"
    ]
   },
   {
-   "uri": "spotify:track:demo040",
-   "title": "Demo-Song 40",
-   "artist": "Demo",
+   "uri": "spotify:track:20I6sIOMTCkB6w7ryavxtO",
+   "title": "Call Me Maybe",
+   "artist": "Carly Rae Jepsen",
    "tags": [
-    "Party",
-    "Hip-Hop"
+    "white girl music"
    ]
   },
   {
-   "uri": "spotify:track:demo041",
-   "title": "Demo-Song 41",
-   "artist": "Demo",
+   "uri": "spotify:track:005lwxGU1tms6HGELIcUv9",
+   "title": "I Kissed A Girl",
+   "artist": "Katy Perry",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:6tS3XVuOyu10897O3ae7bi",
+   "title": "California Gurls",
+   "artist": "Katy Perry, Snoop Dogg",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:1DqdF42leyFIzqNDv9CjId",
+   "title": "Dynamite",
+   "artist": "Taio Cruz",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:0WyrV2BjeXmQjlHHdfV9nJ",
+   "title": "Break Your Heart",
+   "artist": "Taio Cruz, Ludacris",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:4wH4dJgrsxONID6KS2tDQM",
+   "title": "Maneater",
+   "artist": "Nelly Furtado",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:3cHyrEgdyYRjgJKSOiOtcS",
+   "title": "Timber",
+   "artist": "Pitbull, Kesha",
+   "tags": [
+    "white girl music"
+   ]
+  },
+  {
+   "uri": "spotify:track:1mXVgsBdtIVeCLJnSnmtdV",
+   "title": "Too Good At Goodbyes",
+   "artist": "Sam Smith",
+   "tags": [
+    "for sad days",
+    "songs to sing your heart out"
+   ]
+  },
+  {
+   "uri": "spotify:track:5yVIlYEHZxQVLyInCdldoS",
+   "title": "Impossible",
+   "artist": "James Arthur",
+   "tags": [
+    "for sad days",
+    "songs to sing your heart out"
+   ]
+  },
+  {
+   "uri": "spotify:track:1Dp7ASSZVVOPJ85VdLpjOX",
+   "title": "Seventeen Going Under",
+   "artist": "Sam Fender",
    "tags": []
   },
   {
-   "uri": "spotify:track:demo042",
-   "title": "Demo-Song 42",
-   "artist": "Demo",
+   "uri": "spotify:track:003vvx7Niy0yvhvHt4a68B",
+   "title": "Mr. Brightside",
+   "artist": "The Killers",
    "tags": [
-    "Hip-Hop",
-    "Reggae",
-    "Kanye",
-    "Roadtrip"
+    "songs to sing your heart out"
    ]
   },
   {
-   "uri": "spotify:track:demo043",
-   "title": "Demo-Song 43",
-   "artist": "Demo",
-   "tags": [
-    "Reggae"
-   ]
-  },
-  {
-   "uri": "spotify:track:demo044",
-   "title": "Demo-Song 44",
-   "artist": "Demo",
-   "tags": [
-    "Hip-Hop"
-   ]
-  },
-  {
-   "uri": "spotify:track:demo045",
-   "title": "Demo-Song 45",
-   "artist": "Demo",
+   "uri": "spotify:track:3WMj8moIAXJhHsyLaqIIHI",
+   "title": "Something in the Orange",
+   "artist": "Zach Bryan",
    "tags": []
   },
   {
-   "uri": "spotify:track:demo046",
-   "title": "Demo-Song 46",
-   "artist": "Demo",
-   "tags": [
-    "Party",
-    "Reggae",
-    "Roadtrip"
-   ]
-  },
-  {
-   "uri": "spotify:track:demo047",
-   "title": "Demo-Song 47",
-   "artist": "Demo",
-   "tags": [
-    "Reggae"
-   ]
-  },
-  {
-   "uri": "spotify:track:demo048",
-   "title": "Demo-Song 48",
-   "artist": "Demo",
-   "tags": [
-    "Party",
-    "Hip-Hop",
-    "Roadtrip"
-   ]
-  },
-  {
-   "uri": "spotify:track:demo049",
-   "title": "Demo-Song 49",
-   "artist": "Demo",
-   "tags": [
-    "Dinner",
-    "Reggae"
-   ]
-  },
-  {
-   "uri": "spotify:track:demo050",
-   "title": "Demo-Song 50",
-   "artist": "Demo",
-   "tags": [
-    "Hip-Hop",
-    "Reggae"
-   ]
-  },
-  {
-   "uri": "spotify:track:demo051",
-   "title": "Demo-Song 51",
-   "artist": "Demo",
+   "uri": "spotify:track:4L3Rud7r43lpC2NVJeSzSO",
+   "title": "Homesick (with Sam Fender)",
+   "artist": "Noah Kahan, Sam Fender",
    "tags": []
   },
   {
-   "uri": "spotify:track:demo052",
-   "title": "Demo-Song 52",
-   "artist": "Demo",
+   "uri": "spotify:track:25FTMokYEbEWHEdss5JLZS",
+   "title": "Teenage Dirtbag",
+   "artist": "Wheatus",
    "tags": [
-    "Hip-Hop",
-    "Kanye"
+    "white girl music"
    ]
   },
   {
-   "uri": "spotify:track:demo053",
-   "title": "Demo-Song 53",
-   "artist": "Demo",
+   "uri": "spotify:track:2x1jP9BexWtOKudvuUHbaD",
+   "title": "Home",
+   "artist": "Edward Sharpe & The Magnetic Zeros",
    "tags": [
-    "Reggae"
+    "songs to sing your heart out"
    ]
   },
   {
-   "uri": "spotify:track:demo054",
-   "title": "Demo-Song 54",
-   "artist": "Demo",
+   "uri": "spotify:track:7mWFF4gPADjTQjC97CgFVt",
+   "title": "Baila Baila Baila - Remix",
+   "artist": "Ozuna, Daddy Yankee, J Balvin, Farruko, Anuel AA",
    "tags": [
-    "Roadtrip"
+    "reggaeton"
    ]
   },
   {
-   "uri": "spotify:track:demo055",
-   "title": "Demo-Song 55",
-   "artist": "Demo",
+   "uri": "spotify:track:5TFD2bmFKGhoCRbX61nXY5",
+   "title": "NUEVAYoL",
+   "artist": "Bad Bunny",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:59D4DOkspUbWyMmbAPQkxZ",
+   "title": "VOY A LLeVARTE PA PR",
+   "artist": "Bad Bunny",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:2lTm559tuIvatlT1u0JYG2",
+   "title": "BAILE INoLVIDABLE",
+   "artist": "Bad Bunny",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:6VNXmo59yDYgcwLS17UNAW",
+   "title": "CAFé CON RON",
+   "artist": "Bad Bunny, Los Pleneros de la Cresta",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:1Hg0e997pObvZ91w1FCPFk",
+   "title": "LO QUE LE PASÓ A HAWAii",
+   "artist": "Bad Bunny",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:3sK8wGT43QFpWrvNQsrQya",
+   "title": "DtMF",
+   "artist": "Bad Bunny",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:3G7agPwWfcORnWCAGMDOpm",
+   "title": "LA MuDANZA",
+   "artist": "Bad Bunny",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:1LiN0Z98FkR1t0m8KmLcAH",
+   "title": "Amanece",
+   "artist": "Anuel AA, Haze",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:4MzXwWMhyBbmu6hOcLVD49",
+   "title": "DÁKITI",
+   "artist": "Bad Bunny, JHAYCO",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:2dd3G3ZqEcG2cNS1tp3oEk",
+   "title": "capaz (merengueton)",
+   "artist": "Alleh, Yorghaki",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:6WatFBLVB0x077xWeoVc2k",
+   "title": "Si Antes Te Hubiera Conocido",
+   "artist": "KAROL G",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:6Sq7ltF9Qa7SNFBsV5Cogx",
+   "title": "Me Porto Bonito",
+   "artist": "Bad Bunny, Chencho Corleone",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:72YHgP5Zueyh9ilIjkaEaB",
+   "title": "Dile",
+   "artist": "Don Omar",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:6ifUES3keWjwXgae8pXI3o",
+   "title": "Me Rehúso",
+   "artist": "Danny Ocean",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:609E1JCInJncactoMmkDon",
+   "title": "BESO",
+   "artist": "ROSALÍA, Rauw Alejandro",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:53tfEupEzQRtVFOeZvk7xq",
+   "title": "DESPECHÁ",
+   "artist": "ROSALÍA",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:1IHWl5LamUGEuP4ozKQSXZ",
+   "title": "Tití Me Preguntó",
+   "artist": "Bad Bunny",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:71wFwRo8xGc4lrcyKwsvba",
+   "title": "Callaita",
+   "artist": "Bad Bunny, Tainy",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:3k3NWokhRRkEPhCzPmV8TW",
+   "title": "Ojitos Lindos",
+   "artist": "Bad Bunny, Bomba Estéreo",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:3yO6Ca0Luwc23F94yX9tJJ",
+   "title": "una noche",
+   "artist": "Alleh, Yorghaki",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:07feA9KpvWloe5Foq8d43w",
+   "title": "la radio",
+   "artist": "Alleh, Yorghaki",
+   "tags": [
+    "reggaeton"
+   ]
+  },
+  {
+   "uri": "spotify:track:7w3DI4aaFM6cG1nUx11U4h",
+   "title": "Charlotta",
+   "artist": "Hecht",
+   "tags": [
+    "schwizer lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:5JSFJTSPBsGraIbyM6WfwF",
+   "title": "W. Nuss vo Bümpliz",
+   "artist": "Patent Ochsner",
+   "tags": [
+    "schwizer lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:4EXvDUlFLEwGCCoZmqSfMV",
+   "title": "Kawasaki",
+   "artist": "Hecht",
+   "tags": [
+    "schwizer lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:14i1YohWEFeucN5Fifd0dX",
+   "title": "Bring En Hei",
+   "artist": "Baschi",
+   "tags": [
+    "schwizer lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:6mEj8HeRq8f0MYU4MiRKRe",
+   "title": "Schwan",
+   "artist": "Gölä",
+   "tags": [
+    "schwizer lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:16yQMAq01OKNB5oiEFajio",
+   "title": "I schänke dr mis Härz",
+   "artist": "Züri West",
+   "tags": [
+    "schwizer lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:7diSzKYr6oXl8YlIHfvLrg",
+   "title": "Angelina",
+   "artist": "Dabu Fantastic",
+   "tags": [
+    "schwizer lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:0UJvn3UQWBSOh4Aj171Zoa",
+   "title": "Un Cachito de Luz - Versión Deluxe",
+   "artist": "SFDK, Lia Kali",
+   "tags": [
+    "latin"
+   ]
+  },
+  {
+   "uri": "spotify:track:3x6mcLgaZNaBGONTG2Ebb1",
+   "title": "Tikiri",
+   "artist": "Chuwi",
+   "tags": [
+    "latin"
+   ]
+  },
+  {
+   "uri": "spotify:track:6lXKNdOsnaLv9LwulZbxNl",
+   "title": "Major Tom (...völlig losgelöst)",
+   "artist": "Peter Schilling",
+   "tags": [
+    "dütschi lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:2L6hCTpUlR2p7Su3hiSB0s",
+   "title": "Einmal um die Welt",
+   "artist": "CRO",
+   "tags": [
+    "dütschi lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:7s3VxmIizcDgDTRCA4kDzd",
+   "title": "Traum",
+   "artist": "CRO",
+   "tags": [
+    "dütschi lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:5i30V8zohIAzKiu617O3cL",
+   "title": "Irgendwie, irgendwo, irgendwann",
+   "artist": "Nena",
+   "tags": [
+    "dütschi lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:0U6X8jiH7iHREOZKo8yajq",
+   "title": "Ein Teil",
+   "artist": "CRO",
+   "tags": [
+    "dütschi lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:77NjB7wkkhPUte2Nvz9awC",
+   "title": "Nie Mehr",
+   "artist": "CRO",
+   "tags": [
+    "dütschi lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:2lYsCjTvXIHOqT8xSbK2jq",
+   "title": "Tage wie diese",
+   "artist": "Die Toten Hosen",
+   "tags": [
+    "dütschi lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:3jtWarFX9mNJpamfDTeP5J",
+   "title": "Whatever",
+   "artist": "CRO",
+   "tags": [
+    "dütschi lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:29uiAcSHtjAUfnSs7UzmkG",
+   "title": "Bye Bye - MTV Unplugged",
+   "artist": "CRO",
+   "tags": [
+    "dütschi lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:4hYinIaRxdaoEFSQni6K6I",
+   "title": "Nur ein Wort",
+   "artist": "Wir sind Helden",
+   "tags": [
+    "dütschi lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:6J07Aeq7fOW5Xx9mFtwyoH",
+   "title": "Oft gefragt",
+   "artist": "AnnenMayKantereit",
+   "tags": [
+    "dütschi lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:12SH8NE1e17yItgsb2gitp",
+   "title": "So wie du bist",
+   "artist": "MoTrip, Lary",
+   "tags": [
+    "dütschi lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:5zvAFWUOjiEV7B24sMfNp1",
+   "title": "Jung verdammt",
+   "artist": "Lo & Leduc",
+   "tags": [
+    "schwizer lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:5BsSzjNVJBj3jZj6npj0So",
+   "title": "Du",
+   "artist": "CRO",
+   "tags": [
+    "dütschi lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:3NqXYg2MGboDZY72cZCARQ",
+   "title": "Bad Chick",
+   "artist": "CRO",
+   "tags": [
+    "dütschi lieder"
+   ]
+  },
+  {
+   "uri": "spotify:track:1cU6Nqoh0Ppfic6mDXWnlw",
+   "title": "Hypnotic Groove",
+   "artist": "Luke Skaar",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "uri": "spotify:track:34dsDobGe0oWBvPktp5Zp4",
+   "title": "Silent Flirt",
+   "artist": "We Are Jazz",
    "tags": []
   },
   {
-   "uri": "spotify:track:demo056",
-   "title": "Demo-Song 56",
-   "artist": "Demo",
-   "tags": [
-    "Dinner",
-    "Hip-Hop",
-    "Kanye"
-   ]
-  },
-  {
-   "uri": "spotify:track:demo057",
-   "title": "Demo-Song 57",
-   "artist": "Demo",
+   "uri": "spotify:track:6Rb0ptOEjBjPPQUlQtQGbL",
+   "title": "Hotel Room Service",
+   "artist": "Pitbull",
    "tags": []
   },
   {
-   "uri": "spotify:track:demo058",
-   "title": "Demo-Song 58",
-   "artist": "Demo",
+   "uri": "spotify:track:13plQdOoWSSXPRUSZc5FuM",
+   "title": "I Know You Want Me (Calle Ocho)",
+   "artist": "Pitbull",
    "tags": []
   },
   {
-   "uri": "spotify:track:demo059",
-   "title": "Demo-Song 59",
-   "artist": "Demo",
+   "uri": "spotify:track:20zQZVyUNPbq8kZACdgYrh",
+   "title": "On The Floor",
+   "artist": "Jennifer Lopez, Pitbull",
    "tags": []
   },
   {
-   "uri": "spotify:track:demo060",
-   "title": "Demo-Song 60",
-   "artist": "Demo",
-   "tags": [
-    "Dinner",
-    "Chill",
-    "Party"
-   ]
+   "uri": "spotify:track:0Hf4aIJpsN4Os2f0y0VqWl",
+   "title": "Feel This Moment (feat. Christina Aguilera)",
+   "artist": "Pitbull, Christina Aguilera",
+   "tags": []
+  },
+  {
+   "uri": "spotify:track:2bJvI42r8EF3wxjOuDav4r",
+   "title": "Time of Our Lives",
+   "artist": "Pitbull, Ne-Yo",
+   "tags": []
+  },
+  {
+   "uri": "spotify:track:4QNpBfC0zvjKqPJcyqBy9W",
+   "title": "Give Me Everything (feat. Nayer)",
+   "artist": "Pitbull, AFROJACK, Ne-Yo, Nayer",
+   "tags": []
+  },
+  {
+   "uri": "spotify:track:1qPbGZqppFwLwcBC1JQ6Vr",
+   "title": "Wonderwall",
+   "artist": "Oasis",
+   "tags": []
   }
  ]
 }
