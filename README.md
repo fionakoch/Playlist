@@ -26,7 +26,8 @@ Unter-Playlists auf Spotify          web/songs.json → Web-App (PWA)
 - **Web-App** (`web/`): statische Seite, als App auf dem Homescreen, mit genau einer Aufgabe:
   Kategorien wählen (mit, ohne, Ausnahmen) und daraus einen Mix in Spotify machen. Login
   einmalig per PKCE, ohne Server und ohne Secret. Jeder Mix ist einmalig: eine neue
-  Playlist, der vorherige Mix verschwindet aus der Bibliothek. Behalten: in Spotify umbenennen.
+  Playlist, der vorherige Mix verschwindet aus der Bibliothek. "Nächster Mix
+  (von der App)" ist die leere Playlist für den nächsten Mix; nicht löschen (sonst legt die App eine neue an). Behalten: in Spotify umbenennen.
   Unter "Diagnose" steht das Protokoll der letzten Mixe (vorübergehend, für die Fehlersuche).
 - **Tagging-Tool** (`tagger.py`): lokale Browser-Oberfläche zum Kreuze-Setzen.
 

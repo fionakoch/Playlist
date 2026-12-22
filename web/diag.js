@@ -3,7 +3,7 @@
 import * as spotify from "./spotify.js";
 
 const $ = (id) => document.getElementById(id);
-const VERSION = "v13";
+const VERSION = "v14";
 
 const load = (key, fallback) => JSON.parse(localStorage.getItem(key) || fallback);
 let runs = load("diag_runs", "[]");
@@ -20,7 +20,7 @@ export function start(kind, songs) {
 
 // Hinweise wie das Aufwärmen laufen auch ohne Tippen und gehören zu keinem Lauf
 spotify.setRecorder((step, ms, result) => {
-  if (!current || current.opened) return;
+  if (!current || current.opened !== undefined) return;
   current.steps.push([step, ms, result]);
   save();
 });

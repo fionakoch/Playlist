@@ -285,3 +285,16 @@ Bibliothek ist, offenbar keine Songs an. Die simulierten Tests kannten diese Reg
   nichts doppelt landet. Aufräumen kann das Erstellen nicht mehr scheitern lassen.
 - Die 3 s Pause soll gegen den leeren Mix helfen. Das ist eine Annahme, nur das Handy kann sie bestätigen.
 - Der geführte Test ist weg, geblieben ist das Protokoll zum Kopieren.
+
+### v14: "Dieser Inhalt ist aktuell nicht verfügbar" (22.12.)
+Ein Mix mit 137 Songs öffnete in Spotify nicht. Laut Protokoll lief bei uns alles durch (angelegt,
+gefüllt, nachgezählt, 3,6 s bis zum Öffnen), und die App hat den Mix auch nicht entfernt. Nochmals
+öffnen half auch nach 2,5 Minuten nicht, erst der dritte neue Mix ging. An den Songs liegt es also nicht.
+- **Vermutung:** Die Spotify-App kennt eine wenige Sekunden alte Playlist manchmal noch nicht und
+  merkt sich dieses "gibt es nicht". Längeres Warten nach dem Tippen löst das nicht verlässlich.
+- **Neu:** Für den nächsten Mix liegt immer eine leere Playlist bereit ("Nächster Mix (von der App)").
+  Beim Tippen wird sie umbenannt und gefüllt. Beim Öffnen ist sie Minuten bis Tage alt statt 3 s.
+  Preis: eine zusätzliche Playlist in der Bibliothek. Herausnehmen geht nicht, sonst lehnt Spotify die Songs ab.
+- Das Protokoll zeigt neu das Alter der Playlist beim Öffnen. Damit lässt sich die Vermutung prüfen.
+- Aufräumen verschont eigene Mixe, auch wenn Spotify kurz "0 Songs" meldet.
+- Beim Scrollen läuft der Text nicht mehr unter Uhrzeit und Akku durch.
