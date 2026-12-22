@@ -87,8 +87,6 @@ footer {
   padding: calc(20px + env(safe-area-inset-top)) 16px calc(20px + env(safe-area-inset-bottom));
 }
 .diag .hint { font-size: 15px; line-height: 21px; color: var(--text); }
-.answers { display: grid; gap: 8px; }
-.answers .chip { width: 100%; text-align: left; }
 .diag textarea {
   width: 100%; margin-top: 12px; padding: 12px; border: 0; border-radius: 12px;
   background: var(--surface); color: var(--sub); font: 12px/17px ui-monospace, Menlo, monospace;
