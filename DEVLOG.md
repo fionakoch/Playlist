@@ -273,3 +273,15 @@ Spotifys Servern und der Spotify-App. Andere Entwickler beschreiben dasselbe (sp
 "Löschen" nimmt eine Playlist bei Spotify nur aus der Bibliothek. `sync` hat sie zwar weiter
 gefüllt, aber nicht zurückgeholt. Jetzt stellt es sie wieder her und wertet das Löschen nicht
 als entfernte Songs (Test in `tests/test_sync.py`).
+
+### v13: "An unexpected error occurred" beim Erstellen (22.12.)
+Selbst eingebauter Fehler aus v12. Der Bericht vom iPhone zeigt: anlegen ok, aus der Bibliothek
+nehmen ok, Songs hinzufügen abgelehnt. Diagnose-Test 1 (Playlist bleibt in der Bibliothek) lief
+durch, Test 2 (vorher herausgenommen) nicht. Spotify nimmt in eine Playlist, die nicht in der
+Bibliothek ist, offenbar keine Songs an. Die simulierten Tests kannten diese Regel nicht; jetzt schon.
+- Reihenfolge neu: anlegen, füllen, nachzählen, 3 s Pause, öffnen. Entfernt wird nur der vorherige Mix.
+  In der Bibliothek liegt also höchstens der aktuelle.
+- Störungen bei Spotify (5xx) werden wiederholt. Beim Hinzufügen wird vorher nachgezählt, damit
+  nichts doppelt landet. Aufräumen kann das Erstellen nicht mehr scheitern lassen.
+- Die 3 s Pause soll gegen den leeren Mix helfen. Das ist eine Annahme, nur das Handy kann sie bestätigen.
+- Der geführte Test ist weg, geblieben ist das Protokoll zum Kopieren.

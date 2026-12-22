@@ -148,7 +148,7 @@ async function createMix() {
   const key = mixKey(), uris = mixUris();
   diag.start("normal", uris.length);
   try {
-    const id = await spotify.createMix(`${data.prefix}Mix`, uris);
+    const id = await spotify.createMix(`${data.prefix}Mix`, uris, mixNames());
     localStorage.setItem("ready_mix", JSON.stringify({ id, key, t: Date.now() }));
     setStatus("Fertig! Mit dem Knopf öffnest du den gleichen Mix nochmals.");
     openInSpotify(id);
@@ -166,8 +166,12 @@ let lastWarmUp = 0;
 function warmUp() {
   if (busy || !spotify.isLoggedIn() || Date.now() - lastWarmUp < 20000) return;
   lastWarmUp = Date.now();
-  spotify.warmUp([`${data.prefix}Mix`, ...diag.TEST_NAMES]).catch(() => {}).finally(render);
+  const m = readyMix(); // den kann man noch einmal öffnen
+  spotify.warmUp(mixNames(), m && m.id).catch(() => {}).finally(render);
 }
+
+// Diese Namen darf die App aufräumen ("Mix-Test" stammt aus der früheren Diagnose)
+const mixNames = () => [`${data.prefix}Mix`, ...[1, 2, 3, 4, 5, 6].map((i) => `Mix-Test ${i}`)];
 
 // Updates: beim Öffnen und bei jeder Rückkehr in die App nach einer neuen Version fragen.
 // Ist eine da, lädt die Seite einmal neu (aber nicht, während ein Mix entsteht).
@@ -222,10 +226,7 @@ async function main() {
     changed();
   });
   $("again").addEventListener("click", () => { localStorage.removeItem("ready_mix"); createMix(); });
-  diag.init({
-    isBusy: () => busy, setBusy: (b) => { busy = b; render(); },
-    needLogin, openInSpotify, uris: mixUris,
-  });
+  diag.init();
   $("logout").addEventListener("click", () => { spotify.logout(); location.reload(); });
   render();
   warmUp();

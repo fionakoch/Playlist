@@ -116,7 +116,7 @@ async function timed(step, run) {
     if (recorder) recorder(step, Date.now() - t0, "ok");
     return result;
   } catch (e) {
-    if (recorder) recorder(step, Date.now() - t0, e.message);
+    if (recorder) recorder(step, Date.now() - t0, e.detail || e.message);
     throw e;
   }
 }
@@ -147,7 +147,10 @@ async function apiOnce(path, method, body, ms) {
   if (res.status === 204) return null;
   const data = await res.json().catch(() => null);
   if (!res.ok) {
-    const err = new Error((data && data.error && data.error.message) || `Spotify-Fehler ${res.status}`);
+    const detail = (data && data.error && data.error.message) || "";
+    const err = new Error(res.status >= 500 ? `Spotify hat gerade eine Störung (Fehler ${res.status}). Bitte gleich nochmals versuchen.`
+      : detail || `Spotify-Fehler ${res.status}`);
+    err.detail = `${res.status} ${detail}`; // für die Diagnose
     err.status = res.status;
     err.retryAfter = Number(res.headers.get("Retry-After")) || 2;
     throw err;
@@ -155,54 +158,94 @@ async function apiOnce(path, method, body, ms) {
   return data;
 }
 
-// step = Name für die Diagnose. Zu viele Anfragen (429): kurz warten, dann nochmals.
-// Bei Netzfehlern nur wiederholen, was man gefahrlos zweimal schicken kann (also kein POST).
-async function api(step, path, method = "GET", body) {
+// step = Name für die Diagnose. Zu viele Anfragen (429) oder Störung bei Spotify (5xx): kurz
+// warten, dann nochmals. Ein POST könnte trotz Fehler angekommen sein, darum wird er nur bei
+// 429 wiederholt, ausser der Aufrufer sagt mit repeatPost, dass doppelt nicht schadet.
+async function api(step, path, method = "GET", body, { tries = 3, repeatPost = false } = {}) {
   for (let attempt = 0; ; attempt++) {
     try {
       return await timed(step, () => apiOnce(path, method, body, method === "POST" ? 12000 : 4000));
     } catch (e) {
-      if (attempt >= 2) throw e;
+      if (attempt >= tries - 1) throw e;
       if (e.status === 429 && e.retryAfter <= 10) await wait(e.retryAfter * 1000);
+      else if (e.status >= 500 && (method !== "POST" || repeatPost)) await wait(500 + 1000 * attempt);
       else if (!e.network || method === "POST") throw e;
     }
   }
 }
 
 // ---------- Mix ----------
-// Ein Mix ist einmalig: eine neue Playlist, die gleich nach dem Anlegen wieder aus der
-// Bibliothek genommen wird. Es gibt sie weiterhin (Öffnen über den Link geht), aber sie
-// verstopft die Bibliothek nicht. Und die Spotify-App erfährt nicht schon von der Playlist,
-// solange sie noch leer ist.
-// Wer einen Mix behalten will, speichert ihn in Spotify selbst.
+// Ein Mix ist einmalig: Jedes Mal entsteht eine neue Playlist. Der vorherige Mix wird aus der
+// Bibliothek genommen, darum liegt dort höchstens der aktuelle.
+// WICHTIG: Eine Playlist erst aus der Bibliothek nehmen, wenn sie fertig ist. Sonst lehnt
+// Spotify das Hinzufügen der Songs ab ("An unexpected error occurred", 22.12. auf dem iPhone).
 
 const libraryPath = (id) => `/me/library?uris=${encodeURIComponent(`spotify:playlist:${id}`)}`;
 
-// Mixe, die noch aus der Bibliothek müssen (aus früheren Versionen oder weil es nicht geklappt hat)
-function pendingMixes() {
+// Mixe, die diese App angelegt hat und die noch in der Bibliothek liegen
+function ownMixes() {
   const ids = JSON.parse(localStorage.getItem("mix_ids") || "[]");
-  const old = localStorage.getItem("mix_playlist_id");
+  const old = localStorage.getItem("mix_playlist_id"); // aus früheren Versionen
   return old && !ids.includes(old) ? [old, ...ids] : ids;
 }
 
-function savePending(ids) {
+function saveMixes(ids) {
   localStorage.setItem("mix_ids", JSON.stringify(ids));
   localStorage.removeItem("mix_playlist_id");
 }
 
-const forget = (id) => savePending(pendingMixes().filter((x) => x !== id));
+let building = false; // solange ein Mix entsteht, fasst warmUp() die Bibliothek nicht an
+
+// Frühere Mixe aus der Bibliothek nehmen, ausser keepId. Umbenannte bleiben, die wollte
+// jemand behalten. Klappt etwas nicht, kommt es beim nächsten Mal wieder dran.
+async function removeOldMixes(names, keepId, stop = () => false) {
+  for (const id of ownMixes()) {
+    if (id === keepId) continue;
+    try {
+      const pl = await api("Alten Mix prüfen", `/playlists/${id}?fields=name`, "GET", undefined, { tries: 1 });
+      if (stop()) return;
+      if (names.includes(pl.name)) await api("Alten Mix entfernen", libraryPath(id), "DELETE", undefined, { tries: 1 });
+    } catch (e) {
+      if (e.status !== 404) continue;
+    }
+    saveMixes(ownMixes().filter((x) => x !== id));
+  }
+}
 
 // Beim Öffnen der App: Verbindung und Anmeldung auffrischen und alte Mixe aufräumen.
-// Umbenannte Mixe bleiben, die wollte jemand behalten.
-export async function warmUp(names) {
-  await api("Verbindung aufwärmen", "/me/playlists?limit=1");
-  for (const id of pendingMixes()) {
+export async function warmUp(names, keepId) {
+  const recent = await api("Verbindung aufwärmen", "/me/playlists?limit=10");
+  // Leere Reste, die entstehen, wenn Spotify beim Anlegen einen Fehler meldet und die Playlist trotzdem macht
+  for (const pl of (recent && recent.items) || []) {
+    if (building) return;
+    const songs = pl && (pl.items || pl.tracks);
+    if (songs && songs.total === 0 && names.includes(pl.name)) {
+      await api("Leeren Mix entfernen", libraryPath(pl.id), "DELETE", undefined, { tries: 1 }).catch(() => {});
+    }
+  }
+  if (!building) await removeOldMixes(names, keepId, () => building);
+}
+
+async function songCount(id) {
+  const page = await api("Songs zählen", `/playlists/${id}/items?limit=1`);
+  return page ? page.total : 0;
+}
+
+// Songs anhängen. Meldet Spotify einen Fehler, zuerst nachzählen, ob sie trotzdem angekommen
+// sind. Sonst wären sie nach dem Wiederholen doppelt drin.
+async function addSongs(id, uris, start) {
+  const chunk = uris.slice(start, start + 100);
+  for (let attempt = 0; ; attempt++) {
     try {
-      const pl = await api("Alten Mix prüfen", `/playlists/${id}?fields=name`);
-      if (names.includes(pl.name)) await api("Alten Mix entfernen", libraryPath(id), "DELETE");
-      forget(id);
+      return await api(`Songs ab ${start + 1}`, `/playlists/${id}/items`, "POST", { uris: chunk });
     } catch (e) {
-      if (e.status === 404) forget(id);
+      // 404: Spotify kennt die eben angelegte Playlist noch nicht überall
+      if (attempt >= 2 || !(e.network || e.status >= 500 || e.status === 404)) throw e;
+      await wait(700 + 1000 * attempt);
+      const count = await songCount(id).catch(() => null);
+      if (count === start + chunk.length) return null;
+      if (count !== start && count !== null) throw e; // unklarer Stand: lieber abbrechen als doppelte Songs
+      if (count === null && e.status !== 404) throw e;
     }
   }
 }
@@ -211,26 +254,29 @@ export async function warmUp(names) {
 async function waitUntilComplete(id, count) {
   for (let attempt = 0; attempt < 6; attempt++) {
     if (attempt) await wait(400 * attempt);
-    const page = await api("Songs zählen", `/playlists/${id}/items?limit=1`);
-    if (page && page.total === count) return;
+    if (await songCount(id) === count) return;
   }
   throw new Error("Spotify hat nicht alle Songs übernommen. Bitte nochmals versuchen.");
 }
 
+// Zeit, die Spotify bekommt, um den fertigen Mix auch der Spotify-App bekannt zu machen.
+// Ohne Pause war er auf dem iPhone schon einmal leer.
+const SETTLE_MS = 3000;
+
 // Neuen Mix anlegen, füllen und prüfen. Gibt die Playlist-ID zurück.
-// keepInLibrary und waitMs braucht nur der Test in diag.js.
-export async function createMix(name, uris, { keepInLibrary = false, waitMs = 0 } = {}) {
-  const { id } = await api("Playlist anlegen", "/me/playlists", "POST",
-    { name, public: false, description: "Mit der App erstellt." });
-  savePending([...pendingMixes(), id]); // falls etwas abbricht, räumt warmUp() später auf
-
-  if (!keepInLibrary) await api("Aus Bibliothek nehmen", libraryPath(id), "DELETE");
-  for (let i = 0; i < uris.length; i += 100) {
-    await api(`Songs ab ${i + 1}`, `/playlists/${id}/items`, "POST", { uris: uris.slice(i, i + 100) });
+export async function createMix(name, uris, oldNames = [name]) {
+  building = true;
+  try {
+    const { id } = await api("Playlist anlegen", "/me/playlists", "POST",
+      { name, public: false, description: "Mit der App erstellt." }, { repeatPost: true });
+    saveMixes([...ownMixes(), id]); // sofort merken, damit auch ein abgebrochener Mix später verschwindet
+    for (let i = 0; i < uris.length; i += 100) await addSongs(id, uris, i);
+    await waitUntilComplete(id, uris.length);
+    // Die Pause fürs Aufräumen nutzen, aber nie länger darauf warten
+    removeOldMixes(oldNames, id).catch(() => {});
+    await wait(SETTLE_MS);
+    return id;
+  } finally {
+    building = false;
   }
-  await waitUntilComplete(id, uris.length);
-
-  if (!keepInLibrary) forget(id);
-  if (waitMs) await wait(waitMs);
-  return id;
 }
