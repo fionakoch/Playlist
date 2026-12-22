@@ -1,7 +1,7 @@
 // Service Worker: macht die App schneller und lässt sie auch ohne Netz starten.
 // songs.json und config.js werden immer zuerst frisch aus dem Netz geholt.
-const CACHE = "musik-v11";
-const FILES = ["./", "index.html", "style.css", "app.js", "filter.js", "spotify.js",
+const CACHE = "musik-v12";
+const FILES = ["./", "index.html", "style.css", "app.js", "filter.js", "spotify.js", "diag.js",
                "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {

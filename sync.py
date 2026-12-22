@@ -151,18 +151,20 @@ def cmd_export(args, settings):
         print(f"{untagged} Songs haben noch kein Kreuz.")
 
 
-def pull_playlist_edits(sp, settings, state):
+def pull_playlist_edits(sp, settings, state, in_library):
     """
     Holt Änderungen aus den Unter-Playlists zurück in tags.csv, bevor sie neu
     geschrieben werden. So gehen Songs, die du oder sie in Spotify oder in der App
     hinzugefügt oder entfernt haben, nicht verloren.
+    Aus der Bibliothek gelöschte Playlists werden übersprungen: Löschen heisst nicht,
+    dass die Songs die Kategorie verlieren sollen. cmd_sync stellt sie wieder her.
     """
     snapshots = state.get("snapshots", {})
     categories, tagged = tags.read_tags(TAGS_FILE)
     new_songs, changed = [], False
     for cat in categories:
         pid = state["playlists"].get(cat)
-        if not pid or cat not in snapshots or not spc.playlist_exists(sp, pid):
+        if pid not in in_library or cat not in snapshots or not spc.playlist_exists(sp, pid):
             continue
         current = spc.read_playlist_songs(sp, pid)
         added, removed, new = tags.apply_playlist_edits(tagged, cat, snapshots[cat], current)
@@ -198,7 +200,8 @@ def cmd_sync(args, settings):
     sp = spc.connect(settings)
     state = load_state()
     if not args.probe:
-        pull_playlist_edits(sp, settings, state)
+        in_library = spc.library_playlist_ids(sp)
+        pull_playlist_edits(sp, settings, state, in_library)
     categories, songs = load_tagged_songs_in_master_order(sp, settings)
 
     for cat in categories:
@@ -207,7 +210,11 @@ def cmd_sync(args, settings):
         print(f"{name}: {len(uris)} Songs")
         if args.probe:
             continue
+        old_pid = state["playlists"].get(cat)
         pid = get_or_create_playlist(sp, state, cat, name, settings, args.probe)
+        if pid == old_pid and pid not in in_library:
+            spc.restore_to_library(sp, pid)
+            print("  war aus der Bibliothek gelöscht, ist jetzt wieder da")
         spc.set_playlist_songs(sp, pid, uris)
         state.setdefault("snapshots", {})[cat] = uris  # Stand merken für pull_playlist_edits
         # Name und Freigabe jedes Mal setzen: so wirken Änderungen an PLAYLIST_PREFIX,
