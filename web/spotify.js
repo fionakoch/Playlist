@@ -217,13 +217,16 @@ export async function warmUp(names, keepId) {
   const recent = await api("Verbindung aufwärmen", "/me/playlists?limit=10");
   // Leere Reste, die entstehen, wenn Spotify beim Anlegen einen Fehler meldet und die Playlist trotzdem macht
   for (const pl of (recent && recent.items) || []) {
-    if (building) return;
+    if (building || preparing) return;
     const songs = pl && (pl.items || pl.tracks);
-    if (songs && songs.total === 0 && names.includes(pl.name)) {
+    // Eigene Mixe nie nach dieser Zahl beurteilen: Sie kann bei Spotify noch nachhinken
+    const known = pl && (ownMixes().includes(pl.id) || pl.id === (spare() || {}).id);
+    if (songs && !known && songs.total === 0 && [...names, SPARE_NAME].includes(pl.name)) {
       await api("Leeren Mix entfernen", libraryPath(pl.id), "DELETE", undefined, { tries: 1 }).catch(() => {});
     }
   }
   if (!building) await removeOldMixes(names, keepId, () => building);
+  if (!building) prepareNext();
 }
 
 async function songCount(id) {
@@ -259,24 +262,64 @@ async function waitUntilComplete(id, count) {
   throw new Error("Spotify hat nicht alle Songs übernommen. Bitte nochmals versuchen.");
 }
 
-// Zeit, die Spotify bekommt, um den fertigen Mix auch der Spotify-App bekannt zu machen.
-// Ohne Pause war er auf dem iPhone schon einmal leer.
-const SETTLE_MS = 3000;
+// Eine ganz neue Playlist kennt die Spotify-App manchmal noch nicht ("nicht verfügbar"), und
+// dann hilft auch späteres Öffnen nicht mehr. Darum liegt für den nächsten Mix immer schon eine
+// leere Playlist bereit, die Spotify längst kennt. Beim Tippen kommen nur noch die Songs hinein.
+const SPARE_NAME = "Nächster Mix (von der App)";
+const MIN_AGE_MS = 6000; // falls doch keine bereitlag
+const SETTLE_MS = 1500;  // damit die Songs beim Öffnen schon da sind
 
-// Neuen Mix anlegen, füllen und prüfen. Gibt die Playlist-ID zurück.
+async function newPlaylist(name) {
+  const { id } = await api("Playlist anlegen", "/me/playlists", "POST",
+    { name, public: false, description: "Mit der App erstellt." }, { repeatPost: true });
+  return { id, t: Date.now() };
+}
+
+const spare = () => JSON.parse(localStorage.getItem("mix_spare") || "null");
+
+let preparing = null;
+function prepareNext() {
+  if (preparing || spare()) return;
+  preparing = newPlaylist(SPARE_NAME)
+    .then((s) => localStorage.setItem("mix_spare", JSON.stringify(s)))
+    .catch(() => {}) // dann eben beim nächsten Mal
+    .finally(() => { preparing = null; });
+}
+
+async function fill(id, uris) {
+  saveMixes([...ownMixes(), id]); // sofort merken, damit auch ein abgebrochener Mix später verschwindet
+  for (let i = 0; i < uris.length; i += 100) await addSongs(id, uris, i);
+  await waitUntilComplete(id, uris.length);
+}
+
+// Neuen Mix füllen und prüfen. Gibt die Playlist-ID zurück.
 export async function createMix(name, uris, oldNames = [name]) {
   building = true;
   try {
-    const { id } = await api("Playlist anlegen", "/me/playlists", "POST",
-      { name, public: false, description: "Mit der App erstellt." }, { repeatPost: true });
-    saveMixes([...ownMixes(), id]); // sofort merken, damit auch ein abgebrochener Mix später verschwindet
-    for (let i = 0; i < uris.length; i += 100) await addSongs(id, uris, i);
-    await waitUntilComplete(id, uris.length);
-    // Die Pause fürs Aufräumen nutzen, aber nie länger darauf warten
-    removeOldMixes(oldNames, id).catch(() => {});
-    await wait(SETTLE_MS);
-    return id;
+    if (preparing) await preparing;
+    const prepared = spare();
+    localStorage.removeItem("mix_spare");
+    let mix = prepared;
+    if (prepared) {
+      try {
+        await api("Mix benennen", `/playlists/${mix.id}`, "PUT", { name });
+        await fill(mix.id, uris);
+      } catch (e) {
+        mix = null; // z.B. inzwischen in Spotify gelöscht
+      }
+    }
+    if (!mix) {
+      mix = await newPlaylist(name);
+      await fill(mix.id, uris);
+    }
+    // Die Pause fürs Aufräumen und Vorbereiten nutzen, aber nie länger darauf warten
+    removeOldMixes(oldNames, mix.id).catch(() => {});
+    prepareNext();
+    await wait(Math.max(SETTLE_MS, MIN_AGE_MS - (Date.now() - mix.t)));
+    if (recorder) recorder("Alter der Playlist beim Öffnen", Date.now() - mix.t, "ok");
+    return mix.id;
   } finally {
     building = false;
+    prepareNext(); // auch nach einem Fehler, damit der nächste Versuch nicht bei null beginnt
   }
 }

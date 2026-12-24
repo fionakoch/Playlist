@@ -22,6 +22,11 @@ body {
   -webkit-font-smoothing: antialiased;
   -webkit-tap-highlight-color: transparent;
 }
+/* Beim Scrollen soll nichts hinter Uhrzeit und Akku durchlaufen */
+body::before {
+  content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top);
+  background: var(--bg); z-index: 3;
+}
 button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 :focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 

@@ -150,7 +150,7 @@ async function createMix() {
   try {
     const id = await spotify.createMix(`${data.prefix}Mix`, uris, mixNames());
     localStorage.setItem("ready_mix", JSON.stringify({ id, key, t: Date.now() }));
-    setStatus("Fertig! Mit dem Knopf öffnest du den gleichen Mix nochmals.");
+    setStatus("Fertig! Zeigt Spotify den Mix nicht an, mach unten einen neuen.");
     openInSpotify(id);
   } catch (e) {
     diag.failed(e.message);
