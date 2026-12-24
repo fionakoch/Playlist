@@ -1,47 +1,47 @@
 {
- "generated": "2026-12-21T21:45:21+00:00",
+ "generated": "2026-12-24T21:23:30+00:00",
  "prefix": "Für Alina – ",
  "master": "7hhoUBJtYLdIpOVBKTjwuz",
  "categories": [
   {
    "name": "classics",
    "playlist": "57tTZPH2U2Q2Rd86FxihtY",
-   "count": 93
+   "count": 110
   },
   {
    "name": "hip-hop",
    "playlist": "7mhMsVpQRrHSGRzjdJqCQ3",
-   "count": 85
+   "count": 94
   },
   {
    "name": "white girl music",
    "playlist": "32gALK6tJCSobfgmw9JJZh",
-   "count": 62
+   "count": 84
   },
   {
    "name": "for sad days",
    "playlist": "1ImVcJDVcyOKREsWM7ztjK",
-   "count": 13
+   "count": 24
   },
   {
    "name": "dinner party",
    "playlist": "6xdAzR1PO77M6d62eY8gDt",
-   "count": 39
+   "count": 53
   },
   {
    "name": "r&b",
    "playlist": "3qQKx68Rqv9ZbxzlywBne5",
-   "count": 57
+   "count": 65
   },
   {
    "name": "🐐",
    "playlist": "6DVhd2mCbbxR78w6Amd6vq",
-   "count": 33
+   "count": 36
   },
   {
    "name": "reggae",
    "playlist": "0D6cb1U9mxWUBg71MzoJB8",
-   "count": 41
+   "count": 42
   },
   {
    "name": "indie",
@@ -51,7 +51,7 @@
   {
    "name": "niche songs to seem cool",
    "playlist": "6TJhTUnHiNI8CzPtjCDViz",
-   "count": 25
+   "count": 50
   },
   {
    "name": "house",
@@ -61,17 +61,17 @@
   {
    "name": "latin",
    "playlist": "3f5nwwfKhydVVD5Zn4nCdo",
-   "count": 16
+   "count": 27
   },
   {
    "name": "reggaeton",
    "playlist": "709athQC9cMeGzxD05MYE4",
-   "count": 22
+   "count": 30
   },
   {
    "name": "songs to sing your heart out",
    "playlist": "1YJlpoYcQ5L0UVQYZTl3wP",
-   "count": 24
+   "count": 71
   },
   {
    "name": "schwizer lieder",
@@ -81,17 +81,17 @@
   {
    "name": "dütschi lieder",
    "playlist": "5IK9gAC0tQlSNtneRJdFcS",
-   "count": 16
+   "count": 19
   },
   {
    "name": "hässig",
    "playlist": "3kYFHAbjfG7aFMLaCtSyCc",
-   "count": 4
+   "count": 11
   },
   {
    "name": "feel-good",
    "playlist": "4JnQXUJrHUlIfjRERWejCU",
-   "count": 6
+   "count": 30
   }
  ],
  "songs": [
@@ -128,8 +128,7 @@
    "artist": "Fleetwood Mac",
    "tags": [
     "classics",
-    "dinner party",
-    "r&b"
+    "dinner party"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048515e66bc0df2bd18e746dbb823"
   },
@@ -320,7 +319,8 @@
    "title": "Cortez the killer",
    "artist": "Neil Young, Vanja Orlandic",
    "tags": [
-    "classics"
+    "classics",
+    "dinner party"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851471ef8ae9508ece91d489b04"
   },
@@ -370,6 +370,7 @@
    "title": "Golden Cage",
    "artist": "The Whitest Boy Alive",
    "tags": [
+    "classics",
     "dinner party",
     "indie",
     "niche songs to seem cool"
@@ -381,6 +382,7 @@
    "title": "You Know I'm No Good",
    "artist": "Amy Winehouse",
    "tags": [
+    "dinner party",
     "r&b"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485176ffb5b5ab045d22c81235c1"
@@ -409,6 +411,7 @@
    "title": "Tears Dry On Their Own",
    "artist": "Amy Winehouse",
    "tags": [
+    "dinner party",
     "r&b"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485176ffb5b5ab045d22c81235c1"
@@ -602,7 +605,8 @@
    "title": "He Won't Go",
    "artist": "Adele",
    "tags": [
-    "r&b"
+    "r&b",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851e63ac9f24aab9acc90f81960"
   },
@@ -620,7 +624,9 @@
    "title": "Make You Feel My Love",
    "artist": "Adele",
    "tags": [
-    "r&b"
+    "for sad days",
+    "r&b",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485189d0ff2366a208016b6e9c6e"
   },
@@ -666,7 +672,8 @@
    "title": "Would I Lie To You?",
    "artist": "Charles & Eddie",
    "tags": [
-    "classics"
+    "classics",
+    "dinner party"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485189b7e43727abe4600a56855f"
   },
@@ -675,7 +682,8 @@
    "title": "One",
    "artist": "Mary J. Blige, U2",
    "tags": [
-    "classics"
+    "classics",
+    "dinner party"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048511f6c43d16c3d2c3685f81735"
   },
@@ -684,8 +692,7 @@
    "title": "You've Got The Love",
    "artist": "Florence + The Machine",
    "tags": [
-    "classics",
-    "songs to sing your heart out"
+    "classics"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851003f81b1f4246362638e682d"
   },
@@ -1025,7 +1032,9 @@
    "title": "Wild Horses",
    "artist": "The Rolling Stones",
    "tags": [
-    "classics"
+    "classics",
+    "dinner party",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851b11b3fc3c89477a7dd473bd7"
   },
@@ -1063,7 +1072,8 @@
    "title": "Purple Rain",
    "artist": "Prince",
    "tags": [
-    "classics"
+    "classics",
+    "dinner party"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048518a2ce3f148f57584269c3782"
   },
@@ -1674,7 +1684,8 @@
    "title": "Tear in My Heart",
    "artist": "Twenty One Pilots",
    "tags": [
-    "indie"
+    "indie",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048512df0d98a423025032d0db1f7"
   },
@@ -1765,7 +1776,8 @@
    "title": "When It Rains It Pours",
    "artist": "50 Cent",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "hässig"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485169da799626c944aeef9b5e37"
   },
@@ -1784,7 +1796,8 @@
    "title": "Shit Hits The Fan",
    "artist": "Obie Trice, Dr. Dre",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "hässig"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851eb252b9956a0ca5a38447060"
   },
@@ -1813,7 +1826,8 @@
    "artist": "Kanye West",
    "tags": [
     "hip-hop",
-    "🐐"
+    "🐐",
+    "hässig"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851d9194aa18fa4c9362b47464f"
   },
@@ -2163,7 +2177,8 @@
    "title": "Say",
    "artist": "Method Man",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048513e6139ca94ae5e3d6c3c4818"
   },
@@ -2247,7 +2262,8 @@
    "artist": "Kanye West, PARTYNEXTDOOR",
    "tags": [
     "hip-hop",
-    "🐐"
+    "🐐",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048510cd942c1a864afa4e92d04f2"
   },
@@ -2286,7 +2302,8 @@
    "title": "bâtard",
    "artist": "Stromae",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "hässig"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851ab580fab750cc9baf0d52b5c"
   },
@@ -2344,7 +2361,8 @@
    "title": "Nice For What",
    "artist": "Drake",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "hässig"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851f907de96b9a4fbc04accc0d5"
   },
@@ -2364,7 +2382,8 @@
    "title": "World Champ",
    "artist": "Marlon Craft",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485151e3e354561f52225551b3fb"
   },
@@ -2382,7 +2401,8 @@
    "title": "Public Service Announcement (Interlude)",
    "artist": "JAŸ-Z",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "hässig"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851c528802c308a1e0e4d9945dd"
   },
@@ -2401,7 +2421,8 @@
    "title": "Ne fuis pas",
    "artist": "2TH",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485121955c3ffcd269e0fc760c54"
   },
@@ -2410,7 +2431,8 @@
    "title": "Comfy",
    "artist": "Bastet, Namaya, 9ICK",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851ac4862494dd9cfa56d4fb31d"
   },
@@ -2419,7 +2441,8 @@
    "title": "DoAnyThing!!!!!",
    "artist": "9th Wonder",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851c3f6c194090032f46ef4d4fe"
   },
@@ -2467,7 +2490,8 @@
    "title": "Nobody Knows (Ladas Road)",
    "artist": "Loyle Carner",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048510d7bd8c43a71910b53126b09"
   },
@@ -2477,7 +2501,8 @@
    "artist": "Loyle Carner, Jorja Smith",
    "tags": [
     "hip-hop",
-    "dinner party"
+    "dinner party",
+    "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851b8fc4ee31953f1133106d64a"
   },
@@ -2487,7 +2512,8 @@
    "artist": "Loyle Carner",
    "tags": [
     "hip-hop",
-    "dinner party"
+    "dinner party",
+    "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485198ccb0cb6323cab21090467b"
   },
@@ -2497,7 +2523,8 @@
    "artist": "Pip Millett",
    "tags": [
     "dinner party",
-    "r&b"
+    "r&b",
+    "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048519bbde3747e7088f777def7f1"
   },
@@ -2506,7 +2533,8 @@
    "title": "Hard Life",
    "artist": "Pip Millett",
    "tags": [
-    "r&b"
+    "r&b",
+    "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851bd7511ac93aa182d02e7ce7d"
   },
@@ -2525,7 +2553,8 @@
    "title": "Speed Of Plight",
    "artist": "Loyle Carner",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048510d7bd8c43a71910b53126b09"
   },
@@ -2534,7 +2563,8 @@
    "title": "Georgetown",
    "artist": "Loyle Carner, John Agard",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048510d7bd8c43a71910b53126b09"
   },
@@ -2562,7 +2592,8 @@
    "title": "Still",
    "artist": "Loyle Carner",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851b8fc4ee31953f1133106d64a"
   },
@@ -2571,7 +2602,8 @@
    "title": "If I Got It (Your Love Brought It)",
    "artist": "Aaron Frazer",
    "tags": [
-    "indie"
+    "indie",
+    "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851f1111b4b0a9f611b0838053b"
   },
@@ -2580,7 +2612,8 @@
    "title": "Lost to the Streets",
    "artist": "Kofi Stone, Maverick Sabre",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851541c74a2790a31a33a85b682"
   },
@@ -2589,7 +2622,8 @@
    "title": "Closer",
    "artist": "The Silhouettes Project, Elisa Imperilee, Whoeva?",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851efa954e513c1bee3e8c74121"
   },
@@ -2598,7 +2632,9 @@
    "title": "Leaves",
    "artist": "isaintjames",
    "tags": [
-    "r&b"
+    "dinner party",
+    "r&b",
+    "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851b8ca61f6cd9ca16998d717cb"
   },
@@ -2634,7 +2670,9 @@
    "title": "Man I Need",
    "artist": "Olivia Dean",
    "tags": [
-    "r&b"
+    "r&b",
+    "songs to sing your heart out",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851e3d69e17dde129037a1f09e2"
   },
@@ -2680,6 +2718,7 @@
    "title": "Julia",
    "artist": "DON WEST",
    "tags": [
+    "dinner party",
     "r&b"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485131509d00b7b6dd2d467f3378"
@@ -2689,6 +2728,7 @@
    "title": "Stuck In The Middle",
    "artist": "Greentea Peng",
    "tags": [
+    "dinner party",
     "r&b"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851d2f7f08c1e4ce6ae9a09aa6c"
@@ -2717,7 +2757,8 @@
    "artist": "Florence + The Machine",
    "tags": [
     "classics",
-    "songs to sing your heart out"
+    "songs to sing your heart out",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851003f81b1f4246362638e682d"
   },
@@ -2726,7 +2767,8 @@
    "title": "2am In Central",
    "artist": "ENNY",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048519447198732c8fe9b12efcfb0"
   },
@@ -2817,7 +2859,8 @@
    "title": "Me & Mr Jones",
    "artist": "Amy Winehouse",
    "tags": [
-    "r&b"
+    "r&b",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851eb58cc91f740bda393b88b34"
   },
@@ -2844,7 +2887,9 @@
    "title": "The Fade Out Line",
    "artist": "Phoebe Killdeer, The Short Straws",
    "tags": [
-    "r&b"
+    "dinner party",
+    "r&b",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485116bebb434d18530581d9848e"
   },
@@ -2853,6 +2898,7 @@
    "title": "Salvation Mountain",
    "artist": "Tele",
    "tags": [
+    "dinner party",
     "r&b"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485163e03379b19938f13418cb94"
@@ -3235,7 +3281,8 @@
    "title": "Better",
    "artist": "nimino, Manta",
    "tags": [
-    "house"
+    "house",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048513a6fd09dc4dfdd42134b5046"
   },
@@ -3244,7 +3291,8 @@
    "title": "I Only Smoke When I Drink",
    "artist": "nimino",
    "tags": [
-    "house"
+    "house",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485106ca7b28be5af019242a6d19"
   },
@@ -3253,7 +3301,8 @@
    "title": "Beside Of Me",
    "artist": "nimino, Maverick Sabre",
    "tags": [
-    "house"
+    "house",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851362bd64f1db466894a6543d9"
   },
@@ -3532,7 +3581,8 @@
    "title": "The Color",
    "artist": "Flox",
    "tags": [
-    "reggae"
+    "reggae",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048512c0de273f40103fe79f84a73"
   },
@@ -3541,7 +3591,8 @@
    "title": "Kick It Out",
    "artist": "Flox",
    "tags": [
-    "reggae"
+    "reggae",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485131ca9e2f267d2f78dbba1ede"
   },
@@ -3559,7 +3610,8 @@
    "title": "Find Some Joy",
    "artist": "Flox",
    "tags": [
-    "reggae"
+    "reggae",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048512c0de273f40103fe79f84a73"
   },
@@ -3704,7 +3756,9 @@
    "title": "Rumour Has It",
    "artist": "Adele",
    "tags": [
-    "r&b"
+    "r&b",
+    "songs to sing your heart out",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851e63ac9f24aab9acc90f81960"
   },
@@ -3750,7 +3804,8 @@
    "title": "I'll Be Waiting",
    "artist": "Adele",
    "tags": [
-    "r&b"
+    "r&b",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851e63ac9f24aab9acc90f81960"
   },
@@ -3769,7 +3824,8 @@
    "title": "Riptide",
    "artist": "Vance Joy",
    "tags": [
-    "songs to sing your heart out"
+    "songs to sing your heart out",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851d3ce97395ff522b0d70c1094"
   },
@@ -3777,7 +3833,9 @@
    "uri": "spotify:track:2KrN3MCNztKcSleZgHEj83",
    "title": "Little Lion Man",
    "artist": "Mumford & Sons",
-   "tags": [],
+   "tags": [
+    "songs to sing your heart out"
+   ],
    "image": "https://i.scdn.co/image/ab67616d000048512b457397404b3890a6dc2e51"
   },
   {
@@ -3839,7 +3897,9 @@
    "title": "Rein Me In (with Olivia Dean)",
    "artist": "Sam Fender, Olivia Dean",
    "tags": [
-    "r&b"
+    "dinner party",
+    "r&b",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851ae318205b51b71541a2df121"
   },
@@ -3866,7 +3926,8 @@
    "title": "Another Love",
    "artist": "Tom Odell",
    "tags": [
-    "for sad days"
+    "for sad days",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048511917a0f3f4152622a040913f"
   },
@@ -3875,7 +3936,8 @@
    "title": "Someone You Loved",
    "artist": "Lewis Capaldi",
    "tags": [
-    "for sad days"
+    "for sad days",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851fc2101e6889d6ce9025f85f2"
   },
@@ -4007,7 +4069,8 @@
    "title": "Umbrella",
    "artist": "Rihanna, JAŸ-Z",
    "tags": [
-    "white girl music"
+    "white girl music",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851f9f27162ab1ed45b8d7a7e98"
   },
@@ -4025,7 +4088,8 @@
    "title": "Love The Way You Lie",
    "artist": "Eminem, Rihanna",
    "tags": [
-    "white girl music"
+    "white girl music",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851c08d5fa5c0f1a834acef5100"
   },
@@ -4045,7 +4109,8 @@
    "tags": [
     "hip-hop",
     "white girl music",
-    "🐐"
+    "🐐",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851fec1b815bb3c50a64a90fd10"
   },
@@ -4063,7 +4128,8 @@
    "title": "Unwritten",
    "artist": "Natasha Bedingfield",
    "tags": [
-    "white girl music"
+    "white girl music",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851b337e1ca6629a53c66a3b0d4"
   },
@@ -4072,7 +4138,8 @@
    "title": "Mirrors - Radio Edit",
    "artist": "Justin Timberlake",
    "tags": [
-    "white girl music"
+    "white girl music",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851ddb29ad1c244036e1a765461"
   },
@@ -4081,7 +4148,8 @@
    "title": "Diamonds",
    "artist": "Rihanna",
    "tags": [
-    "white girl music"
+    "white girl music",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048516dee21d6cd1823e4d6231d37"
   },
@@ -4109,7 +4177,8 @@
    "title": "Wavin' Flag - Coca-Cola® Celebration Mix",
    "artist": "K'NAAN",
    "tags": [
-    "white girl music"
+    "white girl music",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851fbde63863c18d18793ccdb76"
   },
@@ -4193,7 +4262,8 @@
    "title": "Don't Stop The Music",
    "artist": "Rihanna",
    "tags": [
-    "white girl music"
+    "white girl music",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851f9f27162ab1ed45b8d7a7e98"
   },
@@ -4220,7 +4290,8 @@
    "title": "Just the Way You Are",
    "artist": "Bruno Mars",
    "tags": [
-    "white girl music"
+    "white girl music",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048518a9eb5a1f701d1d367a5ea10"
   },
@@ -4255,18 +4326,14 @@
    "uri": "spotify:track:6sy3LkhNFjJWlaeSMNwQ62",
    "title": "Counting Stars",
    "artist": "OneRepublic",
-   "tags": [
-    "white girl music"
-   ],
+   "tags": [],
    "image": "https://i.scdn.co/image/ab67616d00004851e80e7dbce3996a1ae5967751"
   },
   {
    "uri": "spotify:track:1mea3bSkSGXuIRvnydlB5b",
    "title": "Viva La Vida",
    "artist": "Coldplay",
-   "tags": [
-    "white girl music"
-   ],
+   "tags": [],
    "image": "https://i.scdn.co/image/ab67616d00004851e21cc1db05580b6f2d2a3b6e"
   },
   {
@@ -4292,7 +4359,8 @@
    "title": "Only Girl (In The World)",
    "artist": "Rihanna",
    "tags": [
-    "white girl music"
+    "white girl music",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048512ed326786e4c61c6b1dbf222"
   },
@@ -4478,7 +4546,9 @@
    "uri": "spotify:track:386RUes7n1uM1yfzgeUuwp",
    "title": "The Lazy Song",
    "artist": "Bruno Mars",
-   "tags": [],
+   "tags": [
+    "songs to sing your heart out"
+   ],
    "image": "https://i.scdn.co/image/ab67616d000048518a9eb5a1f701d1d367a5ea10"
   },
   {
@@ -4656,14 +4726,18 @@
    "uri": "spotify:track:3WMj8moIAXJhHsyLaqIIHI",
    "title": "Something in the Orange",
    "artist": "Zach Bryan",
-   "tags": [],
+   "tags": [
+    "r&b"
+   ],
    "image": "https://i.scdn.co/image/ab67616d00004851e772398dc2edb9fc416b9cd1"
   },
   {
    "uri": "spotify:track:4L3Rud7r43lpC2NVJeSzSO",
    "title": "Homesick (with Sam Fender)",
    "artist": "Noah Kahan, Sam Fender",
-   "tags": [],
+   "tags": [
+    "r&b"
+   ],
    "image": "https://i.scdn.co/image/ab67616d00004851ba6fb0a7e6c53fb8faa96226"
   },
   {
@@ -4734,7 +4808,8 @@
    "title": "LO QUE LE PASÓ A HAWAii",
    "artist": "Bad Bunny",
    "tags": [
-    "reggaeton"
+    "reggaeton",
+    "hässig"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851bbd45c8d36e0e045ef640411"
   },
@@ -4887,7 +4962,9 @@
    "title": "Charlotta",
    "artist": "Hecht",
    "tags": [
-    "schwizer lieder"
+    "songs to sing your heart out",
+    "schwizer lieder",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048512cb71f060bd87aec4bac1d8b"
   },
@@ -4896,6 +4973,7 @@
    "title": "W. Nuss vo Bümpliz",
    "artist": "Patent Ochsner",
    "tags": [
+    "songs to sing your heart out",
     "schwizer lieder"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851f6e599a5d9365d7763e6ca9f"
@@ -4905,7 +4983,9 @@
    "title": "Kawasaki",
    "artist": "Hecht",
    "tags": [
-    "schwizer lieder"
+    "songs to sing your heart out",
+    "schwizer lieder",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851dcf39e19c22b79845fda7b01"
   },
@@ -4932,6 +5012,7 @@
    "title": "I schänke dr mis Härz",
    "artist": "Züri West",
    "tags": [
+    "songs to sing your heart out",
     "schwizer lieder"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485191edf7b8d2d23e37ccf7e18a"
@@ -4941,7 +5022,9 @@
    "title": "Angelina",
    "artist": "Dabu Fantastic",
    "tags": [
-    "schwizer lieder"
+    "songs to sing your heart out",
+    "schwizer lieder",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851cb6350811c845d3621432bc1"
   },
@@ -4967,9 +5050,7 @@
    "uri": "spotify:track:6lXKNdOsnaLv9LwulZbxNl",
    "title": "Major Tom (...völlig losgelöst)",
    "artist": "Peter Schilling",
-   "tags": [
-    "dütschi lieder"
-   ],
+   "tags": [],
    "image": "https://i.scdn.co/image/ab67616d00004851ed4b6d22cb8de1aef4dc1927"
   },
   {
@@ -4977,7 +5058,9 @@
    "title": "Einmal um die Welt",
    "artist": "CRO",
    "tags": [
-    "dütschi lieder"
+    "songs to sing your heart out",
+    "dütschi lieder",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048515d42c1fa054a5a98f69a7ebe"
   },
@@ -4986,7 +5069,9 @@
    "title": "Traum",
    "artist": "CRO",
    "tags": [
-    "dütschi lieder"
+    "songs to sing your heart out",
+    "dütschi lieder",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851a9a40262d12da7729ca2deab"
   },
@@ -4995,6 +5080,7 @@
    "title": "Irgendwie, irgendwo, irgendwann",
    "artist": "Nena",
    "tags": [
+    "songs to sing your heart out",
     "dütschi lieder"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851b71ad8fefbfd5f3449e93482"
@@ -5004,6 +5090,7 @@
    "title": "Ein Teil",
    "artist": "CRO",
    "tags": [
+    "songs to sing your heart out",
     "dütschi lieder"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485197c097afa44e5cdb38a03d4f"
@@ -5031,7 +5118,9 @@
    "title": "Whatever",
    "artist": "CRO",
    "tags": [
-    "dütschi lieder"
+    "songs to sing your heart out",
+    "dütschi lieder",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048515b0a76657b09b191a91b0125"
   },
@@ -5040,6 +5129,7 @@
    "title": "Bye Bye - MTV Unplugged",
    "artist": "CRO",
    "tags": [
+    "songs to sing your heart out",
     "dütschi lieder"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851065a2fc99c9b4d5978f7af11"
@@ -5076,7 +5166,9 @@
    "title": "Jung verdammt",
    "artist": "Lo & Leduc",
    "tags": [
-    "schwizer lieder"
+    "songs to sing your heart out",
+    "schwizer lieder",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485115bda14ee308a8791edbee8b"
   },
@@ -5094,7 +5186,9 @@
    "title": "Bad Chick",
    "artist": "CRO",
    "tags": [
-    "dütschi lieder"
+    "songs to sing your heart out",
+    "dütschi lieder",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485128f2977acdca19e4f3c08cc6"
   },
@@ -5111,57 +5205,877 @@
    "uri": "spotify:track:34dsDobGe0oWBvPktp5Zp4",
    "title": "Silent Flirt",
    "artist": "We Are Jazz",
-   "tags": [],
+   "tags": [
+    "r&b"
+   ],
    "image": "https://i.scdn.co/image/ab67616d00004851ecef067aa77dd66a1004cf19"
   },
   {
    "uri": "spotify:track:6Rb0ptOEjBjPPQUlQtQGbL",
    "title": "Hotel Room Service",
    "artist": "Pitbull",
-   "tags": [],
+   "tags": [
+    "white girl music"
+   ],
    "image": "https://i.scdn.co/image/ab67616d0000485117db13c5730433ca2f0088e0"
   },
   {
    "uri": "spotify:track:13plQdOoWSSXPRUSZc5FuM",
    "title": "I Know You Want Me (Calle Ocho)",
    "artist": "Pitbull",
-   "tags": [],
+   "tags": [
+    "white girl music"
+   ],
    "image": "https://i.scdn.co/image/ab67616d00004851a511f69870fa68e7ba78c099"
   },
   {
    "uri": "spotify:track:20zQZVyUNPbq8kZACdgYrh",
    "title": "On The Floor",
    "artist": "Jennifer Lopez, Pitbull",
-   "tags": [],
+   "tags": [
+    "white girl music"
+   ],
    "image": "https://i.scdn.co/image/ab67616d00004851ac888ad505c39f50656eac16"
   },
   {
    "uri": "spotify:track:0Hf4aIJpsN4Os2f0y0VqWl",
    "title": "Feel This Moment (feat. Christina Aguilera)",
    "artist": "Pitbull, Christina Aguilera",
-   "tags": [],
+   "tags": [
+    "white girl music"
+   ],
    "image": "https://i.scdn.co/image/ab67616d000048512ffc2c580b6595a3e675a730"
   },
   {
    "uri": "spotify:track:2bJvI42r8EF3wxjOuDav4r",
    "title": "Time of Our Lives",
    "artist": "Pitbull, Ne-Yo",
-   "tags": [],
+   "tags": [
+    "white girl music"
+   ],
    "image": "https://i.scdn.co/image/ab67616d00004851e6efeff81a318670a292090f"
   },
   {
    "uri": "spotify:track:4QNpBfC0zvjKqPJcyqBy9W",
    "title": "Give Me Everything (feat. Nayer)",
    "artist": "Pitbull, AFROJACK, Ne-Yo, Nayer",
-   "tags": [],
+   "tags": [
+    "white girl music"
+   ],
    "image": "https://i.scdn.co/image/ab67616d000048511dc7483a9fcfce54822a2f19"
   },
   {
    "uri": "spotify:track:1qPbGZqppFwLwcBC1JQ6Vr",
    "title": "Wonderwall",
    "artist": "Oasis",
-   "tags": [],
+   "tags": [
+    "songs to sing your heart out"
+   ],
    "image": "https://i.scdn.co/image/ab67616d000048512f2eeee9b405f4d00428d84c"
+  },
+  {
+   "uri": "spotify:track:3W3KtDwAIg3mAruSpnfG3Q",
+   "title": "Fancy",
+   "artist": "Iggy Azalea, Charli xcx",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a67377dbc9afa69daf2a7ad8"
+  },
+  {
+   "uri": "spotify:track:25fLIFbAV7zBetOH077pDl",
+   "title": "MAMA’S FAVORITE (feat. Nine Vicious)",
+   "artist": "Kanye West, Ye, Nine Vicious",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485195184f6a953569b683ca9a0d"
+  },
+  {
+   "uri": "spotify:track:2SjnvpedDUU0Ga69bxnoCa",
+   "title": "ALL THE LOVE (feat. Andre Troutman)",
+   "artist": "Kanye West, Ye, Andre Troutman",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485195184f6a953569b683ca9a0d"
+  },
+  {
+   "uri": "spotify:track:4bWZz15GR1EE8E8x23rDWV",
+   "title": "PUNCH DRUNK",
+   "artist": "Kanye West, Ye",
+   "tags": [
+    "hip-hop",
+    "🐐"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485195184f6a953569b683ca9a0d"
+  },
+  {
+   "uri": "spotify:track:2T3jgoAMbBXiMMD8pSc6QL",
+   "title": "This Is The Life",
+   "artist": "Amy Macdonald",
+   "tags": [
+    "songs to sing your heart out",
+    "feel-good"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851aa2d1f1ecc9aa8f82fd56f7c"
+  },
+  {
+   "uri": "spotify:track:5w2mZqiANQYpSYWRDXATgz",
+   "title": "Recordé - Live from NPR's Tiny Desk",
+   "artist": "Milo j",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c8f8132711acf5182c76a41a"
+  },
+  {
+   "uri": "spotify:track:6c4TZcp1po2GH7ZJz3Jkf3",
+   "title": "Gabriela - A COLORS SHOW",
+   "artist": "Mari Froes, COLORS",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851564400352cbc158d161b454a"
+  },
+  {
+   "uri": "spotify:track:4fDmgQfKMY7GcAwp2nNoQ0",
+   "title": "Solifican12",
+   "artist": "Milo j",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511df4a6df45ab77ef61e2e1ff"
+  },
+  {
+   "uri": "spotify:track:1zDuB9BuEt9Bm3J8OtKEvq",
+   "title": "Combustión",
+   "artist": "Jósean Log",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485186979885114743b4b0c05582"
+  },
+  {
+   "uri": "spotify:track:6vfJByYGmacN5vPXjB8b68",
+   "title": "Dia de muertos México 2025",
+   "artist": "Otiyan",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511725029fba36b5e2289fa1a3"
+  },
+  {
+   "uri": "spotify:track:7zOqkF9TUdUPREtkIf1v4Q",
+   "title": "Luna Llena",
+   "artist": "Elvis Crespo",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517f21e1d44b7dbb3940f6a93b"
+  },
+  {
+   "uri": "spotify:track:3BFh8rR6aMexy7ELu2UQy3",
+   "title": "Manos Rotas",
+   "artist": "DELLAFUENTE, Morad",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511a176de75067ededc26ad96d"
+  },
+  {
+   "uri": "spotify:track:2AOej2jeKf3EFsX3FP3tr3",
+   "title": "Bonita Cubana",
+   "artist": "Harry Mold",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048515cedca4470433e07a342ec29"
+  },
+  {
+   "uri": "spotify:track:2KsZbiW7spEsptoiKOVuo8",
+   "title": "POR LO QUE NO DIJISTE [dec 17, 2021 at 7:34 PM- apr 12 4:17pm]",
+   "artist": "Paula Prieto, Franco Masciarelli",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485120b6f6e398ccd8a0f0f525d0"
+  },
+  {
+   "uri": "spotify:track:35ttE4t8lQZA2vuCYDg4G7",
+   "title": "M.A.I",
+   "artist": "Milo j",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485198ee8fad7a30ff328b97d874"
+  },
+  {
+   "uri": "spotify:track:4w6Wpq1KWk485krowaqUIV",
+   "title": "Viajando Por El Mundo",
+   "artist": "KAROL G, Manu Chao",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048516c0294796e2ee5cf87a47b5f"
+  },
+  {
+   "uri": "spotify:track:6uiQ0DqbXTBc8tl0AUKZkR",
+   "title": "TU VAS SIN (fav)",
+   "artist": "Rels B",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048510e409fad9527196e73e423ba"
+  },
+  {
+   "uri": "spotify:track:4DFbRXlTdH9JdqCBeX6NOG",
+   "title": "Tiene Sabor (feat. Omara Portuondo)",
+   "artist": "Buena Vista Social Club, Omara Portuondo",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851773f95f94a6981365257d9f0"
+  },
+  {
+   "uri": "spotify:track:2ZoO0uLQRp2WhTlyIH8PJf",
+   "title": "Lieder",
+   "artist": "Adel Tawil",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851882cfe426140c3af6848d7b0"
+  },
+  {
+   "uri": "spotify:track:0Wq6whEjKeAAUi4nEim1DA",
+   "title": "Nur noch kurz die Welt retten",
+   "artist": "Tim Bendzko",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485126f962798185409568b36432"
+  },
+  {
+   "uri": "spotify:track:3fqwjXwUGN6vbzIwvyFMhx",
+   "title": "Tennessee Whiskey",
+   "artist": "Chris Stapleton",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851540fc1d083eac5bcff8dad21"
+  },
+  {
+   "uri": "spotify:track:4yDjzVhXig9tfO7Zv46FE8",
+   "title": "Over the Rainbow",
+   "artist": "Israel Kamakawiwo'ole",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c093d616bb4e710ee7ff841d"
+  },
+  {
+   "uri": "spotify:track:1ju7EsSGvRybSNEsRvc7qY",
+   "title": "Simple Man",
+   "artist": "Lynyrd Skynyrd",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851128450651c9f0442780d8eb8"
+  },
+  {
+   "uri": "spotify:track:3CmHvyZQQAGkKkTjTBFWN6",
+   "title": "Have a Cigar",
+   "artist": "Pink Floyd",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851828e52cfb7bf22869349799e"
+  },
+  {
+   "uri": "spotify:track:43niiTshfUdTN32wHykv7h",
+   "title": "Cajun Moon",
+   "artist": "J.J. Cale",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485164ce417349958ed70dae8572"
+  },
+  {
+   "uri": "spotify:track:0sjxRg1VlYfx4YG7uxurrq",
+   "title": "I Put A Spell On You",
+   "artist": "Nina Simone",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851892abb1ade35b4863b29e051"
+  },
+  {
+   "uri": "spotify:track:2Xb6wJYGi0QXwURw5WWvI5",
+   "title": "Right Down the Line",
+   "artist": "Gerry Rafferty",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851dc60cf9a010f86354e6735dd"
+  },
+  {
+   "uri": "spotify:track:4NQfrmGs9iQXVQI9IpRhjM",
+   "title": "The Thrill Is Gone",
+   "artist": "B.B. King",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511a04649cc2ddb348a9e08f23"
+  },
+  {
+   "uri": "spotify:track:5spAjqC772iC2KzDvEkmSr",
+   "title": "A Song for You",
+   "artist": "Donny Hathaway",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485115b4801ea97bec74170e35b0"
+  },
+  {
+   "uri": "spotify:track:1TKTiKp3zbNgrBH2IwSwIx",
+   "title": "Us and Them",
+   "artist": "Pink Floyd",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851db216ca805faf5fe35df4ee6"
+  },
+  {
+   "uri": "spotify:track:0vFOzaXqZHahrZp6enQwQb",
+   "title": "Money",
+   "artist": "Pink Floyd",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851db216ca805faf5fe35df4ee6"
+  },
+  {
+   "uri": "spotify:track:4xu0LW34dFEoHG1x65tQPx",
+   "title": "Lonesome In My Bedroom",
+   "artist": "Luther Johnson",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851e567999ac091300ab09b78d7"
+  },
+  {
+   "uri": "spotify:track:1K2IeugdEPXDqvy3LP2ES5",
+   "title": "Cold, Cold Feeling",
+   "artist": "Albert Collins",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851094e1912fae02b87b052081b"
+  },
+  {
+   "uri": "spotify:track:2RbVludy7tx3yCCq5cHGuQ",
+   "title": "Mountain Of Blues",
+   "artist": "Blues Band",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c3cb4973902dc20c6a1ec510"
+  },
+  {
+   "uri": "spotify:track:5N9b9rKNdw121DXV3IR159",
+   "title": "Blues Get Off My Shoulder",
+   "artist": "Robert Cray, The Robert Cray Band",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485189834a32897cb3f50ed2383f"
+  },
+  {
+   "uri": "spotify:track:4tOrp7M7EyNzY2PetsnAtc",
+   "title": "Tierney Terrace",
+   "artist": "Loyle Carner",
+   "tags": [
+    "hip-hop",
+    "niche songs to seem cool"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048514bbba35a5880107088424836"
+  },
+  {
+   "uri": "spotify:track:0FhEsw0tLzYcittOixmHPL",
+   "title": "You Don't Know",
+   "artist": "Loyle Carner, Rebel Kleff, Kiko Bun",
+   "tags": [
+    "hip-hop",
+    "niche songs to seem cool"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b8fc4ee31953f1133106d64a"
+  },
+  {
+   "uri": "spotify:track:0pRyOQjr12h9RBEFmhbTQc",
+   "title": "Yesterday",
+   "artist": "Loyle Carner",
+   "tags": [
+    "hip-hop",
+    "niche songs to seem cool"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a69d88ff44b1927ceb50969d"
+  },
+  {
+   "uri": "spotify:track:2kA1AMye7qMsmTqtLp9FTE",
+   "title": "Blue Print",
+   "artist": "B-ahwe, LAUSSE THE CAT",
+   "tags": [
+    "hip-hop",
+    "niche songs to seem cool"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048510d3f2821493dcffda8d75d93"
+  },
+  {
+   "uri": "spotify:track:1bklPkNKKoy2pcw7s5GQsT",
+   "title": "Fair Play",
+   "artist": "Malaki, Lucy McWilliams",
+   "tags": [
+    "r&b",
+    "niche songs to seem cool"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048515f81739f6e0e952f47fbae89"
+  },
+  {
+   "uri": "spotify:track:5yH8Ce7MpMwJPDSRvgIZF6",
+   "title": "NO CD",
+   "artist": "Loyle Carner, Rebel Kleff",
+   "tags": [
+    "hip-hop"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485198ccb0cb6323cab21090467b"
+  },
+  {
+   "uri": "spotify:track:2pxCOdnHEZZ3A1XRNxjc1v",
+   "title": "Wake Up Alone",
+   "artist": "Amy Winehouse",
+   "tags": [
+    "r&b"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485176ffb5b5ab045d22c81235c1"
+  },
+  {
+   "uri": "spotify:track:384TJj6XyHUyNlCbdgm6Sz",
+   "title": "MANGO (feat. Adi Oasis)",
+   "artist": "KAMAUU, Adi Oasis",
+   "tags": [
+    "r&b"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517a8478b3d20622aef930103a"
+  },
+  {
+   "uri": "spotify:track:12ymqGIGat8OxHQkVq0VHK",
+   "title": "Creeping up the back",
+   "artist": "Bastet",
+   "tags": [
+    "hip-hop",
+    "niche songs to seem cool"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048515a2deb4f675b356238d6802e"
+  },
+  {
+   "uri": "spotify:track:0rgdJr4lZtjUGosnsICflY",
+   "title": "Liquor Run",
+   "artist": "Ruby Waters",
+   "tags": [
+    "r&b",
+    "niche songs to seem cool"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485183116faba5c39e2f5e42b981"
+  },
+  {
+   "uri": "spotify:track:3FAclTFfvUuQYnEsptbK8w",
+   "title": "Back To Black",
+   "artist": "Amy Winehouse",
+   "tags": [
+    "dinner party",
+    "r&b",
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485176ffb5b5ab045d22c81235c1"
+  },
+  {
+   "uri": "spotify:track:2igwFfvr1OAGX9SKDCPBwO",
+   "title": "Empire State Of Mind",
+   "artist": "JAŸ-Z, Alicia Keys",
+   "tags": [
+    "white girl music",
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851fec1b815bb3c50a64a90fd10"
+  },
+  {
+   "uri": "spotify:track:2ED72AmV8WNCCSg1ubE25x",
+   "title": "Dance With Somebody",
+   "artist": "Mando Diao",
+   "tags": [
+    "songs to sing your heart out",
+    "feel-good"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b8a6cd0d21961343ec57c748"
+  },
+  {
+   "uri": "spotify:track:0TwBtDAWpkpM3srywFVOV5",
+   "title": "Crazy In Love (feat. JAŸ-Z)",
+   "artist": "Beyoncé, JAŸ-Z",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a9fd4a0405945cd51e8de130"
+  },
+  {
+   "uri": "spotify:track:0k2GOhqsrxDTAbFFSdNJjT",
+   "title": "Temperature",
+   "artist": "Sean Paul",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a0f1cbcd1e54102e61d041c2"
+  },
+  {
+   "uri": "spotify:track:2EBCVPNAG46nbgs6jXPGvv",
+   "title": "Starships",
+   "artist": "Nicki Minaj",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851ef9ad61e2a4f15606fd4ab15"
+  },
+  {
+   "uri": "spotify:track:1r299qCKBLgUS9XJ9m1kEx",
+   "title": "Moves Like Jagger",
+   "artist": "Maroon 5, Christina Aguilera",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c5e1cecaedcd413599e4e866"
+  },
+  {
+   "uri": "spotify:track:1ydmhnyDOWr5y0s7Vvdw5i",
+   "title": "Can't Hold Us (feat. Ray Dalton)",
+   "artist": "Macklemore, Ryan Lewis, Macklemore & Ryan Lewis, Ray Dalton",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851938f1c0cc7d36a671ed226a7"
+  },
+  {
+   "uri": "spotify:track:4I4IWwxmrY8CUQ0lJAT3fW",
+   "title": "La La La",
+   "artist": "Shakira",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851e130c98ee8bff9e8caad3083"
+  },
+  {
+   "uri": "spotify:track:4TsmezEQVSZNNPv5RJ65Ov",
+   "title": "Pon de Replay",
+   "artist": "Rihanna",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b21609e1a2d7c1b7ba8efae2"
+  },
+  {
+   "uri": "spotify:track:0GjEhVFGZW8afUYGChu3Rr",
+   "title": "Dancing Queen",
+   "artist": "ABBA",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485170f7a1b35d5165c85b95a0e0"
+  },
+  {
+   "uri": "spotify:track:3vkQ5DAB1qQMYO4Mr9zJN6",
+   "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+   "artist": "ABBA",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851aa22899360d8ba6704732dec"
+  },
+  {
+   "uri": "spotify:track:4euAGZTszWPrriggYK0HG9",
+   "title": "Lay All Your Love On Me",
+   "artist": "ABBA",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048514d08fc99eff4ed52dfce91fa"
+  },
+  {
+   "uri": "spotify:track:4BM8yJ0PzBi2ZewpMTOxtx",
+   "title": "Fernando",
+   "artist": "ABBA",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485170f7a1b35d5165c85b95a0e0"
+  },
+  {
+   "uri": "spotify:track:2TxCwUlqaOH3TIyJqGgR91",
+   "title": "Mamma Mia",
+   "artist": "ABBA",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485192d0747a634fcc351c6ac3c2"
+  },
+  {
+   "uri": "spotify:track:63iuseNM9M4zQ1KBRe7omL",
+   "title": "You Spin My Head Right Round",
+   "artist": "Tomas Bellwais",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485127d2255e842737daba9eb710"
+  },
+  {
+   "uri": "spotify:track:5aJhuze13LOoLthmiG8YIA",
+   "title": "When The Beat Drops Out",
+   "artist": "Marlon Roudette",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851752c8760ec556f2cce6f4612"
+  },
+  {
+   "uri": "spotify:track:46aZJc0z1HHHSFxaIRxYSP",
+   "title": "Breakin' Dishes",
+   "artist": "Rihanna",
+   "tags": [
+    "white girl music",
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f9f27162ab1ed45b8d7a7e98"
+  },
+  {
+   "uri": "spotify:track:1BPybPVkDfUjFDvqG04l58",
+   "title": "Breathe (feat. Sean Paul) - Rap Version",
+   "artist": "Blu Cantrell, Sean Paul",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048512bd281188f485ea182f3bd84"
+  },
+  {
+   "uri": "spotify:track:42ydLwx4i5V49RXHOozJZq",
+   "title": "Scars To Your Beautiful",
+   "artist": "Alessia Cara",
+   "tags": [
+    "for sad days",
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048510a48794d471447a030998815"
+  },
+  {
+   "uri": "spotify:track:6DEMMeWXfmFAXgDUMMzeg6",
+   "title": "All I Ask",
+   "artist": "Adele",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517b9888dc365b8f957c63df14"
+  },
+  {
+   "uri": "spotify:track:7D0RhFcb3CrfPuTJ0obrod",
+   "title": "Sparks",
+   "artist": "Coldplay",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048519164bafe9aaa168d93f4816a"
+  },
+  {
+   "uri": "spotify:track:3pSdueiVFFQdP6oDtt97of",
+   "title": "Reckoning Song",
+   "artist": "Asaf Avidan, The Mojos",
+   "tags": [
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851d969644bb827bc7f05540dab"
+  },
+  {
+   "uri": "spotify:track:75JFxkI2RXiU7L9VXzMkle",
+   "title": "The Scientist",
+   "artist": "Coldplay",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851de09e02aa7febf30b7c02d82"
+  },
+  {
+   "uri": "spotify:track:0BCPKOYdS2jbQ8iyB56Zns",
+   "title": "Clocks",
+   "artist": "Coldplay",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851de09e02aa7febf30b7c02d82"
+  },
+  {
+   "uri": "spotify:track:0DuWDLjriRPjDRoPgaCslY",
+   "title": "Love In The Dark",
+   "artist": "Adele",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517b9888dc365b8f957c63df14"
+  },
+  {
+   "uri": "spotify:track:2lEeh87BISbHK5XjsMlCiq",
+   "title": "Brother - Acoustic",
+   "artist": "Kodaline",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517f8c4fca09a9d531e2b54da1"
+  },
+  {
+   "uri": "spotify:track:3XVBdLihbNbxUwZosxcGuJ",
+   "title": "If I Ain't Got You",
+   "artist": "Alicia Keys",
+   "tags": [
+    "r&b"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485156ff19308ebeb48e2ba6094b"
+  },
+  {
+   "uri": "spotify:track:4gS3ZgBNvWGkVXKVPYiLCH",
+   "title": "Gimme Hope Jo'anna",
+   "artist": "Eddy Grant",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048518b3519a7caa8506387c89b14"
+  },
+  {
+   "uri": "spotify:track:6NsNOf1RBVErTqrHEFYjQ4",
+   "title": "Hallelujah (feat. Choir! Choir! Choir!)",
+   "artist": "Rufus Wainwright, Choir! Choir! Choir!",
+   "tags": [
+    "classics",
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851adb5ebcb63c28a60a4e6fae0"
+  },
+  {
+   "uri": "spotify:track:4Of7rzpRpV1mWRbhp5rAqG",
+   "title": "Bruises",
+   "artist": "Lewis Capaldi",
+   "tags": [
+    "for sad days",
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851fc2101e6889d6ce9025f85f2"
+  },
+  {
+   "uri": "spotify:track:0HZhYMZOcUzZKSFwPOti6m",
+   "title": "jar of hearts",
+   "artist": "Christina Perri",
+   "tags": [
+    "for sad days",
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485126a2f5224465a369f8abbf88"
+  },
+  {
+   "uri": "spotify:track:0YywjDvFudcaHG74NuWISy",
+   "title": "People Help the People",
+   "artist": "Birdy",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513661c01b54e181d01bd439a1"
+  },
+  {
+   "uri": "spotify:track:4Xtlw8oXkIOvzV7crUBKeZ",
+   "title": "Rompe",
+   "artist": "Daddy Yankee",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f98b3d2d2e0c530ff1d43311"
+  },
+  {
+   "uri": "spotify:track:5gflgO9EPbIBf16n5TKnQS",
+   "title": "Yo Voy (feat. Daddy Yankee)",
+   "artist": "Zion & Lennox",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485187d3146807ad53b05a7daaac"
+  },
+  {
+   "uri": "spotify:track:5YoITs1m0q8UOQ4AW7N5ga",
+   "title": "Gasolina",
+   "artist": "Daddy Yankee",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485111b9999b620ef9bc0e957623"
+  },
+  {
+   "uri": "spotify:track:0GfWTZZOc7co6oVqyQ556l",
+   "title": "ESTE",
+   "artist": "El Alfa, Nfasis",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a42c1fe7086546ae57b40c98"
+  },
+  {
+   "uri": "spotify:track:52SZqPgS9L8uUNZeGSsU7o",
+   "title": "Olha a Explosão",
+   "artist": "MC Kevinho",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485120de5e965749c87edd9daf53"
+  },
+  {
+   "uri": "spotify:track:5PXsZaT8cOxb4mXrA20PMQ",
+   "title": "Baila Baila Baila",
+   "artist": "Ozuna",
+   "tags": [],
+   "image": "https://i.scdn.co/image/ab67616d0000485159814794af144d08dae50672"
+  },
+  {
+   "uri": "spotify:track:6t48UVZvQWh5wWfWlCZfzY",
+   "title": "La Prendo",
+   "artist": "Bad Gyal",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513aa6857c65b7b6a119954d60"
+  },
+  {
+   "uri": "spotify:track:3sb9neCSMkkY979MFdWQjo",
+   "title": "Augenbling",
+   "artist": "Seeed",
+   "tags": [
+    "songs to sing your heart out",
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851dab084c0d9a5298a1d97ce9a"
+  },
+  {
+   "uri": "spotify:track:3FwxpJdlexIR6MeTT56HAm",
+   "title": "Easy",
+   "artist": "CRO",
+   "tags": [
+    "songs to sing your heart out",
+    "dütschi lieder",
+    "feel-good"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851435e1248d84f52709c56654b"
   }
  ]
 }
