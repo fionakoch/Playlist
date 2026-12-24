@@ -48,7 +48,7 @@ def make_secret(client_secret, refresh_token):
 def connect():
     client_secret, _, refresh_token = os.getenv(SECRET_NAME, "").strip().partition(":")
     if not client_secret or not refresh_token:
-        sys.exit(f"Das GitHub-Secret {SECRET_NAME} fehlt. Auf dem Mac 'python sync.py github' ausführen.")
+        sys.exit(f"Das GitHub-Secret {SECRET_NAME} fehlt. Neuen Login holen: 'python setup_copy.py login' in einem Codespace.")
     # GitHub kennt nur den ganzen Wert als geheim. So werden auch die Teile im Protokoll verdeckt.
     print(f"::add-mask::{client_secret}")
     print(f"::add-mask::{refresh_token}")
@@ -64,7 +64,7 @@ def connect():
     except SpotifyOauthError as e:
         if e.error == "invalid_grant":
             sys.exit("Der Spotify-Login ist abgelaufen (Spotify verlangt alle 6 Monate einen neuen). "
-                     "Auf dem Mac 'python sync.py github' ausführen.")
+                     "Neuen Login holen: 'python setup_copy.py login' in einem Codespace.")
         raise
     return spotipy.Spotify(auth_manager=auth, retries=3)
 
