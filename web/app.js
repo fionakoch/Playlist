@@ -190,6 +190,15 @@ function watchForUpdates() {
   });
 }
 
+// Die App bleibt auf dem Handy oft tagelang im Hintergrund offen. Beim Zurückkommen
+// nachsehen, ob es neue Songs gibt (songs.json wird jede Woche automatisch erneuert).
+async function reloadIfNewSongs() {
+  try {
+    const fresh = await (await fetch("songs.json", { cache: "no-cache" })).json();
+    if (fresh.generated !== data.generated && !busy) location.reload();
+  } catch (e) { /* offline: mit dem alten Stand weitermachen */ }
+}
+
 async function main() {
   // Alte Adressen aus früheren Versionen (z.B. #/liste/...) aufräumen
   if (location.hash) history.replaceState(null, "", location.pathname + location.search);
@@ -231,7 +240,7 @@ async function main() {
   render();
   warmUp();
   document.addEventListener("visibilitychange", () => {
-    if (document.visibilityState === "visible") { render(); warmUp(); }
+    if (document.visibilityState === "visible") { render(); warmUp(); reloadIfNewSongs(); }
   });
 }
 

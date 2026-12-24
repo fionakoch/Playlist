@@ -70,6 +70,26 @@ python sync.py web                         # Daten für die Web-App (macht sync 
    die GitHub-Upload-Seite: `web/songs.json` hineinziehen, "Commit changes". Nach etwa
    einer Minute ist die App aktuell.
 
+Für neue Songs reicht das automatische Update (nächster Abschnitt). `update` von Hand braucht es
+nur noch nach Änderungen im Tagging-Tool oder für eine neue Kategorie.
+
+### Automatisches Update
+Jeden Montag früh liest GitHub (`.github/workflows/update-songs.yml`, `auto.py`) die Playlists
+und erneuert die App. Der Mac muss dafür nicht laufen. Sofort starten: auf GitHub
+**Actions → Songs aktualisieren → Run workflow**.
+
+| In Spotify | In der App |
+|---|---|
+| Song in eine Unter-Playlist | bekommt die Kategorie, kommt auch in die Master-Playlist |
+| Song aus einer Unter-Playlist entfernt | verliert die Kategorie, bleibt im Master |
+| Song nur in die Master-Playlist | ist dabei, aber noch ohne Kategorie |
+| Song aus der Master-Playlist entfernt | verschwindet überall |
+
+Einrichten: `python sync.py github` auf dem Mac, dann den kopierten Wert auf GitHub als Secret
+`SPOTIFY_LOGIN` einfügen. Spotify-Logins laufen nach 6 Monaten ab. Dann schlägt der Lauf fehl,
+GitHub schickt eine E-Mail, und derselbe Befehl erneuert den Login. Fehlt plötzlich mehr als die
+Hälfte einer Playlist, bricht der Lauf ab, ohne etwas zu ändern.
+
 `PLAYLIST_PREFIX` und `PLAYLISTS_PUBLIC` in `.env` wirken beim nächsten `update` auch auf
 bestehende Playlists (Name und öffentlich/privat werden jedes Mal gesetzt).
 
@@ -128,8 +148,8 @@ node tests/test_filter.mjs
 ```
 
 ## Sicherheit
-Client Secret und Login-Token liegen nur lokal in `.env` und `.cache`; beide sind per
-`.gitignore` ausgeschlossen. Die Web-App braucht nur die (öffentliche) Client ID.
+Client Secret und Login-Token liegen lokal in `.env` und `.cache` (beide per `.gitignore`
+ausgeschlossen) und für das automatische Update als verschlüsseltes GitHub-Secret. Die Web-App braucht nur die (öffentliche) Client ID.
 
 ## Spotify API (Stand Dezember 2026)
 Seit Februar 2026 gelten im Development Mode strengere Regeln: Premium für den

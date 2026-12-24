@@ -1,0 +1,50 @@
+# Holt jede Woche die Änderungen aus den Spotify-Playlists in die App.
+# Sofort starten: Actions > "Songs aktualisieren" > Run workflow.
+# Braucht das Secret SPOTIFY_LOGIN, siehe README ("Automatisches Update").
+name: Songs aktualisieren
+
+on:
+  schedule:
+    - cron: "17 3 * * 1" # Montag früh (Zeit in UTC)
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "force: auch dann übernehmen, wenn sehr viele Songs entfernt wurden"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write # songs.json speichern
+  actions: write # Web-App neu veröffentlichen
+
+concurrency:
+  group: update-songs
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python auto.py
+        env:
+          SPOTIFY_LOGIN: ${{ secrets.SPOTIFY_LOGIN }}
+          FORCE: ${{ inputs.force }}
+      - name: Speichern und App veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- web/songs.json; then echo "Nichts Neues."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web/songs.json
+          git commit -m "Songs automatisch aktualisiert"
+          git push origin HEAD:main
+          # Ein Push aus einem Workflow startet andere Workflows nicht von selbst
+          gh workflow run pages.yml --ref main

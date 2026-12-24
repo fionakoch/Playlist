@@ -7,6 +7,8 @@ Hauptprogramm. Aufruf im Terminal (im Projektordner, mit aktivierter Umgebung):
     python sync.py web          Daten für die Web-App erzeugen (web/songs.json)
     python sync.py update       Alles in einem: export --aufraeumen, sync, Web-Daten,
                                 danach web/songs.json auf GitHub hochladen
+    python sync.py github       Einmalig (und alle 6 Monate): Login für das automatische
+                                Update auf GitHub hinterlegen, siehe auto.py
     python sync.py genres       Spotify-Genres als Hinweis fürs Tagging-Tool holen (genres.json)
     python sync.py mix ...      Einen gefilterten Mix als Playlist erstellen (zum Testen)
 
@@ -26,6 +28,7 @@ import sys
 import webbrowser
 from datetime import date
 
+import auto
 import filters
 import spotify_client as spc
 import tags
@@ -76,16 +79,20 @@ def get_or_create_playlist(sp, state, key, name, settings, probe):
     return new_id
 
 
-def load_tagged_songs_in_master_order(sp, settings):
+def load_tagged_songs_in_master_order(sp, settings, just_added=()):
     """
     Liest die Master-Playlist und die Tabelle und kombiniert beides:
     Reihenfolge und Songs aus der Master-Playlist, Kategorien aus der Tabelle.
+    just_added: Songs, die gerade erst in die Master-Playlist kamen. Spotify zeigt sie
+    beim Lesen manchmal noch nicht, darum werden sie hier ergänzt.
     """
     categories, tagged = tags.read_tags(TAGS_FILE)
     if not categories:
         sys.exit("tags.csv hat noch keine Kategorie-Spalten. Zuerst 'python sync.py export' "
                  "ausführen und Kategorien als Spalten hinzufügen.")
     master = spc.read_playlist_songs(sp, settings["master"])
+    seen = {s["uri"] for s in master}
+    master += [s for s in just_added if s["uri"] not in seen]
     by_uri = {s["uri"]: s for s in tagged}
 
     songs, untagged = [], 0
@@ -180,6 +187,7 @@ def pull_playlist_edits(sp, settings, state, in_library):
         spc.add_songs(sp, settings["master"], [s["uri"] for s in new_songs])
     if changed:
         tags.write_tags(TAGS_FILE, categories, tagged)
+    return new_songs
 
 
 def load_covers():
@@ -199,10 +207,11 @@ def save_covers(songs):
 def cmd_sync(args, settings):
     sp = spc.connect(settings)
     state = load_state()
+    just_added = []
     if not args.probe:
         in_library = spc.library_playlist_ids(sp)
-        pull_playlist_edits(sp, settings, state, in_library)
-    categories, songs = load_tagged_songs_in_master_order(sp, settings)
+        just_added = pull_playlist_edits(sp, settings, state, in_library)
+    categories, songs = load_tagged_songs_in_master_order(sp, settings, just_added)
 
     for cat in categories:
         uris = [s["uri"] for s in songs if cat in s["tags"]]
@@ -284,6 +293,30 @@ def cmd_update(args, settings):
         subprocess.run(["open", "-R", WEB_DATA_FILE])  # zeigt songs.json im Finder
 
 
+def cmd_github(args, settings):
+    """
+    Macht einen frischen Spotify-Login und kopiert ihn in die Zwischenablage, damit du ihn
+    auf GitHub als Secret einfügen kannst. Der Wert ist geheim und wird nicht angezeigt.
+    """
+    if os.path.exists(".cache"):
+        os.remove(".cache")  # neuer Login = neue 6 Monate Laufzeit
+    sp = spc.connect(settings)
+    print(f"Eingeloggt als: {sp.current_user().get('display_name')}")
+    token = sp.auth_manager.cache_handler.get_cached_token()["refresh_token"]
+    value = auto.make_secret(os.environ["SPOTIPY_CLIENT_SECRET"], token)
+    subprocess.run(["pbcopy"], input=value, text=True, check=True)
+    repo = os.getenv("GITHUB_REPO", "yakoch16/Spotify-playlist")
+    print(f"""
+Der Login ist in der Zwischenablage. Im Browser öffnet sich jetzt GitHub:
+  1. Name:   {auto.SECRET_NAME}
+  2. Secret: mit Cmd+V einfügen
+  3. "Add secret" klicken
+Gibt es {auto.SECRET_NAME} schon, stattdessen dort den Stift anklicken und den Wert ersetzen:
+  https://github.com/{repo}/settings/secrets/actions
+""")
+    webbrowser.open(f"https://github.com/{repo}/settings/secrets/actions/new")
+
+
 def cmd_genres(args, settings):
     """
     Schreibt genres.json: pro Song die Spotify-Genres seiner Interpreten.
@@ -361,6 +394,7 @@ def main():
     p.add_argument("--probe", action="store_true", help="nur anzeigen, nichts ändern")
 
     sub.add_parser("web", help="Daten für die Web-App erzeugen")
+    sub.add_parser("github", help="Login für das automatische Update auf GitHub hinterlegen")
     sub.add_parser("genres", help="Spotify-Genres fürs Tagging-Tool holen")
     sub.add_parser("update", help="export + sync + Web-Daten, danach songs.json hochladen")
 
@@ -369,7 +403,7 @@ def main():
     os.chdir(os.path.dirname(os.path.abspath(__file__)))
     settings = spc.load_settings()
     commands = {"check": cmd_check, "export": cmd_export, "sync": cmd_sync,
-                "mix": cmd_mix, "web": cmd_web, "genres": cmd_genres, "update": cmd_update}
+                "mix": cmd_mix, "web": cmd_web, "genres": cmd_genres, "github": cmd_github, "update": cmd_update}
     commands[args.befehl](args, settings)
 
 
