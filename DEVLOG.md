@@ -274,18 +274,6 @@ Spotifys Servern und der Spotify-App. Andere Entwickler beschreiben dasselbe (sp
 gefüllt, aber nicht zurückgeholt. Jetzt stellt es sie wieder her und wertet das Löschen nicht
 als entfernte Songs (Test in `tests/test_sync.py`).
 
-### v13: "An unexpected error occurred" beim Erstellen (22.12.)
-Selbst eingebauter Fehler aus v12. Der Bericht vom iPhone zeigt: anlegen ok, aus der Bibliothek
-nehmen ok, Songs hinzufügen abgelehnt. Diagnose-Test 1 (Playlist bleibt in der Bibliothek) lief
-durch, Test 2 (vorher herausgenommen) nicht. Spotify nimmt in eine Playlist, die nicht in der
-Bibliothek ist, offenbar keine Songs an. Die simulierten Tests kannten diese Regel nicht; jetzt schon.
-- Reihenfolge neu: anlegen, füllen, nachzählen, 3 s Pause, öffnen. Entfernt wird nur der vorherige Mix.
-  In der Bibliothek liegt also höchstens der aktuelle.
-- Störungen bei Spotify (5xx) werden wiederholt. Beim Hinzufügen wird vorher nachgezählt, damit
-  nichts doppelt landet. Aufräumen kann das Erstellen nicht mehr scheitern lassen.
-- Die 3 s Pause soll gegen den leeren Mix helfen. Das ist eine Annahme, nur das Handy kann sie bestätigen.
-- Der geführte Test ist weg, geblieben ist das Protokoll zum Kopieren.
-
 ### v14: "Dieser Inhalt ist aktuell nicht verfügbar" (22.12.)
 Ein Mix mit 137 Songs öffnete in Spotify nicht. Laut Protokoll lief bei uns alles durch (angelegt,
 gefüllt, nachgezählt, 3,6 s bis zum Öffnen), und die App hat den Mix auch nicht entfernt. Nochmals
@@ -298,3 +286,17 @@ gefüllt, nachgezählt, 3,6 s bis zum Öffnen), und die App hat den Mix auch nic
 - Das Protokoll zeigt neu das Alter der Playlist beim Öffnen. Damit lässt sich die Vermutung prüfen.
 - Aufräumen verschont eigene Mixe, auch wenn Spotify kurz "0 Songs" meldet.
 - Beim Scrollen läuft der Text nicht mehr unter Uhrzeit und Akku durch.
+- Wartezeit vor dem Öffnen 1,5 statt 3 s (Wunsch Yannick, 24.12.). Lag keine Playlist bereit, bleibt es
+  bei mindestens 6 s seit dem Anlegen. Kommt ein Mix zuerst leer, `SETTLE_MS` in `web/spotify.js` erhöhen.
+
+### v13: "An unexpected error occurred" beim Erstellen (22.12.)
+Selbst eingebauter Fehler aus v12. Der Bericht vom iPhone zeigt: anlegen ok, aus der Bibliothek
+nehmen ok, Songs hinzufügen abgelehnt. Diagnose-Test 1 (Playlist bleibt in der Bibliothek) lief
+durch, Test 2 (vorher herausgenommen) nicht. Spotify nimmt in eine Playlist, die nicht in der
+Bibliothek ist, offenbar keine Songs an. Die simulierten Tests kannten diese Regel nicht; jetzt schon.
+- Reihenfolge neu: anlegen, füllen, nachzählen, 3 s Pause, öffnen. Entfernt wird nur der vorherige Mix.
+  In der Bibliothek liegt also höchstens der aktuelle.
+- Störungen bei Spotify (5xx) werden wiederholt. Beim Hinzufügen wird vorher nachgezählt, damit
+  nichts doppelt landet. Aufräumen kann das Erstellen nicht mehr scheitern lassen.
+- Die 3 s Pause soll gegen den leeren Mix helfen. Das ist eine Annahme, nur das Handy kann sie bestätigen.
+- Der geführte Test ist weg, geblieben ist das Protokoll zum Kopieren.

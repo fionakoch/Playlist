@@ -267,7 +267,7 @@ async function waitUntilComplete(id, count) {
 // leere Playlist bereit, die Spotify längst kennt. Beim Tippen kommen nur noch die Songs hinein.
 const SPARE_NAME = "Nächster Mix (von der App)";
 const MIN_AGE_MS = 6000; // falls doch keine bereitlag
-const SETTLE_MS = 3000;
+const SETTLE_MS = 1500;  // damit die Songs beim Öffnen schon da sind
 
 async function newPlaylist(name) {
   const { id } = await api("Playlist anlegen", "/me/playlists", "POST",
