@@ -269,6 +269,17 @@ Spotifys Servern und der Spotify-App. Andere Entwickler beschreiben dasselbe (sp
   auch den Wunsch, dass Mixe einmalig sind und die Bibliothek nicht füllen.
 - **Test auf dem Handy:** "Diagnose" vergleicht drei Arten je zweimal und schreibt einen Bericht.
 
+### Automatisches Update jede Woche (24.12.)
+Neue Songs kamen nur in die App, wenn ich `update` laufen liess und `songs.json` von Hand hochlud.
+Jetzt macht das GitHub Actions jeden Montag.
+- **Kein tags.csv nötig:** Der letzte Stand steckt schon ganz in `web/songs.json`. Mac und GitHub
+  überschreiben sich nicht, weil beide nur die Unterschiede aus den Playlists übernehmen.
+- **Vorsichtig:** Zuerst alles lesen, dann nur einzelne Songs hinzufügen oder entfernen. Fehlt mehr
+  als die Hälfte einer Playlist, bricht der Lauf ab.
+- **Login:** Spotify-Logins laufen seit 2026 nach 6 Monaten ab, darum `python sync.py github`.
+- **Nebenbei behoben:** `sync` konnte einen Song aus einer Unter-Playlist wieder verlieren, wenn
+  Spotify ihn beim Lesen der Master-Playlist noch nicht zeigte.
+
 ### Gelöschte Unter-Playlist
 "Löschen" nimmt eine Playlist bei Spotify nur aus der Bibliothek. `sync` hat sie zwar weiter
 gefüllt, aber nicht zurückgeholt. Jetzt stellt es sie wieder her und wertet das Löschen nicht

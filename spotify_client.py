@@ -176,6 +176,12 @@ def add_songs(sp, playlist, uris):
         sp.playlist_add_items(playlist, uris[start:start + CHUNK])
 
 
+def remove_songs(sp, playlist, uris):
+    """Entfernt einzelne Songs aus einer Playlist (in 100er-Paketen)."""
+    for start in range(0, len(uris), CHUNK):
+        sp.playlist_remove_all_occurrences_of_items(playlist, uris[start:start + CHUNK])
+
+
 def set_playlist_songs(sp, playlist_id, uris):
     """
     Ersetzt den kompletten Inhalt einer Playlist durch die gegebenen Songs.
