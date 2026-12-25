@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-25T08:28:57+00:00",
+ "generated": "2026-12-25T12:19:28+00:00",
  "prefix": "Fiona – ",
  "master": "2z8o4zFj5yEx5Cr2Hd0E6S",
  "categories": [
   {
    "name": "classics",
    "playlist": "0UsecyfmtU3UFJuwAOl3wD",
-   "count": 165
+   "count": 167
   },
   {
    "name": "hip-hop",
    "playlist": "7ksJIFvQhtwVYuZMoHyYpx",
-   "count": 94
+   "count": 98
   },
   {
    "name": "white girl music",
@@ -21,7 +21,7 @@
   {
    "name": "for sad days",
    "playlist": "4uTxztv83I3DstoWGoPhQI",
-   "count": 24
+   "count": 45
   },
   {
    "name": "dinner party",
@@ -31,22 +31,22 @@
   {
    "name": "r&b",
    "playlist": "1Yevq112Pxxxnzq6crXCI0",
-   "count": 65
+   "count": 66
   },
   {
    "name": "🐐",
    "playlist": "2COMS7iwdVKLaCJ0mwS99g",
-   "count": 36
+   "count": 38
   },
   {
    "name": "reggae",
    "playlist": "6AZyptRAThPhjMQM1eqeBR",
-   "count": 100
+   "count": 96
   },
   {
    "name": "indie",
    "playlist": "6PWAJwdFWMNHQHIQC5tWc7",
-   "count": 191
+   "count": 186
   },
   {
    "name": "niche songs to seem cool",
@@ -56,12 +56,12 @@
   {
    "name": "house",
    "playlist": "6ET3Ig187QPQDyxILMWKZu",
-   "count": 51
+   "count": 63
   },
   {
    "name": "latin",
    "playlist": "4IIv8HXHnBlq4Z3Gk2wzjZ",
-   "count": 76
+   "count": 72
   },
   {
    "name": "reggaeton",
@@ -71,7 +71,7 @@
   {
    "name": "songs to sing your heart out",
    "playlist": "5D0d59fZhxD5sBixeycsh4",
-   "count": 87
+   "count": 89
   },
   {
    "name": "schwizer lieder",
@@ -81,27 +81,27 @@
   {
    "name": "dütschi lieder",
    "playlist": "14dlwpkvm51MCUz1apNCfb",
-   "count": 71
+   "count": 70
   },
   {
    "name": "hässig",
    "playlist": "7fNOh7dCcNL9vXu3mRpjEE",
-   "count": 11
+   "count": 20
   },
   {
    "name": "feel-good",
    "playlist": "7vAZAgrBoCfShTgoC0iMhu",
-   "count": 30
+   "count": 29
   },
   {
    "name": "old school",
    "playlist": "7sSRBHQuH6ienX0TDE4r5x",
-   "count": 91
+   "count": 92
   },
   {
    "name": "Just for the vibe",
    "playlist": "7kn4ZVuoc5vdakb3TzFW7c",
-   "count": 82
+   "count": 72
   }
  ],
  "songs": [
@@ -3651,8 +3651,7 @@
    "title": "Kick It Out",
    "artist": "Flox",
    "tags": [
-    "reggae",
-    "feel-good"
+    "reggae"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485131ca9e2f267d2f78dbba1ede"
   },
@@ -3670,8 +3669,7 @@
    "title": "Find Some Joy",
    "artist": "Flox",
    "tags": [
-    "reggae",
-    "feel-good"
+    "reggae"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048512c0de273f40103fe79f84a73"
   },
@@ -3807,7 +3805,8 @@
    "artist": "Adele",
    "tags": [
     "r&b",
-    "songs to sing your heart out"
+    "songs to sing your heart out",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851e63ac9f24aab9acc90f81960"
   },
@@ -3827,6 +3826,7 @@
    "title": "Turning Tables",
    "artist": "Adele",
    "tags": [
+    "for sad days",
     "r&b"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851e63ac9f24aab9acc90f81960"
@@ -3894,6 +3894,7 @@
    "title": "Little Lion Man",
    "artist": "Mumford & Sons",
    "tags": [
+    "for sad days",
     "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048512b457397404b3890a6dc2e51"
@@ -3958,8 +3959,7 @@
    "artist": "Sam Fender, Olivia Dean",
    "tags": [
     "dinner party",
-    "r&b",
-    "songs to sing your heart out"
+    "r&b"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851ae318205b51b71541a2df121"
   },
@@ -3996,8 +3996,7 @@
    "title": "Someone You Loved",
    "artist": "Lewis Capaldi",
    "tags": [
-    "for sad days",
-    "songs to sing your heart out"
+    "for sad days"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851fc2101e6889d6ce9025f85f2"
   },
@@ -4698,7 +4697,8 @@
    "title": "I Kissed A Girl",
    "artist": "Katy Perry",
    "tags": [
-    "white girl music"
+    "white girl music",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851cd3978ebe35d93a07249b97f"
   },
@@ -5255,9 +5255,7 @@
    "title": "Bad Chick",
    "artist": "CRO",
    "tags": [
-    "songs to sing your heart out",
-    "dütschi lieder",
-    "feel-good"
+    "dütschi lieder"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485128f2977acdca19e4f3c08cc6"
   },
@@ -5266,8 +5264,7 @@
    "title": "Hypnotic Groove",
    "artist": "Luke Skaar",
    "tags": [
-    "house",
-    "Just for the vibe"
+    "house"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048517aae531fd9f2cacc5ddd50da"
   },
@@ -5789,7 +5786,8 @@
    "artist": "JAŸ-Z, Alicia Keys",
    "tags": [
     "white girl music",
-    "songs to sing your heart out"
+    "songs to sing your heart out",
+    "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851fec1b815bb3c50a64a90fd10"
   },
@@ -6045,7 +6043,6 @@
    "title": "Hallelujah (feat. Choir! Choir! Choir!)",
    "artist": "Rufus Wainwright, Choir! Choir! Choir!",
    "tags": [
-    "classics",
     "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851adb5ebcb63c28a60a4e6fae0"
@@ -6411,9 +6408,7 @@
    "uri": "spotify:track:0eufeeCADKlpxLA7HATWBW",
    "title": "Thick as a Brick (Pt. I) - 1997 Remaster",
    "artist": "Jethro Tull",
-   "tags": [
-    "classics"
-   ],
+   "tags": [],
    "image": "https://i.scdn.co/image/ab67616d00004851a9df5b3eff8dc6bdb6a7e550"
   },
   {
@@ -6601,18 +6596,14 @@
    "uri": "spotify:track:2dFkLmLhYSu5Sx3FjCj0eC",
    "title": "Puff Puff Pass",
    "artist": "Future Fambo",
-   "tags": [
-    "reggae"
-   ],
+   "tags": [],
    "image": "https://i.scdn.co/image/ab67616d000048513c7a6d091e512714ef9f965c"
   },
   {
    "uri": "spotify:track:1aBettOr79Ze27sceoL6U9",
    "title": "Feeling High",
    "artist": "The Mouse Outfit, IAMDDB, KinKai",
-   "tags": [
-    "reggae"
-   ],
+   "tags": [],
    "image": "https://i.scdn.co/image/ab67616d000048515f704d655196fa4d21a968a0"
   },
   {
@@ -6657,9 +6648,7 @@
    "uri": "spotify:track:2t16D9V5FmmRAJjsSpwvZf",
    "title": "When I R.I.P. (From \"Euphoria: Season 1\" Soundtrack)",
    "artist": "Labrinth",
-   "tags": [
-    "reggae"
-   ],
+   "tags": [],
    "image": "https://i.scdn.co/image/ab67616d0000485189c39ba1acdf33ed7acd3867"
   },
   {
@@ -6702,9 +6691,7 @@
    "uri": "spotify:track:1Q8iy5ZV51fOVBuxAKFChF",
    "title": "Jerusalem - 2010 Remastered Edition",
    "artist": "Alpha Blondy, The Wailers",
-   "tags": [
-    "reggae"
-   ],
+   "tags": [],
    "image": "https://i.scdn.co/image/ab67616d000048515617d5010495cd8a88031438"
   },
   {
@@ -7657,7 +7644,8 @@
    "title": "Otis",
    "artist": "JAŸ-Z, Kanye West, Otis Redding",
    "tags": [
-    "indie"
+    "hip-hop",
+    "🐐"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485152e61456aa4995ba48d94e30"
   },
@@ -7666,7 +7654,8 @@
    "title": "Follow God",
    "artist": "Kanye West",
    "tags": [
-    "indie"
+    "hip-hop",
+    "🐐"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048511bb797bbfe2480650b6c2964"
   },
@@ -7729,7 +7718,7 @@
    "title": "Ain't No Sunshine",
    "artist": "Sivuca",
    "tags": [
-    "indie"
+    "house"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851ad5e9c96d930d8efa7872bc7"
   },
@@ -7738,7 +7727,7 @@
    "title": "Great Expectation",
    "artist": "SIENNA SPIRO",
    "tags": [
-    "indie",
+    "for sad days",
     "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851b09eea420767969b6729962b"
@@ -7748,7 +7737,7 @@
    "title": "For What It's Worth",
    "artist": "Buffalo Springfield",
    "tags": [
-    "indie"
+    "classics"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048512dc5b802303ff19c62a346ab"
   },
@@ -7918,27 +7907,21 @@
    "uri": "spotify:track:2yvjjJrWzVzA2zg4VsoEmo",
    "title": "La Carretera",
    "artist": "Prince Royce",
-   "tags": [
-    "latin"
-   ],
+   "tags": [],
    "image": "https://i.scdn.co/image/ab67616d0000485197d8bec3d2d22f13b5e55d03"
   },
   {
    "uri": "spotify:track:5SudOD9R1Of6CsJVWZy6CQ",
    "title": "Dardos",
    "artist": "Romeo Santos, Prince Royce",
-   "tags": [
-    "latin"
-   ],
+   "tags": [],
    "image": "https://i.scdn.co/image/ab67616d0000485191750ed467a5ecc14beaa03f"
   },
   {
    "uri": "spotify:track:1DnhP8y8xdxhrg93hAf6sg",
    "title": "Sin Limite Llegar",
    "artist": "Otiyan",
-   "tags": [
-    "latin"
-   ],
+   "tags": [],
    "image": "https://i.scdn.co/image/ab67616d000048511123bf62dd5550cd32e4cca9"
   },
   {
@@ -7963,9 +7946,7 @@
    "uri": "spotify:track:6I86RF3odBlcuZA9Vfjzeq",
    "title": "Eres Mía",
    "artist": "Romeo Santos",
-   "tags": [
-    "latin"
-   ],
+   "tags": [],
    "image": "https://i.scdn.co/image/ab67616d00004851daf6b6b3f482dd7a24b3a6eb"
   },
   {
@@ -8523,6 +8504,7 @@
    "artist": "2Pac, Outlawz",
    "tags": [
     "songs to sing your heart out",
+    "hässig",
     "old school"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851d81a092eb373ded457d94eec"
@@ -8552,7 +8534,7 @@
    "title": "Seven Nation Army",
    "artist": "The White Stripes",
    "tags": [
-    "songs to sing your heart out"
+    "classics"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048517028981d09d2e5833c9c78ad"
   },
@@ -8561,7 +8543,7 @@
    "title": "Jolene",
    "artist": "Dolly Parton",
    "tags": [
-    "songs to sing your heart out"
+    "classics"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485114021e9ab9da5813bc6791cb"
   },
@@ -8615,9 +8597,7 @@
    "uri": "spotify:track:09HgcZWmcHBnRRsFhbhIZp",
    "title": "Blaulicht (Remix)",
    "artist": "Nate57",
-   "tags": [
-    "dütschi lieder"
-   ],
+   "tags": [],
    "image": "https://i.scdn.co/image/ab67616d00004851332b02386d19c30f3c296cac"
   },
   {
@@ -8778,6 +8758,7 @@
    "title": "Whatever - +1",
    "artist": "CRO",
    "tags": [
+    "songs to sing your heart out",
     "dütschi lieder"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851a5ffcbc04bb300d434b2d3ff"
@@ -8787,7 +8768,8 @@
    "title": "Kokain",
    "artist": "Bonez MC, RAF Camora, Gzuz",
    "tags": [
-    "dütschi lieder"
+    "dütschi lieder",
+    "hässig"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851ebd4538e6787f7d7950d663d"
   },
@@ -8805,6 +8787,7 @@
    "title": "PAMELA",
    "artist": "$OHO BANI, Ericson",
    "tags": [
+    "songs to sing your heart out",
     "dütschi lieder"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851931a91b2466b7d3455e145a9"
@@ -8823,7 +8806,8 @@
    "title": "LID",
    "artist": "LACAZETTE",
    "tags": [
-    "dütschi lieder"
+    "dütschi lieder",
+    "hässig"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851462b8a73bee9920d67b896b0"
   },
@@ -8877,7 +8861,8 @@
    "title": "ABC (feat. Ion Miles)",
    "artist": "BHZ, Monk, Ion Miles",
    "tags": [
-    "dütschi lieder"
+    "dütschi lieder",
+    "hässig"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048510b44338e8cb895f1b5a886bc"
   },
@@ -9408,6 +9393,7 @@
    "title": "Family Affair",
    "artist": "Mary J. Blige",
    "tags": [
+    "hip-hop",
     "old school"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851096a7fc9668305db9d3175fc"
@@ -9561,6 +9547,7 @@
    "title": "No Diggity",
    "artist": "Blackstreet, Dr. Dre, Queen Pen",
    "tags": [
+    "songs to sing your heart out",
     "old school"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485103ca37157b9ceefbe8fe225b"
@@ -9768,6 +9755,7 @@
    "title": "Rouge.",
    "artist": "St-Amour, cezanne",
    "tags": [
+    "house",
     "Just for the vibe"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048511c881ffcef2c7bec23070496"
@@ -9777,6 +9765,7 @@
    "title": "Talk to me.",
    "artist": "Bolden.",
    "tags": [
+    "house",
     "Just for the vibe"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851fe4ef4acffc7e283a400a2eb"
@@ -9867,7 +9856,7 @@
    "title": "High On The Low",
    "artist": "MDMAXEL",
    "tags": [
-    "Just for the vibe"
+    "house"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485171153d7220686bf66d57f69a"
   },
@@ -9894,7 +9883,7 @@
    "title": "Chroma",
    "artist": "Pablo Nouvelle",
    "tags": [
-    "Just for the vibe"
+    "house"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048519952f851a1bae24738a6415b"
   },
@@ -9903,7 +9892,7 @@
    "title": "Memory Gospel",
    "artist": "Moby",
    "tags": [
-    "Just for the vibe"
+    "house"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048518211d82646eba36b26907b9a"
   },
@@ -9921,7 +9910,7 @@
    "title": "La Dolce Riviera",
    "artist": "Hinotoriprojekt",
    "tags": [
-    "Just for the vibe"
+    "house"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048510de25df475f148c4a065fbd0"
   },
@@ -9966,7 +9955,7 @@
    "title": "When the Feeling Is Gone",
    "artist": "Small Town Kid",
    "tags": [
-    "Just for the vibe"
+    "house"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851393cfb0ec155222baa740df8"
   },
@@ -9984,6 +9973,7 @@
    "title": "Angel - Radio Edit",
    "artist": "Massive Attack, Horace Andy",
    "tags": [
+    "hässig",
     "Just for the vibe"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851e92503ea6ebd1daca59b39da"
@@ -10011,7 +10001,7 @@
    "title": "Mango",
    "artist": "Kormak",
    "tags": [
-    "Just for the vibe"
+    "house"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851601d47449388c85c51582dae"
   },
@@ -10020,7 +10010,7 @@
    "title": "C'est toi",
    "artist": "Thomas Asselman, morisan, Sound Momentum",
    "tags": [
-    "Just for the vibe"
+    "house"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048512cee0ddf20b49875cfdc7511"
   },
@@ -10029,7 +10019,7 @@
    "title": "calvera",
    "artist": "fyodor, Apéro",
    "tags": [
-    "Just for the vibe"
+    "house"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851a65fe9d9197071bb1d321354"
   },
@@ -10173,7 +10163,7 @@
    "title": "Make Me Feel",
    "artist": "oskar med k",
    "tags": [
-    "Just for the vibe"
+    "house"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485100a95bcdc81ee655fe59237b"
   },
@@ -10419,6 +10409,288 @@
     "Just for the vibe"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851c3e11f275c54926f5bfcb411"
+  },
+  {
+   "uri": "spotify:track:19kHhX6f6EfLU7rcO3RqjO",
+   "title": "Back On 74",
+   "artist": "Jungle",
+   "tags": [],
+   "image": "https://i.scdn.co/image/ab67616d0000485177619f14cb03e11baf5761d1"
+  },
+  {
+   "uri": "spotify:track:5VGlqQANWDKJFl0MBG3sg2",
+   "title": "Use Somebody",
+   "artist": "Kings of Leon",
+   "tags": [],
+   "image": "https://i.scdn.co/image/ab67616d000048512519d01c0cca06f134eeadd8"
+  },
+  {
+   "uri": "spotify:track:5edBgVtRD0fvWk140Sl21T",
+   "title": "Counting Stars",
+   "artist": "OneRepublic",
+   "tags": [],
+   "image": "https://i.scdn.co/image/ab67616d000048510dcd4d3fb73a5d9ba449a5f3"
+  },
+  {
+   "uri": "spotify:track:70C4NyhjD5OZUMzvWZ3njJ",
+   "title": "Piano Man",
+   "artist": "Billy Joel",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851aff4aef671b2510be7c115b3"
+  },
+  {
+   "uri": "spotify:track:7p4vHnYXkxlzvfePJVpcTr",
+   "title": "Feels Like Summer",
+   "artist": "Childish Gambino",
+   "tags": [
+    "hip-hop"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851602ca5b83fe44b68074a74b2"
+  },
+  {
+   "uri": "spotify:track:60iSKGrGazRzICtMjADNSM",
+   "title": "Hold Me While You Wait",
+   "artist": "Lewis Capaldi",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851fc2101e6889d6ce9025f85f2"
+  },
+  {
+   "uri": "spotify:track:0Zbbxnx4SGGHoIow4PpISP",
+   "title": "Stargazing",
+   "artist": "Kygo, Justin Jesso",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a333559091297eda04eba27c"
+  },
+  {
+   "uri": "spotify:track:64GRDrL1efgXclrhVCeuA0",
+   "title": "Lay Me Down",
+   "artist": "Sam Smith, John Legend",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851de48dc987cf862da9139e443"
+  },
+  {
+   "uri": "spotify:track:3wNNbf63xkxw9rIVWtFy7a",
+   "title": "Stand Up (From Harriet)",
+   "artist": "Cynthia Erivo",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f8ba08c8d763767d8186d5b7"
+  },
+  {
+   "uri": "spotify:track:4k7x3QKrc3h3U0Viqk0uop",
+   "title": "Rosyln",
+   "artist": "Bon Iver, St. Vincent",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048518cdc3315bbb5331eddf6a21d"
+  },
+  {
+   "uri": "spotify:track:664gdARxaClFsoF5SXKOws",
+   "title": "Here",
+   "artist": "Alessia Cara",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048510a48794d471447a030998815"
+  },
+  {
+   "uri": "spotify:track:5masKPHeAOVNgxdLebIcK7",
+   "title": "Stole the Show",
+   "artist": "Kygo, Parson James",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517247979b8bc6027bf97043ef"
+  },
+  {
+   "uri": "spotify:track:6J2LdBN97cDWn0MLxYh9HB",
+   "title": "July",
+   "artist": "Noah Cyrus",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517f66b73bd6e86f4c8d2a7692"
+  },
+  {
+   "uri": "spotify:track:31Tp5iKrVUayn65qhg06nE",
+   "title": "She",
+   "artist": "Elvis Costello",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851ec392968e6c27af3579dbb75"
+  },
+  {
+   "uri": "spotify:track:6gDXbcILAyBa2skSdbUYq7",
+   "title": "Hurt",
+   "artist": "Christina Aguilera",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851e86d1964047c965af2e4d35a"
+  },
+  {
+   "uri": "spotify:track:4KlL5Bwlm4yHYxr0B2rHci",
+   "title": "Heal",
+   "artist": "Tom Odell",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511917a0f3f4152622a040913f"
+  },
+  {
+   "uri": "spotify:track:38zsOOcu31XbbYj9BIPUF1",
+   "title": "Your Song",
+   "artist": "Elton John",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048514b292ed7c7360a04d3d6b74a"
+  },
+  {
+   "uri": "spotify:track:6O5TrlFWTYvznd9fMC0VvU",
+   "title": "When We Were Young",
+   "artist": "Adele",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517b9888dc365b8f957c63df14"
+  },
+  {
+   "uri": "spotify:track:2262bWmqomIaJXwCRHr13j",
+   "title": "Sailor Song",
+   "artist": "Gigi Perez",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851e6065f209e0a01986206bd53"
+  },
+  {
+   "uri": "spotify:track:6J3HNhDBIwEX11bX8hzx5u",
+   "title": "Colors",
+   "artist": "Black Pumas",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851975cd7f3dbcbb6f713de7e7b"
+  },
+  {
+   "uri": "spotify:track:2Q3UgGcvhdaX6k13PDNguP",
+   "title": "Can't Pretend",
+   "artist": "Tom Odell",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511917a0f3f4152622a040913f"
+  },
+  {
+   "uri": "spotify:track:3U4isOIWM3VvDubwSI3y7a",
+   "title": "All of Me",
+   "artist": "John Legend",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851bdcc3b587b5249932bc415c2"
+  },
+  {
+   "uri": "spotify:track:0NlGoUyOJSuSHmngoibVAs",
+   "title": "All I Want",
+   "artist": "Kodaline",
+   "tags": [
+    "for sad days"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513e42854096da9a3b1ca901c9"
+  },
+  {
+   "uri": "spotify:track:4HcMhqgjLz8hcGuPBk9OT8",
+   "title": "You Know I'm No Good",
+   "artist": "Amy Winehouse",
+   "tags": [
+    "r&b"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851eb58cc91f740bda393b88b34"
+  },
+  {
+   "uri": "spotify:track:6q3zC9dDD4lUNk8nfUztXy",
+   "title": "Apologize",
+   "artist": "Timbaland, OneRepublic",
+   "tags": [
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048514ed674ab91bdc566534f9285"
+  },
+  {
+   "uri": "spotify:track:0KBgLJ9hRd40jq1DeuYmNM",
+   "title": "Where You Are",
+   "artist": "Christopher Jackson, Rachel House, Nicole Scherzinger, Auli'i Cravalho, Louise Bush, Disney",
+   "tags": [
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c082accda9be296d5c90419d"
+  },
+  {
+   "uri": "spotify:track:0KQx6HOpJueiSkztcS0r7D",
+   "title": "Fallin'",
+   "artist": "Alicia Keys",
+   "tags": [
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048516d684b553a40e4a11e1db96d"
+  },
+  {
+   "uri": "spotify:track:27Z3UdqvdAhtJlWBMoDjBD",
+   "title": "TDB",
+   "artist": "OBOY",
+   "tags": [
+    "hässig"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048515cbb5fba22a92557b60f8e22"
+  },
+  {
+   "uri": "spotify:track:0HKNlsZ0zFlSqUqWj1nVVG",
+   "title": "Réseaux",
+   "artist": "Niska",
+   "tags": [
+    "hässig"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c623dfdb1ae0129541d4e2d3"
+  },
+  {
+   "uri": "spotify:track:1mvzvLW9nFujgS2VNKnToJ",
+   "title": "Charger",
+   "artist": "TRIANGLE DES BERMUDES, MC YOSHI, Mauvais djo, Kokosvoice",
+   "tags": [
+    "hässig"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048518c3ef4b93cdfc38c008fd874"
+  },
+  {
+   "uri": "spotify:track:5zaiTkMn6VsJDJIOtxVa0b",
+   "title": "OLA OLA OLA",
+   "artist": "No Limit, Bosh, Heuss L'enfoiré",
+   "tags": [
+    "hässig"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a32741ad7533d4afbc23f88a"
+  },
+  {
+   "uri": "spotify:track:7rUchbZxrhF29Q0vYjKEU0",
+   "title": "Can't C Me",
+   "artist": "2Pac",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851073aebff28f79959d2543596"
   }
  ]
 }
