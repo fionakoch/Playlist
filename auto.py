@@ -14,6 +14,7 @@ Spotify, gleicht sie mit web/songs.json ab und schreibt web/songs.json neu.
 
 import json
 import os
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 
@@ -32,6 +33,9 @@ SECRET_NAME = "SPOTIFY_LOGIN"
 # GitHub schaltet Zeitpläne in öffentlichen Repos nach 60 Tagen ohne Aktivität ab.
 # Darum wird songs.json auch ohne neue Songs spätestens nach so vielen Tagen erneuert.
 KEEPALIVE_DAYS = 30
+
+# So beschreibt die App ihre Mixe (web/spotify.js). Sie sind keine Kategorien.
+MIX_DESCRIPTION = "Mit der App erstellt"
 
 
 class Suspicious(Exception):
@@ -79,13 +83,47 @@ def check_removed(what, before, now, force):
             "Falls das Absicht war: auf GitHub 'Run workflow' mit Häkchen bei 'force' starten.")
 
 
+def find_new_categories(sp, data):
+    """
+    Eigene Playlists, deren Name mit dem Präfix beginnt (z.B. "Fiona – roadtrip") und die noch
+    keine Kategorie sind. Gross/klein und die Art des Strichs sind egal.
+    Leere Playlists und Mixe aus der App zählen nicht.
+    Gibt ({Kategorie: Playlist-ID}, Liste von Hinweisen) zurück.
+    """
+    word = re.sub(r"[\s–—-]+$", "", data["prefix"])
+    if not word:
+        return {}, []
+    pattern = re.compile(re.escape(word) + r"\s*[–—-]+\s*(.+)", re.IGNORECASE)
+    known = {data["master"], *(c["playlist"] for c in data["categories"])}
+    taken = {c["name"].casefold() for c in data["categories"]}
+    me = sp.current_user()["id"]
+    found, notes = {}, []
+    for pl in spc.library_playlists(sp):
+        m = pattern.fullmatch((pl.get("name") or "").strip())
+        if not m or pl["id"] in known or pl["owner"]["id"] != me:
+            continue
+        name = m.group(1).strip()
+        if name.casefold() in ("mix", "master") or (pl.get("description") or "").startswith(MIX_DESCRIPTION):
+            continue
+        if name.casefold() in taken:
+            notes.append(f"Playlist übersprungen, die Kategorie gibt es schon: {name}")
+            continue
+        if not spc.read_playlist_songs(sp, pl["id"]):
+            notes.append(f"Playlist übersprungen, noch leer: {name}")
+            continue
+        taken.add(name.casefold())
+        found[name] = pl["id"]
+    return found, notes
+
+
 def run(sp, data, force=False):
     """
     Gleicht Spotify mit dem letzten Stand (Inhalt von songs.json) ab.
     Gibt (neuer Stand, Liste der Änderungen als Text) zurück.
     """
-    categories = [c["name"] for c in data["categories"]]
-    playlists = {c["name"]: c["playlist"] for c in data["categories"] if c["playlist"]}
+    added, notes = find_new_categories(sp, data)
+    categories = [c["name"] for c in data["categories"]] + list(added)
+    playlists = {c["name"]: c["playlist"] for c in data["categories"] if c["playlist"]} | added
     songs = [{**s, "tags": set(s["tags"])} for s in data["songs"]]
     old_tags = {s["uri"]: set(s["tags"]) for s in songs}
     covers = {s["uri"]: s["image"] for s in songs if s.get("image")}
@@ -126,9 +164,9 @@ def run(sp, data, force=False):
             continue  # zusätzliche Songs darin zählen beim nächsten Lauf als neu
         spc.remove_songs(sp, pid, [u for u in have if u not in set(want)])
 
-    changes = describe(old_tags, data["songs"], merged)
+    changes = [f"Neue Kategorie: {c}" for c in added] + describe(old_tags, data["songs"], merged)
     changes += [f"Playlist wiederhergestellt: {c}" for c, p in playlists.items() if p not in in_library]
-    return webdata.build(categories, merged, playlists, data["prefix"], data["master"], covers), changes
+    return webdata.build(categories, merged, playlists, data["prefix"], data["master"], covers), changes + notes
 
 
 def describe(old_tags, old_songs, merged):

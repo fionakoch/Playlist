@@ -141,14 +141,19 @@ def find_my_playlist(sp, name):
     return None
 
 
-def library_playlist_ids(sp):
-    """IDs aller Playlists in deiner Bibliothek."""
-    ids = set()
+def library_playlists(sp):
+    """Alle Playlists in deiner Bibliothek."""
+    found = []
     page = sp.current_user_playlists(limit=50)
     while page:
-        ids.update(pl["id"] for pl in page["items"] if pl)
+        found += [pl for pl in page["items"] if pl]
         page = sp.next(page) if page.get("next") else None
-    return ids
+    return found
+
+
+def library_playlist_ids(sp):
+    """IDs aller Playlists in deiner Bibliothek."""
+    return {pl["id"] for pl in library_playlists(sp)}
 
 
 def restore_to_library(sp, playlist_id):

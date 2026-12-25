@@ -12,13 +12,19 @@ import webdata  # noqa: E402
 
 class FakeSpotify:
     """Playlists als Listen von URIs. Wie bei Spotify: Schreiben geht nur, wenn sie in der Bibliothek sind."""
-    def __init__(self, playlists, library=None):
+    def __init__(self, playlists, library=None, names=None):
+        self.names = names or {}  # {ID: (Name, Beschreibung, Besitzer)}
         self.playlists = {k: list(v) for k, v in playlists.items()}
         self.library = set(playlists if library is None else library)
         self.writes = []
 
     def current_user_playlists(self, limit):
-        return {"items": [{"id": i} for i in self.library], "next": None}
+        info = {i: self.names.get(i, (i, "", "ich")) for i in sorted(self.library)}
+        return {"items": [{"id": i, "name": n, "description": d, "owner": {"id": o}}
+                          for i, (n, d, o) in info.items()], "next": None}
+
+    def current_user(self):
+        return {"id": "ich"}
 
     def current_user_follow_playlist(self, pid):
         self.library.add(pid)
@@ -51,8 +57,8 @@ OLD = {"a": ["indie"], "b": ["indie", "house"], "c": []}
 
 
 class AutoUpdate(unittest.TestCase):
-    def run_with(self, playlists, old=OLD, library=None, **kw):
-        self.sp = FakeSpotify(playlists, library)
+    def run_with(self, playlists, old=OLD, library=None, names=None, **kw):
+        self.sp = FakeSpotify(playlists, library, names)
         self.old = state(old)
         with mock.patch("builtins.print"):
             new, self.changes = auto.run(self.sp, self.old, **kw)
@@ -98,6 +104,21 @@ class AutoUpdate(unittest.TestCase):
         again = self.run_with(self.sp.playlists)
         self.assertEqual(tags_of(again), tags_of(new))
         self.assertEqual(self.sp.writes, [])
+
+    def test_neue_playlist_wird_kategorie(self):
+        names = {"N": ("p - Road Trip", "", "ich"), "X": ("P – Mix", "", "ich"),
+                 "Y": ("P – Party", "Mit der App erstellt.", "ich"), "Z": ("P – fremd", "", "du"),
+                 "L": ("P – leer", "", "ich"), "D": ("P – Indie", "", "ich"), "E": ("Ferien", "", "ich")}
+        lists = {"M": "abc", "I": "ab", "H": "b", "N": "bx", "X": "a", "Y": "a", "Z": "a", "L": "", "D": "c", "E": "q"}
+        new = self.run_with(lists, names=names)
+        self.assertEqual([(c["name"], c["playlist"], c["count"]) for c in new["categories"]],
+                         [("indie", "I", 2), ("house", "H", 1), ("Road Trip", "N", 2)])
+        self.assertEqual(tags_of(new), {"a": ["indie"], "b": ["indie", "house", "Road Trip"], "c": [], "x": ["Road Trip"]})
+        self.assertEqual(self.sp.writes, [("add", "M", ["x"])])
+        self.assertIn("Neue Kategorie: Road Trip", self.changes)
+        with mock.patch("builtins.print"):
+            again, _ = auto.run(self.sp, new)
+        self.assertEqual({**again, "generated": 0}, {**new, "generated": 0})
 
     def test_verdaechtig_viele_weg(self):
         many = {str(n): ["indie"] for n in range(20)}
