@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T22:06:07+00:00",
+ "generated": "2026-12-25T08:28:57+00:00",
  "prefix": "Fiona – ",
  "master": "2z8o4zFj5yEx5Cr2Hd0E6S",
  "categories": [
   {
    "name": "classics",
    "playlist": "0UsecyfmtU3UFJuwAOl3wD",
-   "count": 110
+   "count": 165
   },
   {
    "name": "hip-hop",
@@ -41,12 +41,12 @@
   {
    "name": "reggae",
    "playlist": "6AZyptRAThPhjMQM1eqeBR",
-   "count": 42
+   "count": 100
   },
   {
    "name": "indie",
    "playlist": "6PWAJwdFWMNHQHIQC5tWc7",
-   "count": 69
+   "count": 191
   },
   {
    "name": "niche songs to seem cool",
@@ -61,17 +61,17 @@
   {
    "name": "latin",
    "playlist": "4IIv8HXHnBlq4Z3Gk2wzjZ",
-   "count": 27
+   "count": 76
   },
   {
    "name": "reggaeton",
    "playlist": "54JoEJbwiYqN9o4CDQ7p7n",
-   "count": 30
+   "count": 61
   },
   {
    "name": "songs to sing your heart out",
    "playlist": "5D0d59fZhxD5sBixeycsh4",
-   "count": 71
+   "count": 87
   },
   {
    "name": "schwizer lieder",
@@ -81,7 +81,7 @@
   {
    "name": "dütschi lieder",
    "playlist": "14dlwpkvm51MCUz1apNCfb",
-   "count": 19
+   "count": 71
   },
   {
    "name": "hässig",
@@ -92,6 +92,16 @@
    "name": "feel-good",
    "playlist": "7vAZAgrBoCfShTgoC0iMhu",
    "count": 30
+  },
+  {
+   "name": "old school",
+   "playlist": "7sSRBHQuH6ienX0TDE4r5x",
+   "count": 91
+  },
+  {
+   "name": "Just for the vibe",
+   "playlist": "7kn4ZVuoc5vdakb3TzFW7c",
+   "count": 82
   }
  ],
  "songs": [
@@ -238,7 +248,8 @@
    "title": "Solsbury Hill",
    "artist": "Peter Gabriel",
    "tags": [
-    "classics"
+    "classics",
+    "indie"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048516b141e77892ab2ccb60cf3cf"
   },
@@ -867,7 +878,8 @@
    "title": "Red Light Spells Danger",
    "artist": "Billy Ocean",
    "tags": [
-    "classics"
+    "classics",
+    "reggae"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851da8119b8c2aea9f623289862"
   },
@@ -939,7 +951,8 @@
    "title": "One of These Nights - 2013 Remaster",
    "artist": "Eagles",
    "tags": [
-    "classics"
+    "classics",
+    "indie"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048515d0a8e54aba5181c79593b94"
   },
@@ -1674,6 +1687,7 @@
    "title": "1517",
    "artist": "The Whitest Boy Alive",
    "tags": [
+    "classics",
     "dinner party",
     "indie"
    ],
@@ -1703,6 +1717,7 @@
    "title": "Fireworks",
    "artist": "The Whitest Boy Alive",
    "tags": [
+    "classics",
     "indie"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485154405f4e966b1efbebb88883"
@@ -1758,7 +1773,8 @@
    "title": "The Message",
    "artist": "Nas",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "old school"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851886d823ecbfcbe661a6b0ab9"
   },
@@ -1767,7 +1783,8 @@
    "title": "The Message",
    "artist": "Dr. Dre, Mary J. Blige, Rell",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "old school"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048519b19c107109de740bad72df5"
   },
@@ -1777,7 +1794,8 @@
    "artist": "50 Cent",
    "tags": [
     "hip-hop",
-    "hässig"
+    "hässig",
+    "old school"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485169da799626c944aeef9b5e37"
   },
@@ -1787,7 +1805,8 @@
    "artist": "50 Cent",
    "tags": [
     "hip-hop",
-    "hässig"
+    "hässig",
+    "old school"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851d843fabb75fef14010e30cae"
   },
@@ -1797,7 +1816,8 @@
    "artist": "Obie Trice, Dr. Dre",
    "tags": [
     "hip-hop",
-    "hässig"
+    "hässig",
+    "old school"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851eb252b9956a0ca5a38447060"
   },
@@ -1806,7 +1826,8 @@
    "title": "Just Another Day",
    "artist": "The Game, Asia Bryant",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "old school"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048512fc5548485c214ab53477a96"
   },
@@ -1897,7 +1918,8 @@
    "artist": "Kanye West",
    "tags": [
     "hip-hop",
-    "🐐"
+    "🐐",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485126f7f19c7f0381e56156c94a"
   },
@@ -2078,6 +2100,7 @@
    "title": "To Zion (feat. Carlos Santana)",
    "artist": "Ms. Lauryn Hill, Carlos Santana",
    "tags": [
+    "classics",
     "hip-hop",
     "r&b"
    ],
@@ -2099,6 +2122,7 @@
    "title": "Everything Is Everything",
    "artist": "Ms. Lauryn Hill",
    "tags": [
+    "classics",
     "hip-hop",
     "dinner party",
     "r&b"
@@ -2119,6 +2143,7 @@
    "title": "Forgive Them Father",
    "artist": "Ms. Lauryn Hill",
    "tags": [
+    "classics",
     "hip-hop",
     "r&b"
    ],
@@ -2129,7 +2154,8 @@
    "title": "1970 Somethin' (feat. The Game & Faith Evans)",
    "artist": "The Notorious B.I.G., Faith Evans, The Game",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "old school"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048517b3d6955285cc71c0e31de04"
   },
@@ -2177,6 +2203,7 @@
    "title": "Say",
    "artist": "Method Man",
    "tags": [
+    "classics",
     "hip-hop",
     "niche songs to seem cool"
    ],
@@ -2187,7 +2214,8 @@
    "title": "Lost One",
    "artist": "JAŸ-Z, Chrisette Michele",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "indie"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851ffdd7a885159b73d0d15e0f9"
   },
@@ -2223,6 +2251,7 @@
    "title": "Tell Him",
    "artist": "Ms. Lauryn Hill",
    "tags": [
+    "classics",
     "r&b"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851e08b1250db5f75643f1508c9"
@@ -2263,6 +2292,7 @@
    "tags": [
     "hip-hop",
     "🐐",
+    "indie",
     "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048510cd942c1a864afa4e92d04f2"
@@ -2293,6 +2323,7 @@
    "artist": "LAUSSE THE CAT, B-ahwe",
    "tags": [
     "hip-hop",
+    "indie",
     "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048519ce942ecb0adf3a22fff2c2b"
@@ -2313,6 +2344,7 @@
    "artist": "LAUSSE THE CAT",
    "tags": [
     "hip-hop",
+    "indie",
     "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048519ce942ecb0adf3a22fff2c2b"
@@ -2323,6 +2355,7 @@
    "artist": "Erick the Architect",
    "tags": [
     "hip-hop",
+    "indie",
     "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048519f85e0c83f108f15decf6237"
@@ -2343,6 +2376,7 @@
    "artist": "JAŸ-Z",
    "tags": [
     "hip-hop",
+    "indie",
     "hässig"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851c528802c308a1e0e4d9945dd"
@@ -2362,6 +2396,7 @@
    "artist": "Drake",
    "tags": [
     "hip-hop",
+    "indie",
     "hässig"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851f907de96b9a4fbc04accc0d5"
@@ -2373,6 +2408,7 @@
    "tags": [
     "hip-hop",
     "🐐",
+    "indie",
     "hässig"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851d9194aa18fa4c9362b47464f"
@@ -2402,6 +2438,7 @@
    "artist": "JAŸ-Z",
    "tags": [
     "hip-hop",
+    "indie",
     "hässig"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851c528802c308a1e0e4d9945dd"
@@ -2412,6 +2449,7 @@
    "artist": "Mac Miller, Empire Of The Sun",
    "tags": [
     "hip-hop",
+    "indie",
     "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048517414c28a11a87cbfd91dce10"
@@ -2422,7 +2460,8 @@
    "artist": "2TH",
    "tags": [
     "hip-hop",
-    "niche songs to seem cool"
+    "niche songs to seem cool",
+    "dütschi lieder"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485121955c3ffcd269e0fc760c54"
   },
@@ -2432,6 +2471,7 @@
    "artist": "Bastet, Namaya, 9ICK",
    "tags": [
     "hip-hop",
+    "indie",
     "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851ac4862494dd9cfa56d4fb31d"
@@ -2442,7 +2482,8 @@
    "artist": "9th Wonder",
    "tags": [
     "hip-hop",
-    "niche songs to seem cool"
+    "niche songs to seem cool",
+    "Just for the vibe"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851c3f6c194090032f46ef4d4fe"
   },
@@ -2472,6 +2513,7 @@
    "artist": "blackwave., Konteks",
    "tags": [
     "hip-hop",
+    "indie",
     "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851868d850619c5343d1ad0154b"
@@ -2491,6 +2533,7 @@
    "artist": "Loyle Carner",
    "tags": [
     "hip-hop",
+    "indie",
     "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048510d7bd8c43a71910b53126b09"
@@ -2502,6 +2545,7 @@
    "tags": [
     "hip-hop",
     "dinner party",
+    "indie",
     "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851b8fc4ee31953f1133106d64a"
@@ -2513,6 +2557,7 @@
    "tags": [
     "hip-hop",
     "dinner party",
+    "indie",
     "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485198ccb0cb6323cab21090467b"
@@ -2534,6 +2579,8 @@
    "artist": "Pip Millett",
    "tags": [
     "r&b",
+    "reggae",
+    "indie",
     "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851bd7511ac93aa182d02e7ce7d"
@@ -2543,6 +2590,7 @@
    "title": "Tum Rakak",
    "artist": "Deluxe",
    "tags": [
+    "reggae",
     "indie",
     "niche songs to seem cool"
    ],
@@ -2564,6 +2612,7 @@
    "artist": "Loyle Carner, John Agard",
    "tags": [
     "hip-hop",
+    "indie",
     "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048510d7bd8c43a71910b53126b09"
@@ -2623,6 +2672,7 @@
    "artist": "The Silhouettes Project, Elisa Imperilee, Whoeva?",
    "tags": [
     "hip-hop",
+    "indie",
     "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851efa954e513c1bee3e8c74121"
@@ -2634,7 +2684,8 @@
    "tags": [
     "dinner party",
     "r&b",
-    "niche songs to seem cool"
+    "niche songs to seem cool",
+    "Just for the vibe"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851b8ca61f6cd9ca16998d717cb"
   },
@@ -2709,7 +2760,8 @@
    "artist": "DON WEST",
    "tags": [
     "dinner party",
-    "r&b"
+    "r&b",
+    "indie"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485136eaecc9cc117883ca7423d5"
   },
@@ -2729,7 +2781,8 @@
    "artist": "Greentea Peng",
    "tags": [
     "dinner party",
-    "r&b"
+    "r&b",
+    "indie"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851d2f7f08c1e4ce6ae9a09aa6c"
   },
@@ -2768,6 +2821,7 @@
    "artist": "ENNY",
    "tags": [
     "hip-hop",
+    "indie",
     "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048519447198732c8fe9b12efcfb0"
@@ -2841,7 +2895,8 @@
    "title": "Wildfires",
    "artist": "SAULT",
    "tags": [
-    "r&b"
+    "r&b",
+    "indie"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485104e86aa52cf087896593ecc4"
   },
@@ -2860,6 +2915,7 @@
    "artist": "Amy Winehouse",
    "tags": [
     "r&b",
+    "indie",
     "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851eb58cc91f740bda393b88b34"
@@ -2889,6 +2945,7 @@
    "tags": [
     "dinner party",
     "r&b",
+    "indie",
     "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485116bebb434d18530581d9848e"
@@ -2899,7 +2956,8 @@
    "artist": "Tele",
    "tags": [
     "dinner party",
-    "r&b"
+    "r&b",
+    "Just for the vibe"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485163e03379b19938f13418cb94"
   },
@@ -3065,7 +3123,8 @@
    "title": "Vaitimbora",
    "artist": "Mari Froes, Trinix",
    "tags": [
-    "house"
+    "house",
+    "latin"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048515bb6be51ba332d991878200e"
   },
@@ -3092,7 +3151,8 @@
    "title": "CAN'T FIND YOU",
    "artist": "AVAION, oskar med k",
    "tags": [
-    "house"
+    "house",
+    "Just for the vibe"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851305264d491056391af52cbd2"
   },
@@ -4610,6 +4670,7 @@
    "title": "Budapest",
    "artist": "George Ezra",
    "tags": [
+    "indie",
     "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048513a60095e50104070cc89ed9f"
@@ -4718,6 +4779,7 @@
    "title": "Mr. Brightside",
    "artist": "The Killers",
    "tags": [
+    "indie",
     "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851ccdddd46119a4ff53eaf1f5d"
@@ -4790,6 +4852,7 @@
    "title": "BAILE INoLVIDABLE",
    "artist": "Bad Bunny",
    "tags": [
+    "latin",
     "reggaeton"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851bbd45c8d36e0e045ef640411"
@@ -4808,6 +4871,7 @@
    "title": "LO QUE LE PASÓ A HAWAii",
    "artist": "Bad Bunny",
    "tags": [
+    "latin",
     "reggaeton",
     "hässig"
    ],
@@ -4836,6 +4900,7 @@
    "title": "Amanece",
    "artist": "Anuel AA, Haze",
    "tags": [
+    "latin",
     "reggaeton"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048516e276f2d395bedd121a03685"
@@ -4964,6 +5029,7 @@
    "tags": [
     "songs to sing your heart out",
     "schwizer lieder",
+    "dütschi lieder",
     "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048512cb71f060bd87aec4bac1d8b"
@@ -4985,6 +5051,7 @@
    "tags": [
     "songs to sing your heart out",
     "schwizer lieder",
+    "dütschi lieder",
     "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851dcf39e19c22b79845fda7b01"
@@ -5024,6 +5091,7 @@
    "tags": [
     "songs to sing your heart out",
     "schwizer lieder",
+    "dütschi lieder",
     "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851cb6350811c845d3621432bc1"
@@ -5168,6 +5236,7 @@
    "tags": [
     "songs to sing your heart out",
     "schwizer lieder",
+    "dütschi lieder",
     "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485115bda14ee308a8791edbee8b"
@@ -5197,7 +5266,8 @@
    "title": "Hypnotic Groove",
    "artist": "Luke Skaar",
    "tags": [
-    "house"
+    "house",
+    "Just for the vibe"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048517aae531fd9f2cacc5ddd50da"
   },
@@ -5206,7 +5276,8 @@
    "title": "Silent Flirt",
    "artist": "We Are Jazz",
    "tags": [
-    "r&b"
+    "r&b",
+    "Just for the vibe"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851ecef067aa77dd66a1004cf19"
   },
@@ -5381,6 +5452,7 @@
    "title": "Manos Rotas",
    "artist": "DELLAFUENTE, Morad",
    "tags": [
+    "latin",
     "reggaeton"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048511a176de75067ededc26ad96d"
@@ -5426,6 +5498,7 @@
    "title": "TU VAS SIN (fav)",
    "artist": "Rels B",
    "tags": [
+    "latin",
     "reggaeton"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048510e409fad9527196e73e423ba"
@@ -5598,6 +5671,7 @@
    "artist": "Loyle Carner",
    "tags": [
     "hip-hop",
+    "indie",
     "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048514bbba35a5880107088424836"
@@ -5608,6 +5682,7 @@
    "artist": "Loyle Carner, Rebel Kleff, Kiko Bun",
    "tags": [
     "hip-hop",
+    "indie",
     "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851b8fc4ee31953f1133106d64a"
@@ -5618,6 +5693,7 @@
    "artist": "Loyle Carner",
    "tags": [
     "hip-hop",
+    "indie",
     "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851a69d88ff44b1927ceb50969d"
@@ -5628,6 +5704,7 @@
    "artist": "B-ahwe, LAUSSE THE CAT",
    "tags": [
     "hip-hop",
+    "indie",
     "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048510d3f2821493dcffda8d75d93"
@@ -5638,6 +5715,7 @@
    "artist": "Malaki, Lucy McWilliams",
    "tags": [
     "r&b",
+    "indie",
     "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048515f81739f6e0e952f47fbae89"
@@ -5647,7 +5725,8 @@
    "title": "NO CD",
    "artist": "Loyle Carner, Rebel Kleff",
    "tags": [
-    "hip-hop"
+    "hip-hop",
+    "indie"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485198ccb0cb6323cab21090467b"
   },
@@ -5656,7 +5735,8 @@
    "title": "Wake Up Alone",
    "artist": "Amy Winehouse",
    "tags": [
-    "r&b"
+    "r&b",
+    "indie"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485176ffb5b5ab045d22c81235c1"
   },
@@ -5665,7 +5745,8 @@
    "title": "MANGO (feat. Adi Oasis)",
    "artist": "KAMAUU, Adi Oasis",
    "tags": [
-    "r&b"
+    "r&b",
+    "indie"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048517a8478b3d20622aef930103a"
   },
@@ -5675,6 +5756,7 @@
    "artist": "Bastet",
    "tags": [
     "hip-hop",
+    "indie",
     "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d000048515a2deb4f675b356238d6802e"
@@ -5685,6 +5767,7 @@
    "artist": "Ruby Waters",
    "tags": [
     "r&b",
+    "indie",
     "niche songs to seem cool"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485183116faba5c39e2f5e42b981"
@@ -5943,7 +6026,8 @@
    "title": "If I Ain't Got You",
    "artist": "Alicia Keys",
    "tags": [
-    "r&b"
+    "r&b",
+    "songs to sing your heart out"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485156ff19308ebeb48e2ba6094b"
   },
@@ -6044,7 +6128,9 @@
    "uri": "spotify:track:5PXsZaT8cOxb4mXrA20PMQ",
    "title": "Baila Baila Baila",
    "artist": "Ozuna",
-   "tags": [],
+   "tags": [
+    "reggaeton"
+   ],
    "image": "https://i.scdn.co/image/ab67616d0000485159814794af144d08dae50672"
   },
   {
@@ -6076,6 +6162,4263 @@
     "feel-good"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851435e1248d84f52709c56654b"
+  },
+  {
+   "uri": "spotify:track:1ko2lVN0vKGUl9zrU0qSlT",
+   "title": "Just the Two of Us (feat. Bill Withers)",
+   "artist": "Grover Washington, Jr., Bill Withers",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851472fbc1d5743c7d3c75b9ec0"
+  },
+  {
+   "uri": "spotify:track:10Nmj3JCNoMeBQ87uw5j8k",
+   "title": "Dani California",
+   "artist": "Red Hot Chili Peppers",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485109fd83d32aee93dceba78517"
+  },
+  {
+   "uri": "spotify:track:2iRnG73mX0ZyEbRTWp3Nt2",
+   "title": "I Believe to My Soul - 2005 Remaster",
+   "artist": "Ray Charles",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851953001d350fd5ea677d8106e"
+  },
+  {
+   "uri": "spotify:track:4N0TP4Rmj6QQezWV88ARNJ",
+   "title": "Superstition",
+   "artist": "Stevie Wonder",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a14b08b9a6616e121df5e8b0"
+  },
+  {
+   "uri": "spotify:track:1k1Bqnv2R0uJXQN4u6LKYt",
+   "title": "Ain't No Sunshine",
+   "artist": "Bill Withers",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f64b9ea8a8a409c6af86134f"
+  },
+  {
+   "uri": "spotify:track:5MxNLUsfh7uzROypsoO5qe",
+   "title": "Dream On",
+   "artist": "Aerosmith",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b11078ee23dcd99e085ac33e"
+  },
+  {
+   "uri": "spotify:track:5e9TFTbltYBg2xThimr0rU",
+   "title": "The Chain - 2004 Remaster",
+   "artist": "Fleetwood Mac",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851e52a59a28efa4773dd2bfe1b"
+  },
+  {
+   "uri": "spotify:track:3TO7bbrUKrOSPGRTB5MeCz",
+   "title": "Time",
+   "artist": "Pink Floyd",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851db216ca805faf5fe35df4ee6"
+  },
+  {
+   "uri": "spotify:track:6aBUnkXuCEQQHAlTokv9or",
+   "title": "This Must Be the Place (Naive Melody) - 2005 Remaster",
+   "artist": "Talking Heads",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851e35e2e2a4bfa8a30a78fc532"
+  },
+  {
+   "uri": "spotify:track:4nFNJmjfgBF7jwv2oBC45b",
+   "title": "Money For Nothing - Remastered 1996",
+   "artist": "Dire Straits",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517ed2600002d1482f1fa4c1c6"
+  },
+  {
+   "uri": "spotify:track:2RBcYkonAofm0rYycVrCGt",
+   "title": "Lady Writer",
+   "artist": "Dire Straits",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b1f7f1d5898b28c1ce3f4947"
+  },
+  {
+   "uri": "spotify:track:2miIOgni3EEut8pvYcxeYn",
+   "title": "Six Blade Knife",
+   "artist": "Dire Straits",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b49d49cc95564aede7998bb8"
+  },
+  {
+   "uri": "spotify:track:7fYKKFD0jiSlMDgG9IUs1q",
+   "title": "Down To The Waterline",
+   "artist": "Dire Straits",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b49d49cc95564aede7998bb8"
+  },
+  {
+   "uri": "spotify:track:6Rqn2GFlmvmV4w9Ala0I1e",
+   "title": "Feeling Good",
+   "artist": "Nina Simone",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851892abb1ade35b4863b29e051"
+  },
+  {
+   "uri": "spotify:track:3dYD57lRAUcMHufyqn9GcI",
+   "title": "Take Me To Church",
+   "artist": "Hozier",
+   "tags": [
+    "classics",
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517a9bf5f82e32d33d4503fe7b"
+  },
+  {
+   "uri": "spotify:track:7e89621JPkKaeDSTQ3avtg",
+   "title": "Sweet Home Alabama",
+   "artist": "Lynyrd Skynyrd",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485117e1907923e91181f38290ac"
+  },
+  {
+   "uri": "spotify:track:3QnHWkNMY2mpy494Bis0ly",
+   "title": "I Just Want To Make Love To You - Single Version",
+   "artist": "Etta James",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b2229a8fdf377abaf3652624"
+  },
+  {
+   "uri": "spotify:track:1KbuhBnzMHp4eq1q6flhWd",
+   "title": "Ain't No Mountain High Enough",
+   "artist": "Diana Ross",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851349e3a33d75ff26510f40675"
+  },
+  {
+   "uri": "spotify:track:0vlCOzte4bru0gK74lfUIJ",
+   "title": "Once Upon A Time In The West",
+   "artist": "Dire Straits",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b1f7f1d5898b28c1ce3f4947"
+  },
+  {
+   "uri": "spotify:track:2SpEHTbUuebeLkgs9QB7Ue",
+   "title": "Jolene",
+   "artist": "Dolly Parton",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851220f3b1f40e3276662155f16"
+  },
+  {
+   "uri": "spotify:track:6TYQRlRci6AkVrN9a5C7ne",
+   "title": "War Pigs - 2009 Remaster",
+   "artist": "Black Sabbath",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851605b25c031f809d78054a13c"
+  },
+  {
+   "uri": "spotify:track:2aoo2jlRnM3A0NyLQqMN2f",
+   "title": "All Along the Watchtower",
+   "artist": "Jimi Hendrix",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851522088789d49e216d9818292"
+  },
+  {
+   "uri": "spotify:track:0NWPxcsf5vdjdiFUI8NgkP",
+   "title": "Hey Joe",
+   "artist": "Jimi Hendrix",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c9adfbd773852e286faed040"
+  },
+  {
+   "uri": "spotify:track:760420tYNmNjFgi8bWvbop",
+   "title": "Gotta Serve Somebody",
+   "artist": "Bob Dylan",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048514d03d04fc8e0c6ed8d1e50fd"
+  },
+  {
+   "uri": "spotify:track:17arUdDWEinOOVrrVUkEM7",
+   "title": "Hold the Line",
+   "artist": "TOTO",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485152cc0969572e48332f0bf982"
+  },
+  {
+   "uri": "spotify:track:3RlsVPIIs5KFhLFhxZ4iDF",
+   "title": "Rockstar",
+   "artist": "Nickelback",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048518ad2adfa59683b9c8ace96c1"
+  },
+  {
+   "uri": "spotify:track:15BQ7vEDv2LJuh8TxWIhtd",
+   "title": "The Passenger",
+   "artist": "Iggy Pop",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048514aa5f679427e35409a06f225"
+  },
+  {
+   "uri": "spotify:track:0eufeeCADKlpxLA7HATWBW",
+   "title": "Thick as a Brick (Pt. I) - 1997 Remaster",
+   "artist": "Jethro Tull",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a9df5b3eff8dc6bdb6a7e550"
+  },
+  {
+   "uri": "spotify:track:6gXrEUzibufX9xYPk3HD5p",
+   "title": "Life in the Fast Lane - 2013 Remaster",
+   "artist": "Eagles",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048514637341b9f507521afa9a778"
+  },
+  {
+   "uri": "spotify:track:1tKha6Q0lYlW1qsWYbZB2N",
+   "title": "Victim of Love - 2013 Remaster",
+   "artist": "Eagles",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048514637341b9f507521afa9a778"
+  },
+  {
+   "uri": "spotify:track:3hJLKtTpgct9Y9wKww0BiR",
+   "title": "Miss You - Remastered",
+   "artist": "The Rolling Stones",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485105c7aec05eabf142cc33b936"
+  },
+  {
+   "uri": "spotify:track:2LawezPeJhN4AWuSB0GtAU",
+   "title": "Have You Ever Seen The Rain",
+   "artist": "Creedence Clearwater Revival",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485151f311c2fb06ad2789e3ff91"
+  },
+  {
+   "uri": "spotify:track:3Vby4nGmtbDo7HDJamOWkT",
+   "title": "Stuck In The Middle With You",
+   "artist": "Stealers Wheel",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a5ce236c22035a02cf87d4de"
+  },
+  {
+   "uri": "spotify:track:3NcJu9876GBJuNU6vJOrbb",
+   "title": "I Want a Little Sugar In My Bowl",
+   "artist": "Nina Simone",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048518c1edace3ab711d2963dfdc8"
+  },
+  {
+   "uri": "spotify:track:6FBPOJLxUZEair6x4kLDhf",
+   "title": "Any Colour You Like",
+   "artist": "Pink Floyd",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851db216ca805faf5fe35df4ee6"
+  },
+  {
+   "uri": "spotify:track:6pnwfWyaWjQiHCKTiZLItr",
+   "title": "Shine On You Crazy Diamond (Pts. 1-5)",
+   "artist": "Pink Floyd",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851828e52cfb7bf22869349799e"
+  },
+  {
+   "uri": "spotify:track:21j1PsCiTaO8ZW88UZrh3A",
+   "title": "Shine On You Crazy Diamond (Pts. 6-9)",
+   "artist": "Pink Floyd",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851828e52cfb7bf22869349799e"
+  },
+  {
+   "uri": "spotify:track:6J1NKcC7xlbz5yrATZZ1X0",
+   "title": "Need Your Love So Bad",
+   "artist": "Fleetwood Mac",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f0bd91a0cef3b9f2ff45c2e9"
+  },
+  {
+   "uri": "spotify:track:7kriFJLY2KOhw5en9iI2jb",
+   "title": "Echoes",
+   "artist": "Pink Floyd",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048519eee212bba82bed8da96a8f7"
+  },
+  {
+   "uri": "spotify:track:4U45aEWtQhrm8A5mxPaFZ7",
+   "title": "Vienna",
+   "artist": "Billy Joel",
+   "tags": [
+    "classics",
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048516ce61113662ecf693b605ee5"
+  },
+  {
+   "uri": "spotify:track:7v6GgmyNIsNwLBPsp1pzdG",
+   "title": "Money Is the Name of the Game",
+   "artist": "Buster Benton",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851201c743e2028200ce98d78a0"
+  },
+  {
+   "uri": "spotify:track:1WN4uNclrDuczTO3bCr8s1",
+   "title": "Be My Baby",
+   "artist": "The Ronettes",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b298efc29df3b69ec3f0d675"
+  },
+  {
+   "uri": "spotify:track:3y2Y3Bc6GDxAWAMIpbW7RU",
+   "title": "Into the Groove",
+   "artist": "Madonna",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f1d95f4dbd086792e3ea5aa3"
+  },
+  {
+   "uri": "spotify:track:7G7tgVYORlDuVprcYHuFJh",
+   "title": "Don't Dream It's Over",
+   "artist": "Crowded House",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513ce3e2272e25916844f10d86"
+  },
+  {
+   "uri": "spotify:track:4FmCUATNIarCQh72JYdvnm",
+   "title": "That's Life",
+   "artist": "Frank Sinatra",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048515c21d73934bb9760a2f791a2"
+  },
+  {
+   "uri": "spotify:track:6xE6ZWzK1YDDSYzqOCoQlz",
+   "title": "Last Train to London",
+   "artist": "Electric Light Orchestra",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485137e78b6638f7737adee73d6f"
+  },
+  {
+   "uri": "spotify:track:2wXy7MhpWa1t4n86QzaCVL",
+   "title": "Blue Jean Blues (2005 Remaster)",
+   "artist": "ZZ Top",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851bd2fc8f7c9c1ed3baf704d33"
+  },
+  {
+   "uri": "spotify:track:1G391cbiT3v3Cywg8T7DM1",
+   "title": "Scar Tissue",
+   "artist": "Red Hot Chili Peppers",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485194d08ab63e57b0cae74e8595"
+  },
+  {
+   "uri": "spotify:track:2dFkLmLhYSu5Sx3FjCj0eC",
+   "title": "Puff Puff Pass",
+   "artist": "Future Fambo",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513c7a6d091e512714ef9f965c"
+  },
+  {
+   "uri": "spotify:track:1aBettOr79Ze27sceoL6U9",
+   "title": "Feeling High",
+   "artist": "The Mouse Outfit, IAMDDB, KinKai",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048515f704d655196fa4d21a968a0"
+  },
+  {
+   "uri": "spotify:track:0rRboI6IRuGx56Dq3UdYY4",
+   "title": "Because I Got High",
+   "artist": "Afroman",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851734b1164a9e0faa980ce1b92"
+  },
+  {
+   "uri": "spotify:track:6HTJZ0TQJVMSKkUGzAOe2h",
+   "title": "Old Thing Back (feat. Ja Rule and Ralph Tresvant)",
+   "artist": "Matoma, The Notorious B.I.G., Ja Rule, Ralph Tresvant",
+   "tags": [
+    "reggae",
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851ded712f661104861ee36c381"
+  },
+  {
+   "uri": "spotify:track:5HQVUIKwCEXpe7JIHyY734",
+   "title": "Young, Wild & Free (feat. Bruno Mars)",
+   "artist": "Snoop Dogg, Wiz Khalifa, Bruno Mars",
+   "tags": [
+    "reggae",
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048518596df2f2646ab9aba464c30"
+  },
+  {
+   "uri": "spotify:track:10hMM5nsZQf66ldBlgWBfG",
+   "title": "All For Us - from the HBO Original Series Euphoria",
+   "artist": "Labrinth, Zendaya",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485125c4bac75a46caa3e645896a"
+  },
+  {
+   "uri": "spotify:track:2t16D9V5FmmRAJjsSpwvZf",
+   "title": "When I R.I.P. (From \"Euphoria: Season 1\" Soundtrack)",
+   "artist": "Labrinth",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485189c39ba1acdf33ed7acd3867"
+  },
+  {
+   "uri": "spotify:track:5yJ8ZbAqFOq6wM9Il9ZcUV",
+   "title": "i've never felt so alone - slowed & filtered",
+   "artist": "Rising6",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851df54cc824b8e22a9a53c0e56"
+  },
+  {
+   "uri": "spotify:track:1ACZpHI5vZ5Ea4xGlkdGWM",
+   "title": "Crazy Rap (Colt 45 & 2 Zig Zags)",
+   "artist": "Afroman",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851734b1164a9e0faa980ce1b92"
+  },
+  {
+   "uri": "spotify:track:3h5TiWTqGxjSjFrbruPFH9",
+   "title": "Praise Jah In The Moonlight",
+   "artist": "YG Marley",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851e64dfe3a0308d716878ce464"
+  },
+  {
+   "uri": "spotify:track:2OHQhOiGIYaXqqJVIMpNrF",
+   "title": "Kingston Town",
+   "artist": "Alborosie",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ca9d906ea2f59d51a1b174a0b29993b2aad966ce"
+  },
+  {
+   "uri": "spotify:track:1Q8iy5ZV51fOVBuxAKFChF",
+   "title": "Jerusalem - 2010 Remastered Edition",
+   "artist": "Alpha Blondy, The Wailers",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048515617d5010495cd8a88031438"
+  },
+  {
+   "uri": "spotify:track:0a71Cx00InnMigifiGu0sG",
+   "title": "My Sound",
+   "artist": "Skarra Mucci",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851abec9cf638b910613dc026b7"
+  },
+  {
+   "uri": "spotify:track:7j6XUCKeh7pqmsM2LIOC6c",
+   "title": "Cocody Rock",
+   "artist": "Alpha Blondy, The Wailers",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485159bd79f8b937b21c3c65399a"
+  },
+  {
+   "uri": "spotify:track:3Rc9ihibqPhbHu7aQlzBOv",
+   "title": "Rasta Got Soul",
+   "artist": "Fantan Mojah",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485117c8b1da1b54ab376cdc8913"
+  },
+  {
+   "uri": "spotify:track:4kCtUUbNO9K1a1yfyfTW73",
+   "title": "War Inna Babylon",
+   "artist": "Max Romeo",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c3c9c0af2e20e27671b02ed4"
+  },
+  {
+   "uri": "spotify:track:28auprp3b9yjwPYmUxFxkR",
+   "title": "Tenement Yard",
+   "artist": "Jacob Miller",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511a4388152711e117ed532fb8"
+  },
+  {
+   "uri": "spotify:track:0vnzp4WlA4giLm9anau8VS",
+   "title": "Artibella",
+   "artist": "Ken Boothe",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851d0524eec2bddc1fbbf642688"
+  },
+  {
+   "uri": "spotify:track:5MKYnizdhDDik45mEncVXu",
+   "title": "Fighting Against Conviction",
+   "artist": "Bunny Wailer",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851347ff5e8111a9f922840daf4"
+  },
+  {
+   "uri": "spotify:track:46oKpr00CmuPJGvPZ3y9uk",
+   "title": "It's A Pity",
+   "artist": "Tanya Stephens",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485151c4175f2c3ec1b909959063"
+  },
+  {
+   "uri": "spotify:track:409HzyRj1xqtEjeQluitc6",
+   "title": "Resist Not Evil",
+   "artist": "Protoje",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851e4d17f8fac8bc7da9c680509"
+  },
+  {
+   "uri": "spotify:track:5CL8CLF5vkYpCdaGwgQjGK",
+   "title": "Brigadier Sabari",
+   "artist": "Alpha Blondy",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485159bd79f8b937b21c3c65399a"
+  },
+  {
+   "uri": "spotify:track:6oc56eQf7mKCpx3umgIeNd",
+   "title": "Good Meditation",
+   "artist": "Fantan Mojah, Goldbar`z",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485130f8a1e3dc654936cb1c64e8"
+  },
+  {
+   "uri": "spotify:track:4HZmkHALOnah1DeWqTGYGy",
+   "title": "Chilling",
+   "artist": "Raggabund, De Luca",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851820beefb2215ac7050f62400"
+  },
+  {
+   "uri": "spotify:track:5twokw2L73Gzj1zxc0YRjn",
+   "title": "Ya Ho",
+   "artist": "Inna De Yard, The Viceroys",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485140448e7d643f44048a25c013"
+  },
+  {
+   "uri": "spotify:track:6Tqvo2iEaaThMOIuvX385k",
+   "title": "Jah Jah Know",
+   "artist": "Groundation, Don Carlos, The Congos",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851d4c803969da649e554a660f0"
+  },
+  {
+   "uri": "spotify:track:7tzLmw0tBvwyEMDmiGBhKK",
+   "title": "Is It Because I'm Black?",
+   "artist": "Ken Boothe",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851198e572b15d78335af80fe67"
+  },
+  {
+   "uri": "spotify:track:74rf6xRJzgAG1wZW7VwFNC",
+   "title": "The Tide Is High",
+   "artist": "The Paragons",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048510e60d57a785d7c4f8418c8a3"
+  },
+  {
+   "uri": "spotify:track:3ZQlW40n7eQ7CZmZ9Vq1Kj",
+   "title": "Shake Up The Place",
+   "artist": "10 Ft. Ganja Plant",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485167a9c0e6f01db7ea3de1114a"
+  },
+  {
+   "uri": "spotify:track:4PKri4OX2AB2RXj95Y9ZgB",
+   "title": "Book Of Rules",
+   "artist": "The Heptones",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485184b3e8b3833feb5f34332f71"
+  },
+  {
+   "uri": "spotify:track:6ueDnmAamC2RcxY9izQQia",
+   "title": "The Voices Of Sweet Jamaica - All Star Remix",
+   "artist": "Shaggy, Josey Wales, Mr. Vegas, Barrington Levy, U-Roy, Beenie Man, T.O.K, Cocoa Tea, Marcia Griffiths, Singing Melody, Tony Curtis, Ce'Cile, Christopher Martin, Leroy Sibbles, Freddie McGregor",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048518121fcebb9c184ed9b911066"
+  },
+  {
+   "uri": "spotify:track:7uhYUuUUDNwmohGAdNUGa4",
+   "title": "Ain't No Sunshine",
+   "artist": "Ken Boothe",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048510924ddbc9c954a97b67bcfae"
+  },
+  {
+   "uri": "spotify:track:4VoYv3ByzeEEIb8YEOT2rg",
+   "title": "Youth Dem Cold",
+   "artist": "Richie Spice",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485144d991e4f07424a0f96b9071"
+  },
+  {
+   "uri": "spotify:track:78idK1ANg6tbO8d67GD09B",
+   "title": "Country Road",
+   "artist": "Toots & The Maytals",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c791c7423d7b3b9f02fb093a"
+  },
+  {
+   "uri": "spotify:track:7GbWjokfsHDwdCwo6HyLQx",
+   "title": "Old Fashioned Way",
+   "artist": "Ken Boothe",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513da1cdfa6e4661012411436c"
+  },
+  {
+   "uri": "spotify:track:5FgdPuK51WBYhuMhV0XIBg",
+   "title": "Natty Rebel - Remaster 1990",
+   "artist": "U-Roy",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048510c0ac5d2d13a34445ca2c684"
+  },
+  {
+   "uri": "spotify:track:1YnVYHXoak0syv4xBRHQRb",
+   "title": "Kingston Town",
+   "artist": "UB40",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485128fc1c4ca395c4a2ffa31a47"
+  },
+  {
+   "uri": "spotify:track:2WQKHNETUytUGsD32TTNeO",
+   "title": "Medication",
+   "artist": "Damian Marley, Stephen Marley",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048519c7e95338d25747070ac39c7"
+  },
+  {
+   "uri": "spotify:track:1q8gelFgFYUwoWpQV7WNCe",
+   "title": "54-46 Was My Number",
+   "artist": "Toots & The Maytals",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c22424eb54f4132e30efa886"
+  },
+  {
+   "uri": "spotify:track:3IGYIffoeh6yTqonxdAMCY",
+   "title": "Simmer Down (Control Your Temper)",
+   "artist": "Gentleman, Ky-Mani Marley, Marcia Griffiths",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517cef84aa0b5b1adaa034ae4c"
+  },
+  {
+   "uri": "spotify:track:3vYrrMpsebx3OJ1H5E1lWQ",
+   "title": "Wild World",
+   "artist": "Maxi Priest, John Gallen",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851e55a77fbedbab33975b112f4"
+  },
+  {
+   "uri": "spotify:track:10cWT3YV2nclBxQc26BXBE",
+   "title": "One Step Forward",
+   "artist": "Max Romeo",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c3c9c0af2e20e27671b02ed4"
+  },
+  {
+   "uri": "spotify:track:73PAbYaVbnFG0tQ4aBfxeN",
+   "title": "I Ain't Worried",
+   "artist": "OneRepublic",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485102701cfe03aca6827b5c5449"
+  },
+  {
+   "uri": "spotify:track:1LOZMYF5s8qhW7Rv4w2gun",
+   "title": "Dreadlock Holiday",
+   "artist": "10cc",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485164c6ef51927c575ed9f464cf"
+  },
+  {
+   "uri": "spotify:track:7zon0DQXtBEK5jAUXPDoUa",
+   "title": "Stronger",
+   "artist": "Fantan Mojah",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485183ee0b2b2076e9d37bade5be"
+  },
+  {
+   "uri": "spotify:track:4qx7HV5pmUc47oRMabWLjD",
+   "title": "House of the Rising Sun",
+   "artist": "Gregory Isaacs",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851323fe2317034b446ea548ed3"
+  },
+  {
+   "uri": "spotify:track:2GImcOxFZ0GP49rmPnPOjT",
+   "title": "Pressure Drop - Single Version",
+   "artist": "Toots & The Maytals",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851eec2dd05c356e8082b490b48"
+  },
+  {
+   "uri": "spotify:track:00SmB7n85SKROGjybsyq5i",
+   "title": "Bongo Bong",
+   "artist": "Manu Chao",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485172c5875a8e4b49075978cd04"
+  },
+  {
+   "uri": "spotify:track:5YbgcwHjQhdT1BYQ4rxWlD",
+   "title": "Don't Worry Be Happy",
+   "artist": "Bobby McFerrin",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048514d502f3148f70459329e02fd"
+  },
+  {
+   "uri": "spotify:track:22AbXxQbMdVqEz7xJjhccG",
+   "title": "Welcome To Jamrock",
+   "artist": "Damian Marley",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851569c9bd53261cc7313fbc7bd"
+  },
+  {
+   "uri": "spotify:track:1lRkDJ9hMuiE1GZOlbgkam",
+   "title": "Exodus",
+   "artist": "Bob Marley & The Wailers",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851d7f3e4d143c198d3542a775d"
+  },
+  {
+   "uri": "spotify:track:0INtJm8gCJKtNaAYQNVlpZ",
+   "title": "You Don't Love Me (No, No, No) - Extended Mix",
+   "artist": "Dawn Penn",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513260aeb9dbc740c568a86017"
+  },
+  {
+   "uri": "spotify:track:0czsQ1YOT71kdVfyFoTy3U",
+   "title": "Your House",
+   "artist": "Steel Pulse",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513529af51dc08bdbe5460c925"
+  },
+  {
+   "uri": "spotify:track:7enGAwf3022IXQc3gZjZNj",
+   "title": "Sunk In The Mist",
+   "artist": "Jr Thomas & The Volcanos",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485116a9b85f93222d0f416cd285"
+  },
+  {
+   "uri": "spotify:track:29QAPQkjqokFyQZ18VKAdy",
+   "title": "Chase The Devil",
+   "artist": "Max Romeo",
+   "tags": [
+    "reggae"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c3c9c0af2e20e27671b02ed4"
+  },
+  {
+   "uri": "spotify:track:6D2Ef8A1jNtavX68JX3bTO",
+   "title": "a-okay",
+   "artist": "blackwave., Abhi The Nomad",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f42cf0e357ac3685655128ad"
+  },
+  {
+   "uri": "spotify:track:1dR63jFeSCZwV5xQioWLW1",
+   "title": "good day",
+   "artist": "blackwave.",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f42cf0e357ac3685655128ad"
+  },
+  {
+   "uri": "spotify:track:4dwb9dhj8kgQbNEgzD2QWd",
+   "title": "recluse",
+   "artist": "blackwave.",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f42cf0e357ac3685655128ad"
+  },
+  {
+   "uri": "spotify:track:3bBmpVl9rQKJsFFGLFilIS",
+   "title": "Charcoal Baby",
+   "artist": "Blood Orange",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485147dd2ca47ec9bf14559e17c6"
+  },
+  {
+   "uri": "spotify:track:3YTwCVfJHxdzHbdz1ADCTI",
+   "title": "Let Me Go",
+   "artist": "Latimore",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851fe26b0b5a2b8cde9dc2204ee"
+  },
+  {
+   "uri": "spotify:track:19yMYXxG3gtIbKxOpQo9vL",
+   "title": "Mean It In The Morning",
+   "artist": "Loyle Carner",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485198ccb0cb6323cab21090467b"
+  },
+  {
+   "uri": "spotify:track:5KVgT8iYfGFzLt24LMQRdZ",
+   "title": "Colourblind",
+   "artist": "Tom Misch, Loyle Carner",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851cc8f73b62d11588b3cb0e5ed"
+  },
+  {
+   "uri": "spotify:track:5LC7nItIEFp4nzdFdEGbf9",
+   "title": "Stronger Than Me",
+   "artist": "Amy Winehouse",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851bd8d74b33f8be9a6fef39e54"
+  },
+  {
+   "uri": "spotify:track:5AQuUEnrfiGM3dfUBTIutY",
+   "title": "High No More",
+   "artist": "Hajaj",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485129545f1e9e0101ac5362cb10"
+  },
+  {
+   "uri": "spotify:track:2ncwkPlvdbLpgd3d1Kvlo6",
+   "title": "Everything",
+   "artist": "Gotts Street Park, Rosie Lowe",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851fea907607012d0b9f250043f"
+  },
+  {
+   "uri": "spotify:track:59QJsTw38Jj13WnR1qz1MC",
+   "title": "Got To Be Good",
+   "artist": "Gotts Street Park, Pip Millett",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048514ffa7cc0ea75c1e23e54ccb9"
+  },
+  {
+   "uri": "spotify:track:4ZTC6KvnQxloiwmT0Yhypy",
+   "title": "Life Will Be",
+   "artist": "Cleo Sol",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048518128b3a01e0246795dfab1a2"
+  },
+  {
+   "uri": "spotify:track:2KGyMxMLcI5S90ZOfqUDot",
+   "title": "Momma Forgot To Tell Me",
+   "artist": "Little Beaver",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048515aa9c2e5d9c71fbe12caec67"
+  },
+  {
+   "uri": "spotify:track:1EeS8SQ0BAhNrLVLCNrxrj",
+   "title": "Morning Matters",
+   "artist": "Yazmin Lacey",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048519f64f8699dfc9bf8a890efc2"
+  },
+  {
+   "uri": "spotify:track:1el1feH98jWUrPpYmu5jN8",
+   "title": "Sunshine",
+   "artist": "Cleo Sol",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513335e63f35e6cd4d0e8f8aa8"
+  },
+  {
+   "uri": "spotify:track:1ddY7wRQl5OVr9iYkJ1hND",
+   "title": "Let Me Down Easy",
+   "artist": "Paolo Nutini",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c616d6ac75977238b8b91591"
+  },
+  {
+   "uri": "spotify:track:7AvuIMRKdo5RvS6YIzXjsj",
+   "title": "Tell Me Why",
+   "artist": "Gotts Street Park, Olive Jones",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048514ffa7cc0ea75c1e23e54ccb9"
+  },
+  {
+   "uri": "spotify:track:7AlJWH45s6NgsfgsKxWOIM",
+   "title": "I Won't Let You Down",
+   "artist": "Curtis Harding",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851035f697ee8ef8648a3153453"
+  },
+  {
+   "uri": "spotify:track:6K4t31amVTZDgR3sKmwUJJ",
+   "title": "The Less I Know The Better",
+   "artist": "Tame Impala",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048519e1cfc756886ac782e363d79"
+  },
+  {
+   "uri": "spotify:track:37y7iDayfwm3WXn5BiAoRk",
+   "title": "Dark Red",
+   "artist": "Steve Lacy",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851263886a4992c39704c601409"
+  },
+  {
+   "uri": "spotify:track:0f8eRy9A0n6zXpKSHSCAEp",
+   "title": "Infrunami",
+   "artist": "Steve Lacy",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c3545bbe806b845c2b52bc20"
+  },
+  {
+   "uri": "spotify:track:61OJxhoY3Ix50rYVKo8zRK",
+   "title": "Can I Call You Tonight?",
+   "artist": "Dayglow",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485179bcebdcb3fbce97443db1e9"
+  },
+  {
+   "uri": "spotify:track:5FVd6KXrgO9B3JPmC8OPst",
+   "title": "Do I Wanna Know?",
+   "artist": "Arctic Monkeys",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048514ae1c4c5c45aabe565499163"
+  },
+  {
+   "uri": "spotify:track:7BgyWwbbybJr2IbQoI1gzH",
+   "title": "Stevie Doesn't Wonder",
+   "artist": "Hotel Ugly",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851d35174d28aadcef2843c7d07"
+  },
+  {
+   "uri": "spotify:track:5zN7MLCQ4vObgYp0VZ5ieW",
+   "title": "It's What You Do",
+   "artist": "King Hannibal",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851acfb89e88eac6adb5206d06b"
+  },
+  {
+   "uri": "spotify:track:7vevUV5uIP4vL5fRhrSSmc",
+   "title": "Doubt",
+   "artist": "RISSA",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f249990c726499ab31b0c5c6"
+  },
+  {
+   "uri": "spotify:track:0dIgcqNnTDWT3q8DT5KyX3",
+   "title": "Good to Be Home Barney (feat. Tom Misch, Loyle Carner & Rebel Kleff)",
+   "artist": "Barney Artist, Tom Misch, Loyle Carner, Rebel Kleff",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511c542ea9c3c1e74f9bf0dd9e"
+  },
+  {
+   "uri": "spotify:track:2umtVAgTWMC0rYaxuhCSQn",
+   "title": "In the Night",
+   "artist": "Saun & Starr",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485194a30a193afcd228a72e3e4c"
+  },
+  {
+   "uri": "spotify:track:7wTXoVGiDC9jS0oxdfwLKv",
+   "title": "Black Leaves",
+   "artist": "KIRBY",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517806c039f7793b80a6a872b2"
+  },
+  {
+   "uri": "spotify:track:2vzMWO0T008m86yDnXwkII",
+   "title": "Blame It on Me",
+   "artist": "George Ezra",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513a60095e50104070cc89ed9f"
+  },
+  {
+   "uri": "spotify:track:3taMsBBraU23lStSSq3QuH",
+   "title": "Under The Magnolia Tree",
+   "artist": "Pale Jay",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485108b49210c5b49f839428d994"
+  },
+  {
+   "uri": "spotify:track:6zWU7YALeEDMcPGhKKZJhV",
+   "title": "Navajo",
+   "artist": "Masego",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485128f137f2d8bda3ddd5d045cf"
+  },
+  {
+   "uri": "spotify:track:1gPeJMO7Az6ZtzHiaKUTWb",
+   "title": "Opendoors",
+   "artist": "Jitwam",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485151d457fc6d56caaa0dd29849"
+  },
+  {
+   "uri": "spotify:track:1v6jHij1OfpLui0YSmNTks",
+   "title": "Sweet Water",
+   "artist": "The Meltdown",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f00e78c41461e498bb7e13d3"
+  },
+  {
+   "uri": "spotify:track:5HsDGaUBBBWBCpIjpHuB2T",
+   "title": "Reverence",
+   "artist": "Re:um",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048516602e3e4ed2ac264b92f8861"
+  },
+  {
+   "uri": "spotify:track:6uqDfC7gm0F0QmHjOh9Sak",
+   "title": "Cuppa Tea",
+   "artist": "Malaki, Matthew Harris",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048515f81739f6e0e952f47fbae89"
+  },
+  {
+   "uri": "spotify:track:5ZK62nSchTamBy8F6HIZov",
+   "title": "Sea Gets Hotter",
+   "artist": "Durand Jones & The Indications, Durand Jones, Aaron Frazer",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048518deec279b07d5a628aca1ea3"
+  },
+  {
+   "uri": "spotify:track:2WRDu73mfK4aZiVucqs0PZ",
+   "title": "Lately",
+   "artist": "Celeste, Gotts Street Park",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a724f0a2c23fdc0ef98201b8"
+  },
+  {
+   "uri": "spotify:track:4A48ckONJNoXU5smWT9CeG",
+   "title": "If You Don't Want My Love",
+   "artist": "Jalen Ngonda",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851753a720a9845b697d8a120f6"
+  },
+  {
+   "uri": "spotify:track:6rPXhy2eAzAKWLtysuDbzr",
+   "title": "Call",
+   "artist": "Moon Soul",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485106bf61b3447388146d66c6ff"
+  },
+  {
+   "uri": "spotify:track:2ZfVt2skRwfEq1Wb3D7GmP",
+   "title": "Hu Man",
+   "artist": "Greentea Peng",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851344d439da8ff43b0b0aa3b4d"
+  },
+  {
+   "uri": "spotify:track:2Yk44lQXJDw9jySBTOB0Ag",
+   "title": "Take It Slow (feat. Loyle Carner)",
+   "artist": "ENNY, Loyle Carner",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851902d60d5abea1937e2a5ee2a"
+  },
+  {
+   "uri": "spotify:track:4ZMofBIe1948b23GZJriAd",
+   "title": "Jealous Guy",
+   "artist": "Donny Hathaway",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485158e8402cf1a7eeb200160de9"
+  },
+  {
+   "uri": "spotify:track:5Tw7i93ox9D7ZXeOLtHDMZ",
+   "title": "To Build Something",
+   "artist": "Malted Milk",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485121ab76db3b5582626f72384e"
+  },
+  {
+   "uri": "spotify:track:6VNooTY5w9A9wg1YUsEbKB",
+   "title": "Midas",
+   "artist": "Maribou State, Holly Walker",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513beca4a9acadd343338a8356"
+  },
+  {
+   "uri": "spotify:track:4YeYupLm97ehlhYhboqMxM",
+   "title": "Better Days",
+   "artist": "The Meltdown",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851ce788fda3373dd9b9974224d"
+  },
+  {
+   "uri": "spotify:track:31Sr3l0OKMn5gG2A1toFpj",
+   "title": "Love Again",
+   "artist": "Moon Soul",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851d5be4bc580e37f0d0a9782e9"
+  },
+  {
+   "uri": "spotify:track:0pAiyIHt9DyHOjWgF41kp6",
+   "title": "Steal",
+   "artist": "Maribou State, Holly Walker",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513beca4a9acadd343338a8356"
+  },
+  {
+   "uri": "spotify:track:3G1YAm52YxIp0jlxalE0hK",
+   "title": "soulboy - IZCO Remix",
+   "artist": "p-rallel, Greentea Peng, IZCO",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a2e1c8aae43b97d0eae2bcdc"
+  },
+  {
+   "uri": "spotify:track:1PX1m116DBZVZ1pXr5YcCX",
+   "title": "Don't Even Know",
+   "artist": "Matt Storm",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048519295ef07b711f9d780bea9b4"
+  },
+  {
+   "uri": "spotify:track:7pQDd79NZRdYckl285oxBD",
+   "title": "Temptations",
+   "artist": "Jitwam",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485151d457fc6d56caaa0dd29849"
+  },
+  {
+   "uri": "spotify:track:34FhndFs4d8ltOVj8JqN4s",
+   "title": "Jammin",
+   "artist": "RUBII",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485186aaccc3412f0143c2ca70b0"
+  },
+  {
+   "uri": "spotify:track:5CSWXqpiqLFkfGLo5Z8an9",
+   "title": "I'd Rather Go Blind",
+   "artist": "Dojo Cuts, Roxie Ray",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a93e47edcb132f85ca7fec7c"
+  },
+  {
+   "uri": "spotify:track:3YgDCoAvZPlBww7YHUV4O5",
+   "title": "Keep On Boogiin’",
+   "artist": "Enlly",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f21f9d7c8ee041c5772cfb0a"
+  },
+  {
+   "uri": "spotify:track:37Bqopwiecf3YP1no3Jxwi",
+   "title": "Ain't Got No Reason",
+   "artist": "Dojo Cuts",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513c579bdf090ac1cdb627fe95"
+  },
+  {
+   "uri": "spotify:track:58FsmlVRQxpjFmXF8vSKMT",
+   "title": "Vale",
+   "artist": "Maribou State",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048518a6a84a8365621d035de6147"
+  },
+  {
+   "uri": "spotify:track:1kPBT8S2wJFNAyBMnGVZgL",
+   "title": "I'd Rather Go Blind",
+   "artist": "Etta James",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517649604d1b27be1c78c466e9"
+  },
+  {
+   "uri": "spotify:track:5oTa1sZ9P4LL1FtEtVEIQL",
+   "title": "Organic",
+   "artist": "RUBII",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485186aaccc3412f0143c2ca70b0"
+  },
+  {
+   "uri": "spotify:track:0AmK67QC3fhZYvFw74f0fD",
+   "title": "Sage Motel",
+   "artist": "Monophonics, Kelly Finnigan",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c56638e2cf6690fe2be5007e"
+  },
+  {
+   "uri": "spotify:track:086myS9r57YsLbJpU0TgK9",
+   "title": "Why'd You Only Call Me When You're High?",
+   "artist": "Arctic Monkeys",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048514ae1c4c5c45aabe565499163"
+  },
+  {
+   "uri": "spotify:track:3OLYHxl3y6qhrvUMGNJ894",
+   "title": "Rock & Roll",
+   "artist": "Oliver Malcolm",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485160b016869bf3f2d9024dcff6"
+  },
+  {
+   "uri": "spotify:track:5VJ1C66iK4bEd24xzE838j",
+   "title": "I'm Going Home",
+   "artist": "Ten Years After",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c3c2ae8a19462b72dc27187d"
+  },
+  {
+   "uri": "spotify:track:14I61w6cyYUHiV2n28IYdP",
+   "title": "Otis",
+   "artist": "JAŸ-Z, Kanye West, Otis Redding",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485152e61456aa4995ba48d94e30"
+  },
+  {
+   "uri": "spotify:track:2QpGZOhTCHHiKmpSO9FW4h",
+   "title": "Follow God",
+   "artist": "Kanye West",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511bb797bbfe2480650b6c2964"
+  },
+  {
+   "uri": "spotify:track:171PWhxgdrIOgcAiBPO3Gr",
+   "title": "The Count (feat. Wiz Khalifa)",
+   "artist": "Curren$y, Harry Fraud, Wiz Khalifa",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851fce2d3ea8dfc78fb1a9723a2"
+  },
+  {
+   "uri": "spotify:track:7HARo0TZ38IK458jT0nwGa",
+   "title": "Favourite Kind Of Girl",
+   "artist": "Gotts Street Park, Flikka",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851fea907607012d0b9f250043f"
+  },
+  {
+   "uri": "spotify:track:5qKEArG4jwMAYTAsuG4rpH",
+   "title": "Feel It",
+   "artist": "Cupidon, Milaa",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485106cb22b5fac57c75e88521e4"
+  },
+  {
+   "uri": "spotify:track:79t1IIvTMcVPnA2dIwOZu7",
+   "title": "Rum No Chaser",
+   "artist": "Bastet, BNMO, Megan Wroe",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048516d1fa01de328a9313f76a184"
+  },
+  {
+   "uri": "spotify:track:5gqnhP7CRp5EiNV4GXtLTj",
+   "title": "Can't Sleep",
+   "artist": "Bastet",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048515a2deb4f675b356238d6802e"
+  },
+  {
+   "uri": "spotify:track:7xQqbf9hb9Cd6BxGuznr1G",
+   "title": "River",
+   "artist": "Bastet, TAZ, BNMO",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485152b1a435c2a9bb25a6b39bd6"
+  },
+  {
+   "uri": "spotify:track:4uEVSicqWTP9BV03nT7QdB",
+   "title": "Ain't No Sunshine",
+   "artist": "Sivuca",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851ad5e9c96d930d8efa7872bc7"
+  },
+  {
+   "uri": "spotify:track:7ujApz6iFP3PmKIDGcaGbe",
+   "title": "Great Expectation",
+   "artist": "SIENNA SPIRO",
+   "tags": [
+    "indie",
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b09eea420767969b6729962b"
+  },
+  {
+   "uri": "spotify:track:1qRA5BS78u3gME0loMl9AA",
+   "title": "For What It's Worth",
+   "artist": "Buffalo Springfield",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048512dc5b802303ff19c62a346ab"
+  },
+  {
+   "uri": "spotify:track:5jYNfnxEQQGrWPQawwV665",
+   "title": "Rally Car",
+   "artist": "Josh Sallee",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f3400824ef57d7dd4f27f74b"
+  },
+  {
+   "uri": "spotify:track:73ekBE1ZHp8ySUaX0YdCtR",
+   "title": "Somethin Wrong In Heaven",
+   "artist": "Marlon Craft",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485151e3e354561f52225551b3fb"
+  },
+  {
+   "uri": "spotify:track:50M2QjfSM82wkJ1d0iV4mh",
+   "title": "Daydreamin' (feat. Jill Scott)",
+   "artist": "Lupe Fiasco, Jill Scott",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851605429da30da392395c34c00"
+  },
+  {
+   "uri": "spotify:track:4ndD79H0yvMxXj82Kkqub4",
+   "title": "1970",
+   "artist": "Schur",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513ff153281e7eacc98dd5cbf9"
+  },
+  {
+   "uri": "spotify:track:1JCvlP40IppUCG4O46gVld",
+   "title": "E.O.T.",
+   "artist": "Justo the MC, Jay Rilez",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048516953fb63f51298994237b60d"
+  },
+  {
+   "uri": "spotify:track:495oDjChCKiYPEsH29vEqc",
+   "title": "Coaster",
+   "artist": "Schur",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851fc00c319e43fa6162e1eee99"
+  },
+  {
+   "uri": "spotify:track:5aSeyhSp2qxYr8yBCtPNvr",
+   "title": "Timezones",
+   "artist": "Schur",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851de12855dd196376c9ea002b8"
+  },
+  {
+   "uri": "spotify:track:4Pnl0SzTvyQWsjYZy5QikL",
+   "title": "Nobody Cares",
+   "artist": "Carpetman, Clear Man",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048510382e5fb0698ef4ec05366ec"
+  },
+  {
+   "uri": "spotify:track:2KF07c43o6ZAx49JGWqMCV",
+   "title": "Adore Me",
+   "artist": "spill tab",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517d2d48e2b6ffc6a6617c4232"
+  },
+  {
+   "uri": "spotify:track:5ckwe0irXGn4hO3QRpzl8F",
+   "title": "Dead & Gone",
+   "artist": "Still Blank",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851076a39f6701b6aa26c4bcf17"
+  },
+  {
+   "uri": "spotify:track:1dI1aqUHuhMZcwDdqD3plu",
+   "title": "Ride the Storm",
+   "artist": "GoldFord",
+   "tags": [
+    "indie"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851556d1242950775709e84a169"
+  },
+  {
+   "uri": "spotify:track:7JIjUx3GsL0upxmNJacmtz",
+   "title": "Suavemente",
+   "artist": "Elvis Crespo",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851374a32d39696d6ee63c41ca4"
+  },
+  {
+   "uri": "spotify:track:6b37xrsNCWYIUphFBazqD6",
+   "title": "Me Gustas Tu",
+   "artist": "Manu Chao",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511dcba4a728ca0b17cbd204a5"
+  },
+  {
+   "uri": "spotify:track:0zIAV4bCfP2SrihxJcZFAw",
+   "title": "Me Robaste El Sueño - Tambora",
+   "artist": "Martina Camargo",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048510d6eaca2dcb1aa88e9503e0c"
+  },
+  {
+   "uri": "spotify:track:4H6iPLgxZFJXkKuGjohmGi",
+   "title": "Dia de muertos México 2025",
+   "artist": "Otiyan",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851ee9e21e42c3925dcc5f9a876"
+  },
+  {
+   "uri": "spotify:track:4fn2fJjnuu5vxR2sRw5D5t",
+   "title": "Bemba Colora - Live",
+   "artist": "Celia Cruz",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485114612c506075aa573998ab37"
+  },
+  {
+   "uri": "spotify:track:6U7GUjtamt2P0LcFod1dBT",
+   "title": "Mas Que Nada",
+   "artist": "Sérgio Mendes, Black Eyed Peas",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851add74c8bfe883a9e31b242fa"
+  },
+  {
+   "uri": "spotify:track:6I3LXAGlKejmgxXloLPiGK",
+   "title": "A Mi Manera (Comme D'Habitude)",
+   "artist": "Gipsy Kings",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048516e7cb1429534f0d21133b714"
+  },
+  {
+   "uri": "spotify:track:2yvjjJrWzVzA2zg4VsoEmo",
+   "title": "La Carretera",
+   "artist": "Prince Royce",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485197d8bec3d2d22f13b5e55d03"
+  },
+  {
+   "uri": "spotify:track:5SudOD9R1Of6CsJVWZy6CQ",
+   "title": "Dardos",
+   "artist": "Romeo Santos, Prince Royce",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485191750ed467a5ecc14beaa03f"
+  },
+  {
+   "uri": "spotify:track:1DnhP8y8xdxhrg93hAf6sg",
+   "title": "Sin Limite Llegar",
+   "artist": "Otiyan",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511123bf62dd5550cd32e4cca9"
+  },
+  {
+   "uri": "spotify:track:4FHXsehfIbyPCJLP7fCnIF",
+   "title": "Ritmo",
+   "artist": "Raffa Fl",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c632710935419d8475d5c694"
+  },
+  {
+   "uri": "spotify:track:4h8K833uG6koTyiykjQKnp",
+   "title": "Sigue",
+   "artist": "Beny Jr, Morad, K y B",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851eb63a2f7274a563b3895b5aa"
+  },
+  {
+   "uri": "spotify:track:6I86RF3odBlcuZA9Vfjzeq",
+   "title": "Eres Mía",
+   "artist": "Romeo Santos",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851daf6b6b3f482dd7a24b3a6eb"
+  },
+  {
+   "uri": "spotify:track:50SSJV9VPpvO7bZwK5ZjRa",
+   "title": "Ayer La Vi (BPA26)",
+   "artist": "Juan Magán, Omar Montes",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b8132d21eac1628cbd2c0181"
+  },
+  {
+   "uri": "spotify:track:0VamAmertqIxKM5axPSkCy",
+   "title": "Bailando por Ahi",
+   "artist": "Juan Magán",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485195e21dcfb9cfcd8c145e4fe3"
+  },
+  {
+   "uri": "spotify:track:6xepovPqjvrkEw9Y5AMmTm",
+   "title": "Lambada - Original Version 1989",
+   "artist": "Kaoma",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485170a92681f8aff88714cb0296"
+  },
+  {
+   "uri": "spotify:track:0ZSqXcsGaxYm4ugUSED5rK",
+   "title": "Gata Only X Kompa",
+   "artist": "Auxrty, 725",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851ea0d138cfbbb0dbcf8108295"
+  },
+  {
+   "uri": "spotify:track:7iUtQNMRB8ZkKC4AmEuCJC",
+   "title": "LA FALDA",
+   "artist": "Myke Towers",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851754362398bd77e0347dbada3"
+  },
+  {
+   "uri": "spotify:track:6V4ntlX6608rd3Ec5SpVhj",
+   "title": "Berghain",
+   "artist": "ROSALÍA, Björk, Yves Tumor",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485108256748d3e6c3ed016cab16"
+  },
+  {
+   "uri": "spotify:track:36SJ7ZFx8J1f1RsewmUwMX",
+   "title": "Magalenha",
+   "artist": "Sérgio Mendes",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b415fc6505fe00219d017df4"
+  },
+  {
+   "uri": "spotify:track:0fea68AdmYNygeTGI4RC18",
+   "title": "LA CANCIÓN",
+   "artist": "J Balvin, Bad Bunny",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048514891d9b25d8919448388f3bb"
+  },
+  {
+   "uri": "spotify:track:7kqJYwslL9On4GkYviioFG",
+   "title": "Hotel California - Spanish Mix",
+   "artist": "Gipsy Kings",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048510523d4d8fc0843a7a10b2756"
+  },
+  {
+   "uri": "spotify:track:2nDLZMuPMvHzNtUY2e7nV3",
+   "title": "la luna enamorada",
+   "artist": "Kali Uchis",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048516cf3b757ee6d986fdca8162a"
+  },
+  {
+   "uri": "spotify:track:2HafqoJbgXdtjwCOvNEF14",
+   "title": "Si No Estás",
+   "artist": "Íñigo Quintero",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c0a5c14b34a02f242af03359"
+  },
+  {
+   "uri": "spotify:track:7MVIfkyzuUmQ716j8U7yGR",
+   "title": "Rara Vez",
+   "artist": "Milo j, Taiu",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851591c9792502c7e80778de64b"
+  },
+  {
+   "uri": "spotify:track:3aZxnqYFM8UI2jLgUD3B2a",
+   "title": "San Lucas",
+   "artist": "Kevin Kaarl",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c56f3c3892eb0ff13b66fcc8"
+  },
+  {
+   "uri": "spotify:track:3sc0Wv64rOuIRVkQO7rrer",
+   "title": "Bajo De La Piel",
+   "artist": "Milo j",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511df4a6df45ab77ef61e2e1ff"
+  },
+  {
+   "uri": "spotify:track:3loaUAm2jy8iq7l5daYffy",
+   "title": "With Me",
+   "artist": "Faus K",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485169082b5dbeea9481c1a4a45c"
+  },
+  {
+   "uri": "spotify:track:4ANiU4F1SjAwhTlVUEisON",
+   "title": "Solifican12 - Live from NPR's Tiny Desk",
+   "artist": "Milo j",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c8f8132711acf5182c76a41a"
+  },
+  {
+   "uri": "spotify:track:44SDjp8GB8DAmd2NTc9rIp",
+   "title": "TIERRA ZANTA - Red Bull Symphonic",
+   "artist": "Trueno, Milo j",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485136d6d38ef85573087d7e84e9"
+  },
+  {
+   "uri": "spotify:track:2YaOGEaBCoISE521kunnyK",
+   "title": "Luciérnagas",
+   "artist": "Milo j, Silvio Rodríguez",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511df4a6df45ab77ef61e2e1ff"
+  },
+  {
+   "uri": "spotify:track:4SW9gHnW8NfKOdqmh0ij45",
+   "title": "Fruto",
+   "artist": "Bizarrap, Milo j",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485144fa31a89a1e549f74908a81"
+  },
+  {
+   "uri": "spotify:track:7FwSZyO5ynlN0OJGVOjE6k",
+   "title": "El Bolero",
+   "artist": "Yami Safdie, Milo j",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f391d8c965fdf26a6b0d592f"
+  },
+  {
+   "uri": "spotify:track:0psq5Vtrp20vhX5kGZu2RO",
+   "title": "Recordé",
+   "artist": "Milo j",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511df4a6df45ab77ef61e2e1ff"
+  },
+  {
+   "uri": "spotify:track:4aDbrgm1ZaebS1Bb2dOXac",
+   "title": "Niño",
+   "artist": "Milo j",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511df4a6df45ab77ef61e2e1ff"
+  },
+  {
+   "uri": "spotify:track:4GKm1QaEr1tqJwUM0EsUl3",
+   "title": "Ama De Mi Sol",
+   "artist": "Milo j",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511df4a6df45ab77ef61e2e1ff"
+  },
+  {
+   "uri": "spotify:track:5Iu46UfunYa0I5CFGAW59y",
+   "title": "PUMAS",
+   "artist": "Trueno, Milo j",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048516f568261be22bda6f5b1aa49"
+  },
+  {
+   "uri": "spotify:track:2MY8gA419I34WfMDjcwUdu",
+   "title": "Abreme la Puerta",
+   "artist": "El Barrio",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851914dbbd3bb746adaff82e438"
+  },
+  {
+   "uri": "spotify:track:6tt6JnKerLnOL0oez9QPqS",
+   "title": "OLIMPO",
+   "artist": "Milo j",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485199a66dbad79409a0ce37ae7b"
+  },
+  {
+   "uri": "spotify:track:0aPs3kmiqmt9QG7gWXdefA",
+   "title": "No soy Eterno",
+   "artist": "Bizarrap, Milo j",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485144fa31a89a1e549f74908a81"
+  },
+  {
+   "uri": "spotify:track:6aommJFM8i3iT4inKuDSXh",
+   "title": "Chachachá",
+   "artist": "Jósean Log",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a8659bf75fee7dc8c01afc67"
+  },
+  {
+   "uri": "spotify:track:1Mpm9ZbjqLG4D4wVcTuNly",
+   "title": "Quedate Luna",
+   "artist": "Trinix, Natalia Doco",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511193e0a860616a3260169c94"
+  },
+  {
+   "uri": "spotify:track:5jgmQkVypORb3enASCxjYs",
+   "title": "Gil",
+   "artist": "Milo j, Trueno",
+   "tags": [
+    "latin"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511df4a6df45ab77ef61e2e1ff"
+  },
+  {
+   "uri": "spotify:track:79zvVrn65ksbiGQxrtV4I5",
+   "title": "Guaya Guaya",
+   "artist": "Don Omar",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048514c22257156b1234fc0169b1f"
+  },
+  {
+   "uri": "spotify:track:228BxWXUYQPJrJYHDLOHkj",
+   "title": "Gasolina",
+   "artist": "Daddy Yankee",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048516bdcdf82ecce36bff808a40c"
+  },
+  {
+   "uri": "spotify:track:5496lks6V3fh1mZAB6IAap",
+   "title": "Alibi (with Pabllo Vittar & Yseult)",
+   "artist": "Sevdaliza, Pabllo Vittar, Yseult",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048514ee35e37bc21fe929a4d3605"
+  },
+  {
+   "uri": "spotify:track:4zTSSrtsaVVjT3RZKQ1Gqn",
+   "title": "La Mamá de la Mamá",
+   "artist": "El Alfa, El Cherry Scom, CJ",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513242fdd0d5f5c1dfe49ce924"
+  },
+  {
+   "uri": "spotify:track:1BIXs6CdkPRLytuqoXs6XN",
+   "title": "4K",
+   "artist": "El Alfa, Darell, Noriel",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485134f87322d0e0b663ac8cb6d7"
+  },
+  {
+   "uri": "spotify:track:2H27WSgUMbuIpGW7epu0IP",
+   "title": "Coño",
+   "artist": "Puri, Jhorrmountain, Adje",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851ba9c8bcad8bcf8d663cf30e2"
+  },
+  {
+   "uri": "spotify:track:6Q4foUefrAyCt8VxJFML56",
+   "title": "Olha A Explosão",
+   "artist": "MC Kevinho",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513452d31d2ef8ce06f151a028"
+  },
+  {
+   "uri": "spotify:track:40a82F3K2UTbeoLlXXXZBd",
+   "title": "Lo Que Pasó, Pasó",
+   "artist": "Daddy Yankee",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485111b9999b620ef9bc0e957623"
+  },
+  {
+   "uri": "spotify:track:6J5kc12BW5HuP3d7C3vvx8",
+   "title": "EoO",
+   "artist": "Bad Bunny",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851bbd45c8d36e0e045ef640411"
+  },
+  {
+   "uri": "spotify:track:5Vwqy3CS2aCB6jcgm1qWfk",
+   "title": "Amore e Capoeira",
+   "artist": "Takagi & Ketra, Giusy Ferreri, Sean Kingston",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851ba7dd5529267c26d922d62b9"
+  },
+  {
+   "uri": "spotify:track:4Egb5xP6cniUx0kgZd5zLB",
+   "title": "Soy Yo",
+   "artist": "Bomba Estéreo",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a5b1ec7837ccce7aed577c6e"
+  },
+  {
+   "uri": "spotify:track:6zEgnpM0qYmHLDnh8WPejL",
+   "title": "Amarillo",
+   "artist": "J Balvin",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485135692baca45542527d742d0d"
+  },
+  {
+   "uri": "spotify:track:1dQ1NabpBdlusGB0fmk0cy",
+   "title": "Chu Chu Pamela",
+   "artist": "El Alfa",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048518944ce2644cc2e19beca7dd5"
+  },
+  {
+   "uri": "spotify:track:57nIGopzQKNFjAIK9JoFN8",
+   "title": "Freebow",
+   "artist": "El Shick",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485110feddb6e7bf5a87a4dd412b"
+  },
+  {
+   "uri": "spotify:track:12ajClWUHnrqZOeefJxVsU",
+   "title": "Te Recordaré Bailando",
+   "artist": "Don Omar",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048514c22257156b1234fc0169b1f"
+  },
+  {
+   "uri": "spotify:track:4phvdPGXE8MGXsTBhqB5ht",
+   "title": "Suave (Remix)",
+   "artist": "El Alfa, Bryant Myers, Jon Z, Miky Woodz, Noriel, Plan B",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048516032996512ae7971a32777b9"
+  },
+  {
+   "uri": "spotify:track:2AY1UAimvTqjJC8vDJsOyy",
+   "title": "Mayores",
+   "artist": "Becky G, Bad Bunny",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851d7ce6f9b0a15181635a933d9"
+  },
+  {
+   "uri": "spotify:track:2KrQbq3aqGOFGnkTKnN2XA",
+   "title": "LATINA FOREVA",
+   "artist": "KAROL G",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048516c0294796e2ee5cf87a47b5f"
+  },
+  {
+   "uri": "spotify:track:4VXNVWptVOKtjWCOG9DxTt",
+   "title": "Amanece - House Remix",
+   "artist": "Santi Dome",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f7fbdbb6c1f9881a67aa539f"
+  },
+  {
+   "uri": "spotify:track:1agLiWjSBYSTsKZLudOunC",
+   "title": "Shake Body",
+   "artist": "Skales",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048514a2d6cfc6ce8e573f1a0e5e1"
+  },
+  {
+   "uri": "spotify:track:79IBoMfFn67UI15YkP1FSp",
+   "title": "EL RITMO QUE NOS UNE - feat. Selección Colombia",
+   "artist": "Ryan Castro, SOG",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485100699e1eb021061d5cc06643"
+  },
+  {
+   "uri": "spotify:track:5jFA0f4ZDGLbQP4nxzL8D4",
+   "title": "HAY LUPITA",
+   "artist": "Lomiiel",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851bdd9200ece04b83fe196978e"
+  },
+  {
+   "uri": "spotify:track:5UcVIU1tsbN7ZsOSpR8AFD",
+   "title": "Y Que Fue?",
+   "artist": "Don Miguelo",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f84ac9a57d80efd18e42fa72"
+  },
+  {
+   "uri": "spotify:track:46u1HHsZmzxCfZAmGiKCst",
+   "title": "LAMBADA (AFRO)",
+   "artist": "Yas Cepeda",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485119a15278a60294d161a5a7e7"
+  },
+  {
+   "uri": "spotify:track:1Zxlcq1l9SXZtGHzYuv0fs",
+   "title": "Una Chica Good",
+   "artist": "Chaki Bley",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851e87307d4d0149c7277007aca"
+  },
+  {
+   "uri": "spotify:track:2Kx9AfJPaJib9DwAdDYdB9",
+   "title": "BOMBASTIK<3",
+   "artist": "Ryan Castro, Blaiz Fayah, Tribal Kush",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485133dba85c0860b77b79b9b12a"
+  },
+  {
+   "uri": "spotify:track:1mIntkEn4Byki6QsqaCEvI",
+   "title": "Ella Quiere Hmm",
+   "artist": "DJ Yayo, Leka el Poeta, Mishell Master Boy",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485176ea7a522d7ecc71498db57d"
+  },
+  {
+   "uri": "spotify:track:0xJFWROBNTBL4sKEuA5pm6",
+   "title": "Guatauba",
+   "artist": "Plan B",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c431ed1bca87fbb3ddf1535f"
+  },
+  {
+   "uri": "spotify:track:0UvZcEfpzVyx47QsRbjyBz",
+   "title": "El Apagón",
+   "artist": "Bad Bunny",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485149d694203245f241a1bcaa72"
+  },
+  {
+   "uri": "spotify:track:2GcjfckZexh9wRRjg9KtQG",
+   "title": "Tiburon",
+   "artist": "Proyecto Uno",
+   "tags": [
+    "reggaeton"
+   ],
+   "image": "https://i.scdn.co/image/d654431c3b6825f573dbe5ccf0e9b1e9ab3e987b"
+  },
+  {
+   "uri": "spotify:track:1zneM1cLjM6w8BFmukl2Lr",
+   "title": "Fuck You",
+   "artist": "CeeLo Green",
+   "tags": [
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851e0e33df58a7b008049dbefde"
+  },
+  {
+   "uri": "spotify:track:0Z2J91b2iTGLVTZC4fKgxf",
+   "title": "Hit 'Em Up - Single Version",
+   "artist": "2Pac, Outlawz",
+   "tags": [
+    "songs to sing your heart out",
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851d81a092eb373ded457d94eec"
+  },
+  {
+   "uri": "spotify:track:6glsMWIMIxQ4BedzLqGVi4",
+   "title": "So Fresh, So Clean",
+   "artist": "Outkast",
+   "tags": [
+    "songs to sing your heart out",
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851153b3d6495031cb813a7451c"
+  },
+  {
+   "uri": "spotify:track:4YA5g2UpNLmdql8fdrhlwY",
+   "title": "Let Me Blow Ya Mind",
+   "artist": "Eve, Gwen Stefani",
+   "tags": [
+    "songs to sing your heart out",
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048512dd8a31709137799f5c937f2"
+  },
+  {
+   "uri": "spotify:track:3dPQuX8Gs42Y7b454ybpMR",
+   "title": "Seven Nation Army",
+   "artist": "The White Stripes",
+   "tags": [
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517028981d09d2e5833c9c78ad"
+  },
+  {
+   "uri": "spotify:track:5fdhThPDe6jQQDqCyWrdAn",
+   "title": "Jolene",
+   "artist": "Dolly Parton",
+   "tags": [
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485114021e9ab9da5813bc6791cb"
+  },
+  {
+   "uri": "spotify:track:1LI7vkkJ5EKLl6MpZBWZF2",
+   "title": "Respect",
+   "artist": "Aretha Franklin",
+   "tags": [
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851cf07c491dbf8cb2c314b4dae"
+  },
+  {
+   "uri": "spotify:track:3yfqSUWxFvZELEM4PmlwIR",
+   "title": "The Real Slim Shady",
+   "artist": "Eminem",
+   "tags": [
+    "songs to sing your heart out",
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851dbb3dd82da45b7d7f31b1b42"
+  },
+  {
+   "uri": "spotify:track:60gmGjgh248Elj8xTMdJsA",
+   "title": "Back To Black",
+   "artist": "Amy Winehouse",
+   "tags": [
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851eb58cc91f740bda393b88b34"
+  },
+  {
+   "uri": "spotify:track:1uUs2rFyx5cSfarZ3Qaftg",
+   "title": "He Won't Go",
+   "artist": "Adele",
+   "tags": [
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851ba764098164f221484bcc309"
+  },
+  {
+   "uri": "spotify:track:0iO2iCAjtX0t5duvczNQt6",
+   "title": "Oscar Winning Tears.",
+   "artist": "RAYE",
+   "tags": [
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485194e5237ce925531dbb38e75f"
+  },
+  {
+   "uri": "spotify:track:09HgcZWmcHBnRRsFhbhIZp",
+   "title": "Blaulicht (Remix)",
+   "artist": "Nate57",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851332b02386d19c30f3c296cac"
+  },
+  {
+   "uri": "spotify:track:07sj5IG2GGFg7Z3uPJeMKB",
+   "title": "Dä Boss",
+   "artist": "XEN",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048515a1e7d32795da6d6db4bb779"
+  },
+  {
+   "uri": "spotify:track:5UFbfXuj4TjirzmcvTFBBy",
+   "title": "Bad Chick",
+   "artist": "CRO",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a9a40262d12da7729ca2deab"
+  },
+  {
+   "uri": "spotify:track:4h6UIDvGWTYZvu4BLf2GpO",
+   "title": "Von Party zu Party",
+   "artist": "SXTN",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513339cc5ec85884a26e6ab9af"
+  },
+  {
+   "uri": "spotify:track:5peJfpkLPMilv44VqUa2AS",
+   "title": "Bongzimmer",
+   "artist": "SXTN",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513339cc5ec85884a26e6ab9af"
+  },
+  {
+   "uri": "spotify:track:3OSjGvo7Cv04JTfZaXnZaL",
+   "title": "Fotzen im Club",
+   "artist": "SXTN",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c81f541136786b924824153a"
+  },
+  {
+   "uri": "spotify:track:3KGG2P5vn1Lg6tS3z6W6e8",
+   "title": "Ständer",
+   "artist": "SXTN",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513339cc5ec85884a26e6ab9af"
+  },
+  {
+   "uri": "spotify:track:3AzVdNe7tCYbjjRzQyVLbN",
+   "title": "Bilder im Kopf",
+   "artist": "Sido",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851dfbcbe30c3cc0aab5d6e7c9a"
+  },
+  {
+   "uri": "spotify:track:0pQr5WsobmdZHnuObT0sc2",
+   "title": "Astronaut",
+   "artist": "Sido, Andreas Bourani",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517ee9784308ce612bb01a88ab"
+  },
+  {
+   "uri": "spotify:track:1KXDbhj8PUnHnBbPHDZdBV",
+   "title": "Lieder",
+   "artist": "Adel Tawil",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517f722ab75bbf038dcbe7fa76"
+  },
+  {
+   "uri": "spotify:track:3iFsdb71xztvfegAkH2tAL",
+   "title": "Monsta",
+   "artist": "Culcha Candela",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485141ad42b62206835dffb4cb61"
+  },
+  {
+   "uri": "spotify:track:1mrsNUOIsdCgT5SCGXCOaP",
+   "title": "Leck Sibbi",
+   "artist": "Nimo",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851190f0df342cd071dcb67f8db"
+  },
+  {
+   "uri": "spotify:track:3cLXgIlvugVKpWBmO5v9oy",
+   "title": "Nullkommaneun",
+   "artist": "SSIO",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a0bd113bf296b83276d1372d"
+  },
+  {
+   "uri": "spotify:track:7JGggKJh6PwN25EZhIoIxJ",
+   "title": "Fiona",
+   "artist": "zehdwg, dusy, basi",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851574793f8afd6e6e38c2ee496"
+  },
+  {
+   "uri": "spotify:track:35DkXhxqTMiQB582tfjowU",
+   "title": "Powerade",
+   "artist": "Ion Miles, SIRA, BHZ",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b6b490ff6e837ce4a311c6b4"
+  },
+  {
+   "uri": "spotify:track:3BRSgDlShzyigvcKnB3L0c",
+   "title": "Mädchen auf dem Pferd (feat. Fabian Buch)",
+   "artist": "Bibi und Tina, Peter Plate, Ulf Leo Sommer, Fabian Buch",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851cb61fde58bedabeb934caa09"
+  },
+  {
+   "uri": "spotify:track:5RfxjgQMne0dRNiORcLtMg",
+   "title": "Wolke 4",
+   "artist": "Philipp Dittberner, Marv",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485131394a3512443021cb68f0ef"
+  },
+  {
+   "uri": "spotify:track:5fd1GyTbdGkWK3klwlvRp3",
+   "title": "Von den fernen Bergen",
+   "artist": "Ali As, SXTN",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851e907b8e9f0dad0063a9d6d05"
+  },
+  {
+   "uri": "spotify:track:76vzW941WbfYjAp7SusKIj",
+   "title": "Whatever - +1",
+   "artist": "CRO",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a5ffcbc04bb300d434b2d3ff"
+  },
+  {
+   "uri": "spotify:track:4Bj3usjRTckEJARO0dLbDf",
+   "title": "Kokain",
+   "artist": "Bonez MC, RAF Camora, Gzuz",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851ebd4538e6787f7d7950d663d"
+  },
+  {
+   "uri": "spotify:track:0k87e9wk6NOxApPk8nn0hA",
+   "title": "TANZBEIN (schepper-edit)",
+   "artist": "$OHO BANI, Ericson",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851931a91b2466b7d3455e145a9"
+  },
+  {
+   "uri": "spotify:track:3ipHHlBKyKyNLWUWqVRzz9",
+   "title": "PAMELA",
+   "artist": "$OHO BANI, Ericson",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851931a91b2466b7d3455e145a9"
+  },
+  {
+   "uri": "spotify:track:0zr3HNmzcExUIP9DRYRSyM",
+   "title": "INZIDANCE",
+   "artist": "$OHO BANI, Longus Mongus",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851152b068ac270a266654bb14c"
+  },
+  {
+   "uri": "spotify:track:5U8jvRKKzcc3XjBB2CNZaZ",
+   "title": "LID",
+   "artist": "LACAZETTE",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851462b8a73bee9920d67b896b0"
+  },
+  {
+   "uri": "spotify:track:4aGOdufHyP4ItAvq9d903s",
+   "title": "Mein Akh - Remix",
+   "artist": "Nizi19",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851dc9f98ee2954ff99fc6d9934"
+  },
+  {
+   "uri": "spotify:track:5xX8yrsd5UjOJcRq4VmXop",
+   "title": "PIZZA SALAMI",
+   "artist": "Bonez MC, LX, DeeVoe",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851033a1581a2666f1e9b857977"
+  },
+  {
+   "uri": "spotify:track:3YXqtLdFeAiYAMPemPJWXs",
+   "title": "Schlechtes Vorbild",
+   "artist": "Sido",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048516d7af97ad2aa4e3ba125dc28"
+  },
+  {
+   "uri": "spotify:track:7BfRyF3eUgZxXBmt01PBZY",
+   "title": "ATZENMODUS",
+   "artist": "BHZ, Ion Miles, Monk, Dead Dawg, Big Pat, Longus Mongus",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485150e71409c87a789c6b9f5c01"
+  },
+  {
+   "uri": "spotify:track:3wlFVKpDLDADlWXTNl9gGN",
+   "title": "Crash Dummy",
+   "artist": "BHZ, Monk, Ion Miles",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851d0b1218efa41ad770dfaffd0"
+  },
+  {
+   "uri": "spotify:track:02IQkBygWc4YaAnanivDcA",
+   "title": "ABC (feat. Ion Miles)",
+   "artist": "BHZ, Monk, Ion Miles",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048510b44338e8cb895f1b5a886bc"
+  },
+  {
+   "uri": "spotify:track:7pbU4vJyxiVvDSPmQ2FDf8",
+   "title": "Bier",
+   "artist": "102 Boyz, BHZ",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851e25eea1cf6b5da7d5dcc1c0a"
+  },
+  {
+   "uri": "spotify:track:6Sf7lbstyKeEr2e95oF4Qj",
+   "title": "halb 8",
+   "artist": "$OHO BANI",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048519f7927aa3ef34d0db2d68bd0"
+  },
+  {
+   "uri": "spotify:track:58ajuhmE57wb3AIHyer4EA",
+   "title": "Hips Don’t Lie (feat. Lugatti)",
+   "artist": "$OHO BANI, Lugatti",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851adbf981153bca8015489b70a"
+  },
+  {
+   "uri": "spotify:track:1X40NpgM6xdSy4oW0iOBIi",
+   "title": "Zwei Eins Zwei",
+   "artist": "XAVER, Dead Dawg, Whitey",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517e030f6930a372744597da4f"
+  },
+  {
+   "uri": "spotify:track:1ZQdvTmo5eSs7N2LRQQSwa",
+   "title": "Augen auf",
+   "artist": "Sido",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a681daac3504d386001e2f55"
+  },
+  {
+   "uri": "spotify:track:6IMyz7eNbGhmDrgdelmqgB",
+   "title": "Bauchnabelpiercing",
+   "artist": "$ONO$ CLIQ, Drunken Masters, Jonko2x, Radrik Gee",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851d55a6a70298b889f1fa98105"
+  },
+  {
+   "uri": "spotify:track:1qfwmUz3Zj5WkLoAHXgskK",
+   "title": "Augenblick",
+   "artist": "Pashanim",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f3a40de140573a3d70b6eaf4"
+  },
+  {
+   "uri": "spotify:track:4Ldpw50XTslcoM3o7VsREE",
+   "title": "Brusthaare",
+   "artist": "Plusmacher",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b3c50900b82f369b1871f5e0"
+  },
+  {
+   "uri": "spotify:track:6oHDvarQSp0mf5AD1SyNH0",
+   "title": "Lieblingsmensch",
+   "artist": "Namika",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a19efa7acdbf83343c2bfec0"
+  },
+  {
+   "uri": "spotify:track:0gThlZWwZWkDqRKGOz2CN1",
+   "title": "Angels Sippen",
+   "artist": "Symba",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c8df2a4ca230a67977b89543"
+  },
+  {
+   "uri": "spotify:track:7A8hHtHU5SaQ5xaySOTmrd",
+   "title": "Ein Teil",
+   "artist": "CRO",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851435e1248d84f52709c56654b"
+  },
+  {
+   "uri": "spotify:track:5kyGT74Obu6yZCqtS6n442",
+   "title": "YO HABIB",
+   "artist": "$OHO BANI, Ericson",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851154f90a7ecb30b77a0dca50f"
+  },
+  {
+   "uri": "spotify:track:1wejQYwuYsKAX8QGnm0vOZ",
+   "title": "Mani Matter Flow",
+   "artist": "MAS",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048512dd8bcec46f5bb3e345de53e"
+  },
+  {
+   "uri": "spotify:track:4eJqzRN15DabYK4byfWghD",
+   "title": "Je ne parle pas français",
+   "artist": "Namika",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485163f705c9659121b74d6c46cd"
+  },
+  {
+   "uri": "spotify:track:55IGU1WWrWPHQuRmWwdPfC",
+   "title": "Goldjunge",
+   "artist": "Sido",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513a7e777a0025fdf2a03d7741"
+  },
+  {
+   "uri": "spotify:track:3LHkhjbz9QF56TmxHcmhbF",
+   "title": "Lady",
+   "artist": "Booz",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485198031c68156e7ffeb8a2e7c9"
+  },
+  {
+   "uri": "spotify:track:4t2d8NWMyaG0rikCNdObkv",
+   "title": "VOODOO",
+   "artist": "$OHO BANI, Ericson",
+   "tags": [
+    "dütschi lieder"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851931a91b2466b7d3455e145a9"
+  },
+  {
+   "uri": "spotify:track:1YQ7BbJR8HqAolfprvxGKu",
+   "title": "Notorious B.I.G. (feat. Lil' Kim & Puff Daddy) - 2005 Remaster",
+   "artist": "The Notorious B.I.G., Lil' Kim, Diddy",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a136f71553f34d930b43f7bb"
+  },
+  {
+   "uri": "spotify:track:6Tsu3OsuMz4KEGKbOYd6A0",
+   "title": "Hypnotize - 2007 Remaster",
+   "artist": "The Notorious B.I.G.",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851639fea4197e676cfe9512e04"
+  },
+  {
+   "uri": "spotify:track:7nYvUtkQMx1v80S2FH2s9J",
+   "title": "Regulate",
+   "artist": "Warren G, Nate Dogg",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f6b9b62ea130943d371b69ef"
+  },
+  {
+   "uri": "spotify:track:2Ja3UauMDeQnq4sI8a64Ys",
+   "title": "Affirmative Action (feat. AZ, Cormega & Foxy Brown)",
+   "artist": "Nas, AZ, Cormega, Foxy Brown",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851886d823ecbfcbe661a6b0ab9"
+  },
+  {
+   "uri": "spotify:track:5zwz05jkQVT68CjUpPwFZe",
+   "title": "N.Y. State of Mind",
+   "artist": "Nas",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851610fa6b7a0fd4961cf7dc2b0"
+  },
+  {
+   "uri": "spotify:track:119c93MHjrDLJTApCVGpvx",
+   "title": "C.R.E.A.M. (Cash Rules Everything Around Me)",
+   "artist": "Wu-Tang Clan",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048515901aaa980d3e714bf01171c"
+  },
+  {
+   "uri": "spotify:track:5FvlQZTm4eOGeUiAB1bKc9",
+   "title": "No Vaseline",
+   "artist": "Ice Cube",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851629f765496596c612e2ed7fd"
+  },
+  {
+   "uri": "spotify:track:1ozdRCYFVt8Ui0dba1520D",
+   "title": "Notorious Thugs (feat. Bone Thugs-n-Harmony) - 2007 Remaster",
+   "artist": "The Notorious B.I.G., Bone Thugs-N-Harmony",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851639fea4197e676cfe9512e04"
+  },
+  {
+   "uri": "spotify:track:00i2HU7TEzzftShjRrDSEF",
+   "title": "Changes",
+   "artist": "2Pac, Talent",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c1c10d28c1887c2bb1f6b2fa"
+  },
+  {
+   "uri": "spotify:track:2b7FqlHc3JrzlYtGEkzq22",
+   "title": "Juicy - 2007 Remaster",
+   "artist": "The Notorious B.I.G.",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851639fea4197e676cfe9512e04"
+  },
+  {
+   "uri": "spotify:track:2GrOq1y5gksYrqkc8Jzl9T",
+   "title": "It Was A Good Day",
+   "artist": "Ice Cube",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485155af7e0cd246a50f8cd15194"
+  },
+  {
+   "uri": "spotify:track:33ZXjLCpiINn8eQIDYEPTD",
+   "title": "Shook Ones, Pt. II",
+   "artist": "Mobb Deep",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513789f564b75140c1fd2228cc"
+  },
+  {
+   "uri": "spotify:track:2Z6I3youZAlfRvsyzJAGQA",
+   "title": "Only God Can Judge Me (ft. Rappin' 4-Tay)",
+   "artist": "2Pac, Rappin' 4-Tay",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851ae9a8fcf55d7d74ca02c1e66"
+  },
+  {
+   "uri": "spotify:track:7lQWRAjyhTpCWFC0jmclT4",
+   "title": "Gangsta's Paradise",
+   "artist": "Coolio, L.V.",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517632fe25cd368dc205927f0c"
+  },
+  {
+   "uri": "spotify:track:3gY6tiCNsuVi6s8kPV6aQg",
+   "title": "Nas Is Like",
+   "artist": "Nas",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851e80a5aa8d7224edc04b1dc28"
+  },
+  {
+   "uri": "spotify:track:6tDxrq4FxEL2q15y37tXT9",
+   "title": "Dear Mama",
+   "artist": "2Pac",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485104b9ab6bd4bf6a350ba902ea"
+  },
+  {
+   "uri": "spotify:track:67ncYmW29pNJJY2yXuLPwT",
+   "title": "You Know How We Do It",
+   "artist": "Ice Cube",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485155af7e0cd246a50f8cd15194"
+  },
+  {
+   "uri": "spotify:track:3G0yz3DZn3lfraledmBCT0",
+   "title": "P.I.M.P.",
+   "artist": "50 Cent",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851d843fabb75fef14010e30cae"
+  },
+  {
+   "uri": "spotify:track:6ltPEsP4edATzvinHOzvk2",
+   "title": "Still D.R.E.",
+   "artist": "Dr. Dre, Snoop Dogg",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513449d887852d1b156092491a"
+  },
+  {
+   "uri": "spotify:track:3jFTsobEff1Cz8DlIAisYY",
+   "title": "You Know How We Do It - Remastered",
+   "artist": "Ice Cube",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485131d52784359f2714da4da74b"
+  },
+  {
+   "uri": "spotify:track:3ssX20QT5c3nA9wk78V1LQ",
+   "title": "Ambitionz Az A Ridah",
+   "artist": "2Pac",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a786ad0992cfe0b2719729bf"
+  },
+  {
+   "uri": "spotify:track:75xfOAv01A3RwBd1gZyLU8",
+   "title": "Disco Inferno",
+   "artist": "50 Cent",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485191bcf08238602bd2206d8f0e"
+  },
+  {
+   "uri": "spotify:track:20LxTsa6936zOlzTWqoPVt",
+   "title": "The Next Episode",
+   "artist": "Dr. Dre, Snoop Dogg",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513449d887852d1b156092491a"
+  },
+  {
+   "uri": "spotify:track:7lQ8MOhq6IN2w8EYcFNSUk",
+   "title": "Without Me",
+   "artist": "Eminem",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048516ca5c90113b30c3c43ffb8f4"
+  },
+  {
+   "uri": "spotify:track:6l4wMAXzI8RxIysQMYZY0w",
+   "title": "How I Could Just Kill a Man",
+   "artist": "Cypress Hill",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485117a47aeb3cf86d4b85825345"
+  },
+  {
+   "uri": "spotify:track:0QMHVTnrFTQJoaqmkdsKhT",
+   "title": "I Wish - Radio Edit",
+   "artist": "Skee-Lo",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048515e2bca5e5a3f48064f2300be"
+  },
+  {
+   "uri": "spotify:track:67IvfvAMYQzJEeHopvwMMW",
+   "title": "Simon Says",
+   "artist": "Pharoahe Monch",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048510110f5b07234c3961e71f97c"
+  },
+  {
+   "uri": "spotify:track:3Y6XWs8xMlCngyIxNOFnsp",
+   "title": "Sound of da Police",
+   "artist": "KRS-One",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851db6b0860c8fc65d67c76775f"
+  },
+  {
+   "uri": "spotify:track:2TjDg243tjjPSnmfKJyw2r",
+   "title": "Hit 'em Up",
+   "artist": "2Pac",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485172d9dddcbd6379f0cbc85762"
+  },
+  {
+   "uri": "spotify:track:2dqO8QFTNUlev2VmCnK5IO",
+   "title": "You Can't Hide, You Can't Run",
+   "artist": "Dilated Peoples",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b5527b3bf5910db2323923f6"
+  },
+  {
+   "uri": "spotify:track:7N1Vjtzr1lmmCW9iasQ8YO",
+   "title": "Survival of the Fittest",
+   "artist": "Mobb Deep",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513789f564b75140c1fd2228cc"
+  },
+  {
+   "uri": "spotify:track:2Bhqg1ONbtcFBTR96H7oQw",
+   "title": "Illusions - Harpsichord Mix",
+   "artist": "Cypress Hill",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048518308e5db7b3625e2dbfdfe40"
+  },
+  {
+   "uri": "spotify:track:6kUaRtXf19fu5IQWjmwsEJ",
+   "title": "Venom - Remix",
+   "artist": "Eminem",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851eec04d194051bbdb926922b0"
+  },
+  {
+   "uri": "spotify:track:70FCugJxa7XW04Np6iYJdI",
+   "title": "21 Questions",
+   "artist": "50 Cent, Nate Dogg",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851d843fabb75fef14010e30cae"
+  },
+  {
+   "uri": "spotify:track:5xl5582IihbEZAnfj0xyso",
+   "title": "Straight Up",
+   "artist": "Paula Abdul",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851cb3cea7439a97660b3aedb8c"
+  },
+  {
+   "uri": "spotify:track:5sNESr6pQfIhL3krM8CtZn",
+   "title": "Numb / Encore",
+   "artist": "JAŸ-Z, Linkin Park",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517282412ad025c14f7039f516"
+  },
+  {
+   "uri": "spotify:track:6JymsaWDHk2Yj4e0yNBIFH",
+   "title": "Jump Around",
+   "artist": "House Of Pain",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c9f143444515b5106b0e4de5"
+  },
+  {
+   "uri": "spotify:track:1iQ5E4z6CJ38dIzvMI9Wdo",
+   "title": "The Watcher",
+   "artist": "Dr. Dre, Eminem, Knoc-Turn'al",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048519b19c107109de740bad72df5"
+  },
+  {
+   "uri": "spotify:track:0XRbYXQUymj9SJkrr8YK5B",
+   "title": "Keep Ya Head Up",
+   "artist": "2Pac",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517f6f6c9e4b492a3d7e910d82"
+  },
+  {
+   "uri": "spotify:track:0EZMXJMWf0tLKRWwCiA6Sx",
+   "title": "Let's Get High",
+   "artist": "Dr. Dre, Hittman, Ms. Roq, Kurupt",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048519b19c107109de740bad72df5"
+  },
+  {
+   "uri": "spotify:track:7KZs2C1UGjrIfVXXuvtb20",
+   "title": "Talking To My Diary",
+   "artist": "Dr. Dre",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048512fc5548485c214ab53477a96"
+  },
+  {
+   "uri": "spotify:track:3aw9iWUQ3VrPQltgwvN9Xu",
+   "title": "Family Affair",
+   "artist": "Mary J. Blige",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851096a7fc9668305db9d3175fc"
+  },
+  {
+   "uri": "spotify:track:6LwrEZNkvFTOypNwSLjuaJ",
+   "title": "2 Of Amerikaz Most Wanted (ft. Snoop Doggy Dogg)",
+   "artist": "2Pac, Snoop Dogg",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851073aebff28f79959d2543596"
+  },
+  {
+   "uri": "spotify:track:7BMO7O7ImjV8HNTH74Tshv",
+   "title": "Cleanin' Out My Closet",
+   "artist": "Eminem",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048516ca5c90113b30c3c43ffb8f4"
+  },
+  {
+   "uri": "spotify:track:5Z01UMMf7V1o0MzF86s6WJ",
+   "title": "Lose Yourself",
+   "artist": "Eminem",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851eab40fc794b88b9d1e012578"
+  },
+  {
+   "uri": "spotify:track:6RUpJeXT6U4SPEafnr9Wr7",
+   "title": "Where The Hood At",
+   "artist": "DMX",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b6afa5d2bfa63cb0eaa386b1"
+  },
+  {
+   "uri": "spotify:track:2alijxLnR0RCiJ5JvzhDuT",
+   "title": "Wet - Snoop Dogg vs David Guetta Remix",
+   "artist": "Snoop Dogg, David Guetta",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851e7000f5e6d025f6154880b3b"
+  },
+  {
+   "uri": "spotify:track:68Dni7IE4VyPkTOH9mRWHr",
+   "title": "No Role Modelz",
+   "artist": "J. Cole",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c6e0948bbb0681ff29cdbae8"
+  },
+  {
+   "uri": "spotify:track:2g8HN35AnVGIk7B8yMucww",
+   "title": "Big Poppa - 2005 Remaster",
+   "artist": "The Notorious B.I.G.",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048510f51e29700232d57fe8a0830"
+  },
+  {
+   "uri": "spotify:track:3bOvAqhaZNSWpGVIvHEx8B",
+   "title": "Everyday Struggle - 2005 Remaster",
+   "artist": "The Notorious B.I.G.",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048510f51e29700232d57fe8a0830"
+  },
+  {
+   "uri": "spotify:track:42qK1JWm8fDy3qHZbIZNuQ",
+   "title": "Purple",
+   "artist": "Nas",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851267e806f40829db77ac0827b"
+  },
+  {
+   "uri": "spotify:track:4dh34dyav8M5jCN3yidn8Z",
+   "title": "Big Weenie",
+   "artist": "Eminem",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511bec21e57fff76db49e15a70"
+  },
+  {
+   "uri": "spotify:track:1SWVDBtw6h3tm9OehOkDhv",
+   "title": "What's The Difference",
+   "artist": "Dr. Dre, Eminem, Xzibit",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048519b19c107109de740bad72df5"
+  },
+  {
+   "uri": "spotify:track:3eGBESLT08agei7veoLLlz",
+   "title": "Straight Outta Compton - Extended Mix / Edit",
+   "artist": "N.W.A.",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851374a967dda0cd404061b0607"
+  },
+  {
+   "uri": "spotify:track:5H3B1WtZYGmyOYOXgQltKU",
+   "title": "Under The Influence",
+   "artist": "Eminem, D12",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851dbb3dd82da45b7d7f31b1b42"
+  },
+  {
+   "uri": "spotify:track:4xkOaSrkexMciUUogZKVTS",
+   "title": "Till I Collapse",
+   "artist": "Eminem, Nate Dogg",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048516ca5c90113b30c3c43ffb8f4"
+  },
+  {
+   "uri": "spotify:track:4woTEX1wYOTGDqNXuavlRC",
+   "title": "Superman",
+   "artist": "Eminem, Dina Rae",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048516ca5c90113b30c3c43ffb8f4"
+  },
+  {
+   "uri": "spotify:track:0fGh0trRN1xz3s41r7V5ce",
+   "title": "Shake That",
+   "artist": "Eminem, Nate Dogg",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851eab40fc794b88b9d1e012578"
+  },
+  {
+   "uri": "spotify:track:6MdqqkQ8sSC0WB4i8PyRuQ",
+   "title": "No Diggity",
+   "artist": "Blackstreet, Dr. Dre, Queen Pen",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485103ca37157b9ceefbe8fe225b"
+  },
+  {
+   "uri": "spotify:track:1EiLrPd8JMTcQUr1aLEUKi",
+   "title": "Work",
+   "artist": "Gang Starr",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513a76edacefe2e7a589222787"
+  },
+  {
+   "uri": "spotify:track:4INDiWSKvqSKDEu7mh8HFz",
+   "title": "Mo Money Mo Problems (feat. Puff Daddy & Mase) - 2014 Remaster",
+   "artist": "The Notorious B.I.G., Mase, Diddy",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851fde79b88e2a659c394c5ae30"
+  },
+  {
+   "uri": "spotify:track:7y5zXpTN4J7K0PngQYa655",
+   "title": "Tearz",
+   "artist": "Wu-Tang Clan",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048515901aaa980d3e714bf01171c"
+  },
+  {
+   "uri": "spotify:track:0g3HsMxZW63XgyhKZ6YoVB",
+   "title": "Method Man (feat. Method Man, Raekwon, GZA, RZA & Ghostface Killah)",
+   "artist": "Wu-Tang Clan, Method Man, Raekwon, GZA, RZA, Ghostface Killah",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048510f0b0557b1583e219357783c"
+  },
+  {
+   "uri": "spotify:track:5VA4Ispp52EA1sOqzMz3Av",
+   "title": "All I Want Is You (feat. J. Cole)",
+   "artist": "Miguel, J. Cole",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851d5a8395b0d80b8c48a5d851c"
+  },
+  {
+   "uri": "spotify:track:52riputZ4Vo5PG9MOSy6r5",
+   "title": "I Got Love",
+   "artist": "Nate Dogg",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048519f481503c07dd81ebfe003c9"
+  },
+  {
+   "uri": "spotify:track:7iXF2W9vKmDoGAhlHdpyIa",
+   "title": "Forgot About Dre",
+   "artist": "Dr. Dre, Eminem",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048519b19c107109de740bad72df5"
+  },
+  {
+   "uri": "spotify:track:0SwxuVBPfjqR2kCnpDDnqp",
+   "title": "Kool Aid & Frozen Pizza",
+   "artist": "Mac Miller",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048519d37f979163154904099eece"
+  },
+  {
+   "uri": "spotify:track:3ia3dJETSOllPsv3LJkE35",
+   "title": "California Love - Original Version",
+   "artist": "2Pac, Roger, Dr. Dre",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851d81a092eb373ded457d94eec"
+  },
+  {
+   "uri": "spotify:track:42ENIUbWw6VusXuB2VMhPx",
+   "title": "Round And Round - Remix",
+   "artist": "Jonell, Method Man",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485101a8a777b23f311cadada2d1"
+  },
+  {
+   "uri": "spotify:track:3GKL13lkM5nRc4zC1lIOrR",
+   "title": "Still Not a Player (feat. Joe) - Radio Version",
+   "artist": "Big Pun, Joe",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048518c7a8e68dc5c20bb72f713f2"
+  },
+  {
+   "uri": "spotify:track:3jaEmUzw0Nt4GcyPkWEDCi",
+   "title": "Stressed Out (feat. Faith Evans & Consequence)",
+   "artist": "A Tribe Called Quest, Faith Evans, Consequence",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851e3b93c08d98f92dc3ab0146a"
+  },
+  {
+   "uri": "spotify:track:0IVAlb0cFCH1cQ974iR1TU",
+   "title": "Ms. Fat Booty",
+   "artist": "Mos Def",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485189b56f56323925d57b38944d"
+  },
+  {
+   "uri": "spotify:track:7ppcidK9RFb8RZWIrurR6x",
+   "title": "Look In My Eyes",
+   "artist": "Obie Trice, Nate Dogg",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851eb252b9956a0ca5a38447060"
+  },
+  {
+   "uri": "spotify:track:7jLbTp3qZzah9kMIdW8e5M",
+   "title": "Ghetto Gospel",
+   "artist": "2Pac, Elton John",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485178c35340eac7e45824d47830"
+  },
+  {
+   "uri": "spotify:track:2wGSgTmgSF3xjRrHkTc25R",
+   "title": "Hate It Or Love It",
+   "artist": "The Game, 50 Cent",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b1d860ab1ba847e778b2796d"
+  },
+  {
+   "uri": "spotify:track:0xdYzkbBBfTevSyOJqWUSX",
+   "title": "Sky's the Limit (feat. 112) - 2014 Remaster",
+   "artist": "The Notorious B.I.G., 112",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851fde79b88e2a659c394c5ae30"
+  },
+  {
+   "uri": "spotify:track:6mcu7D7QuABVwUGDwovOEh",
+   "title": "If I Can't",
+   "artist": "50 Cent",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851d843fabb75fef14010e30cae"
+  },
+  {
+   "uri": "spotify:track:5w1ulRJl5p321f13AK7YC3",
+   "title": "Look to the Sun",
+   "artist": "Guru",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048519b3b4ff155667140833435b1"
+  },
+  {
+   "uri": "spotify:track:2eqk1XkdYPtXFW7r7Jefp4",
+   "title": "Sandking",
+   "artist": "Tele",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851bfb466c60d5fd8a531514c71"
+  },
+  {
+   "uri": "spotify:track:1NksXADBfllNiOkc2MoiZD",
+   "title": "why so blue?",
+   "artist": "is it sunday?",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851510f6287d89e32614d53117e"
+  },
+  {
+   "uri": "spotify:track:4mwQi413D8omgjFXRnaA4u",
+   "title": "WCID?",
+   "artist": "Ralphie Choo, mori",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851bba287cbfe8a1ac183919ca8"
+  },
+  {
+   "uri": "spotify:track:4uXNKxiJtYfuU7IKD6sEtr",
+   "title": "Rouge.",
+   "artist": "St-Amour, cezanne",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511c881ffcef2c7bec23070496"
+  },
+  {
+   "uri": "spotify:track:2CjCINQC9GwKJnkmxZM8X9",
+   "title": "Talk to me.",
+   "artist": "Bolden.",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851fe4ef4acffc7e283a400a2eb"
+  },
+  {
+   "uri": "spotify:track:6FgY0tpl4Jv714uPuAokeZ",
+   "title": "She's Unreal",
+   "artist": "Meat Beat Manifesto",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851abf72e8c7055b76e2b8621e1"
+  },
+  {
+   "uri": "spotify:track:35YyxFpE0ZTOoqFx5bADW8",
+   "title": "Nude",
+   "artist": "Radiohead",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851de3c04b5fc750b68899b20a9"
+  },
+  {
+   "uri": "spotify:track:0cfqYhY6B8PbGF9vaVNUeG",
+   "title": "Hits from the Bong",
+   "artist": "Cypress Hill",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c8d7445dbee75973efa970e8"
+  },
+  {
+   "uri": "spotify:track:5Ii7ur1KwQS0ZBPpDWET1W",
+   "title": "Tonight",
+   "artist": "Chris Travis",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048519a32309c5ec1b10b10f1a674"
+  },
+  {
+   "uri": "spotify:track:4XFVRzrnqRETXC7TvilSqt",
+   "title": "winter",
+   "artist": "quintuple's world",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a5fec47e8ecf443a791ac8bd"
+  },
+  {
+   "uri": "spotify:track:7618AcGDA1xcvlTFItkIVS",
+   "title": "ForestFires",
+   "artist": "Chris Travis, BONES",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517b8a44d6395495495be1b292"
+  },
+  {
+   "uri": "spotify:track:6B6s1I45ickHAV6W77IUVx",
+   "title": "Show Me What You Got (feat. Jordan Rakei)",
+   "artist": "Richard Spaven, Jordan Rakei",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485108f2c4236f3fca6bc79b667e"
+  },
+  {
+   "uri": "spotify:track:2Gjv5DX7O8TuhLx6mJB1Av",
+   "title": "Sandbox Treehouse",
+   "artist": "Paradise Blossom",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048515c62a40baa694afc84f63fe7"
+  },
+  {
+   "uri": "spotify:track:3ueIAx0xWJ4OAU5DeOh2ny",
+   "title": "Larry Gagosian (feat. Westside Gunn)",
+   "artist": "Camoflauge Monk, Westside Gunn",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b204d132afce0ca855c282dd"
+  },
+  {
+   "uri": "spotify:track:5Q4kslpmoYMXVILspI1tjY",
+   "title": "High On The Low",
+   "artist": "MDMAXEL",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485171153d7220686bf66d57f69a"
+  },
+  {
+   "uri": "spotify:track:0tSM3DHK0X0pQ6IKTmoZMi",
+   "title": "Ode 2 Maya Angelou",
+   "artist": "Nia Archives",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485133ccb546bc77361ea5ba2431"
+  },
+  {
+   "uri": "spotify:track:7u1H90FPt4MGtr4g8uL8qI",
+   "title": "fairy's cry - slowed",
+   "artist": "r1naq",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b7bef02970b22892e9238e96"
+  },
+  {
+   "uri": "spotify:track:7jDyF20imXsZoCivroEGgj",
+   "title": "Chroma",
+   "artist": "Pablo Nouvelle",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048519952f851a1bae24738a6415b"
+  },
+  {
+   "uri": "spotify:track:5YKh3YV7d5SC7T6rdX73OM",
+   "title": "Memory Gospel",
+   "artist": "Moby",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048518211d82646eba36b26907b9a"
+  },
+  {
+   "uri": "spotify:track:1tlW7gNFpLhPdZuyqNp1LF",
+   "title": "Lime Life (feat. Baby Pantera)",
+   "artist": "Gloosito, Baby Pantera",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851506c8987d85e73b9266456ec"
+  },
+  {
+   "uri": "spotify:track:4IB4xrAE8qDVfy6HTzr4iB",
+   "title": "La Dolce Riviera",
+   "artist": "Hinotoriprojekt",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048510de25df475f148c4a065fbd0"
+  },
+  {
+   "uri": "spotify:track:0IlWyIgaBCmtENOwwNCke0",
+   "title": "The Path Less Travelled",
+   "artist": "Vegyn",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f79a58a50609f0a3b3320316"
+  },
+  {
+   "uri": "spotify:track:5sTd70J79fmWZ8QhC5QWBH",
+   "title": "Nemzz x Did It First",
+   "artist": "dawnpercs",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485180a34c0b6dd41566d46441a5"
+  },
+  {
+   "uri": "spotify:track:76YCBiDYoEq6Fjf5uZWWYV",
+   "title": "do i clench my fists?",
+   "artist": "ridgeclub",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851141cfb79ed41722649485c36"
+  },
+  {
+   "uri": "spotify:track:5Hn39Xm9PifGWiXECDqNTk",
+   "title": "Xoyo",
+   "artist": "Mystic State, Elias",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485107be47ebf0094f0f005c927c"
+  },
+  {
+   "uri": "spotify:track:5NfXyiFOOApr4DdvGj2wMX",
+   "title": "When the Feeling Is Gone",
+   "artist": "Small Town Kid",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851393cfb0ec155222baa740df8"
+  },
+  {
+   "uri": "spotify:track:63H27dCDIap9kwalfQYe8B",
+   "title": "Take Five",
+   "artist": "Dave Brubeck, The Dave Brubeck Quartet",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517a3bef7f31457ad46575c416"
+  },
+  {
+   "uri": "spotify:track:251Z09sv8vS6YKYiRqcvw4",
+   "title": "Angel - Radio Edit",
+   "artist": "Massive Attack, Horace Andy",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851e92503ea6ebd1daca59b39da"
+  },
+  {
+   "uri": "spotify:track:0oXJQ8CyDcQJXASZiCSNGa",
+   "title": "Wondrous Place",
+   "artist": "Drug Store Romeos",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851860dd729a4d30fc4df0a64fc"
+  },
+  {
+   "uri": "spotify:track:1zOA78sKxnosYcQtYR0ZDv",
+   "title": "peace",
+   "artist": "berlioz",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c1c672fa0dd740c2db9e66ae"
+  },
+  {
+   "uri": "spotify:track:1rFlFq7EZoMzg70ngt7jfN",
+   "title": "Mango",
+   "artist": "Kormak",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851601d47449388c85c51582dae"
+  },
+  {
+   "uri": "spotify:track:36KCpidQxrtZgKC8xtrCWu",
+   "title": "C'est toi",
+   "artist": "Thomas Asselman, morisan, Sound Momentum",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048512cee0ddf20b49875cfdc7511"
+  },
+  {
+   "uri": "spotify:track:5cpIlNlf4Jc8MhyqYiIzRP",
+   "title": "calvera",
+   "artist": "fyodor, Apéro",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a65fe9d9197071bb1d321354"
+  },
+  {
+   "uri": "spotify:track:6w6V1sgkhxxoM2I4ndfrCZ",
+   "title": "Testarossa",
+   "artist": "Schur",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851dd9a38b4474c01dac380220f"
+  },
+  {
+   "uri": "spotify:track:0mkXwtaWfLGTRXw61rQIw6",
+   "title": "Mind In Chaos",
+   "artist": "INSANO BEATS",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048512304e847df34b6ac879fac1c"
+  },
+  {
+   "uri": "spotify:track:0gaaa8WWW9eTnxIpmxAbCc",
+   "title": "Ever Know",
+   "artist": "Lazeey",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485159b2aaad284222b54e016a81"
+  },
+  {
+   "uri": "spotify:track:3kjhVA8abz0UN9GL1bUjeZ",
+   "title": "Maggot Brain",
+   "artist": "Nothing is New",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851792866c66ff01fa71f71f872"
+  },
+  {
+   "uri": "spotify:track:2qNW3dISCcDAKCm5GLhK1T",
+   "title": "A Tribute To Summer Madness",
+   "artist": "Figub Brazlevic",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c67ba456888ac2b08fdfbe3f"
+  },
+  {
+   "uri": "spotify:track:0AQqSWXtsbzf5cjuWajOrK",
+   "title": "factory settings",
+   "artist": "Parkland",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c278671f741e375781719bf2"
+  },
+  {
+   "uri": "spotify:track:17DPccbWB4Q4RqPdl3DEVh",
+   "title": "echo",
+   "artist": "Sestrica",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c400933b9b33e8a96d853bc5"
+  },
+  {
+   "uri": "spotify:track:0LPa30wRVYdd2Qs3oB4SCb",
+   "title": "all that 90s Flava",
+   "artist": "Vandolizm",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851be93cf63ca5f94b41fd2d05c"
+  },
+  {
+   "uri": "spotify:track:0PV1TFUMTBrDETzW6KQulB",
+   "title": "93 'Til Infinity",
+   "artist": "Souls Of Mischief",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485143969ecfe687484121805478"
+  },
+  {
+   "uri": "spotify:track:20I2uDgPP2ReUv5isYjRFf",
+   "title": "interface",
+   "artist": "Sgarz",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851025604a32c4968e342fdb9e4"
+  },
+  {
+   "uri": "spotify:track:6cOFkOjuQ0QeGozrsBVujv",
+   "title": "Aeon",
+   "artist": "Alex Lustig",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485148a23e369fbeea31a4fc0118"
+  },
+  {
+   "uri": "spotify:track:0ot8VA36fmxBlIqa5xbnf7",
+   "title": "Crushed Velvet",
+   "artist": "Molly Lewis, Thee Sacred Souls",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851ca4d6b25cd339136df3e8d02"
+  },
+  {
+   "uri": "spotify:track:0F1inu4eXPPDixzrBkdEi7",
+   "title": "Renegade Master - Remix",
+   "artist": "Vermont",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b74f6605d227cc7126ae8e18"
+  },
+  {
+   "uri": "spotify:track:3WraP8fhSTT2mZzY79pNtj",
+   "title": "Chill Afternoon Near the Mekong",
+   "artist": "JIM",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048518753b86b0f200a925557fbef"
+  },
+  {
+   "uri": "spotify:track:6XJ9anpzqntEWq7pOvqG6i",
+   "title": "desire machine",
+   "artist": "spirit blue",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511251852b7a6fc118c9312c74"
+  },
+  {
+   "uri": "spotify:track:6VLEP2a1vS5k2IUugZrn0z",
+   "title": "Make Me Feel",
+   "artist": "oskar med k",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485100a95bcdc81ee655fe59237b"
+  },
+  {
+   "uri": "spotify:track:6IoDmKMOqGMYwny9MjQ6dg",
+   "title": "deep in it",
+   "artist": "berlioz, Ted Jasper",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517746e291c442b50b4dfe6806"
+  },
+  {
+   "uri": "spotify:track:0i5r3EWZsCMYRrpUy8YofZ",
+   "title": "The Message",
+   "artist": "Still Corners",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048512941402a2a2c22acaa14b4e7"
+  },
+  {
+   "uri": "spotify:track:5Uui8hienLo66RHcwmSzAE",
+   "title": "PEACE PIECE",
+   "artist": "tatsuu",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485192ed00058f7a36227f13ba9f"
+  },
+  {
+   "uri": "spotify:track:0imRQRfzB7MW7zruc0RbLZ",
+   "title": "Nkosi's Fantasia",
+   "artist": "Miki Ikhifa, Nubalix",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048518a922b9905a39fe038762eec"
+  },
+  {
+   "uri": "spotify:track:6z7PJ9vbvjnGW230zjsyuV",
+   "title": "Sexy Blues",
+   "artist": "Shen Lab",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b38cf9416b43067b869397b2"
+  },
+  {
+   "uri": "spotify:track:0bVq77BW3BAm07ETf1J13L",
+   "title": "Jazz Tales in the City",
+   "artist": "SpinalE",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851867bb87d179a9ddf4c3aeaa3"
+  },
+  {
+   "uri": "spotify:track:4GSQH9lngISkMUOcUIksR2",
+   "title": "The Line",
+   "artist": "Sunrom",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048512a2b24edf2abfa5b9257158d"
+  },
+  {
+   "uri": "spotify:track:2ACyKeZppMsv9zIdYjkAvg",
+   "title": "Why Did It Take You So Long",
+   "artist": "River Simmons",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485120ea84d329c1665f9d526018"
+  },
+  {
+   "uri": "spotify:track:3ng4t3RO8Ds70EGNuWOaUW",
+   "title": "Kiss of Love",
+   "artist": "Shen Lab",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b38cf9416b43067b869397b2"
+  },
+  {
+   "uri": "spotify:track:63wEUQ8SN2S8nx2r21zTnl",
+   "title": "Blues Boys Tune",
+   "artist": "B.B. King",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851cc8591492be4509025f80089"
+  },
+  {
+   "uri": "spotify:track:4Y4uj25BYoc3CeCwq4QALt",
+   "title": "Jazz Noir",
+   "artist": "SpinalE",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851867bb87d179a9ddf4c3aeaa3"
+  },
+  {
+   "uri": "spotify:track:3GEofXwdmgFEadz59JngCw",
+   "title": "Lola",
+   "artist": "Tremendous Aron",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513d23ec47b659f8edd9f0c903"
+  },
+  {
+   "uri": "spotify:track:6jLXi9OD1amF2SZyb2Ay9R",
+   "title": "Hot Love",
+   "artist": "Shen Lab",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b38cf9416b43067b869397b2"
+  },
+  {
+   "uri": "spotify:track:5DyTT8bj7Qbn2YZSZMgGq2",
+   "title": "Between Us",
+   "artist": "Okvsho",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048515f31979569df093b21f393ab"
+  },
+  {
+   "uri": "spotify:track:4cgFj6WrnVjIJylDEwQ54G",
+   "title": "Dead Mans Blues",
+   "artist": "Roy Williams",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048512d9156b775d010a0257fab51"
+  },
+  {
+   "uri": "spotify:track:2ggtGNCjsgK5r2eiHeY6Pr",
+   "title": "Velvet Shadows",
+   "artist": "SpinalE",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a2b478c800c1f86d63b29cb6"
+  },
+  {
+   "uri": "spotify:track:37YZRFFnR54btMsL0q9rvt",
+   "title": "SERENADE",
+   "artist": "Ferdi",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048519a85a2def603946895972362"
+  },
+  {
+   "uri": "spotify:track:419MX4Djs4wJ1dTc7IARku",
+   "title": "Come later",
+   "artist": "Maxi Beatz",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851586bc3d5f09721e308176675"
+  },
+  {
+   "uri": "spotify:track:084WnJ2HfGMoIzMGrZxeEu",
+   "title": "Johanna's Blues",
+   "artist": "Tour-Maubourg, Cyan Lu",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048518bdca061f7c386523859d9e3"
+  },
+  {
+   "uri": "spotify:track:0nU6JSAfCnCWFB4xlZl9sO",
+   "title": "Champagne 2",
+   "artist": "G Sounds",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048510bb693184ce60f3f44a14abf"
+  },
+  {
+   "uri": "spotify:track:6kl4NE7JYCx2vnZraU69Wm",
+   "title": "Hard Ground",
+   "artist": "Mae Carter",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048517a05a6966bcac98ebbef3880"
+  },
+  {
+   "uri": "spotify:track:6vOI0vkO5kuMt8WJ0C0JFW",
+   "title": "Back Home",
+   "artist": "Tour De Manège, Ours Samplus",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048518412221ee35c0b76484fc11b"
+  },
+  {
+   "uri": "spotify:track:70ZdVvxRHg6km5y87hBFxz",
+   "title": "FRAGMENTS",
+   "artist": "Airmow",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485141ef45ad159750d1714fc6ab"
+  },
+  {
+   "uri": "spotify:track:6eHrzdLEC9pIMFMvGhqsjU",
+   "title": "Lake Song",
+   "artist": "Deja Blu",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048510a47b06d82da204845331fef"
+  },
+  {
+   "uri": "spotify:track:0mJECsU68UqW02Vru2VISp",
+   "title": "Se Acaba el Tiempo",
+   "artist": "Antaares, Elepani",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485114b30163244e4f9a0a78d23a"
+  },
+  {
+   "uri": "spotify:track:4EfFqumVdX92WjGSOCDxen",
+   "title": "The Day My Guitar Went Quiet",
+   "artist": "Do Tunes",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485188bfa5a284681032e5566b1b"
+  },
+  {
+   "uri": "spotify:track:7JK8XRHurusTnfalMv43sr",
+   "title": "Midnight Blues",
+   "artist": "Snowy White, The White Flames",
+   "tags": [
+    "Just for the vibe"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c3e11f275c54926f5bfcb411"
   }
  ]
 }
