@@ -3,7 +3,7 @@
 import * as spotify from "./spotify.js";
 
 const $ = (id) => document.getElementById(id);
-const VERSION = "v14";
+const VERSION = "v15";
 
 const load = (key, fallback) => JSON.parse(localStorage.getItem(key) || fallback);
 let runs = load("diag_runs", "[]");

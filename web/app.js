@@ -205,6 +205,11 @@ async function main() {
   watchForUpdates();
   try {
     await spotify.handleRedirect();
+    if (sessionStorage.getItem("after_login") === "sortieren" && spotify.isLoggedIn()) {
+      sessionStorage.removeItem("after_login");
+      location.replace("sortieren.html");
+      return;
+    }
     if (sessionStorage.getItem("after_login") && spotify.isLoggedIn()) {
       setStatus("Angemeldet. Tippe jetzt nochmals auf den Knopf.");
     }

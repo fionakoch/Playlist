@@ -41,7 +41,7 @@ h2 { font-size: 24px; line-height: 28px; letter-spacing: -.02em; margin: 0; }
 .hint { color: var(--sub); font-size: 14px; margin: 6px 0 18px; }
 .g { color: var(--green); }
 .r { color: var(--red); }
-.textbtn { color: var(--sub); font-size: 14px; font-weight: 600; padding: 10px 0; }
+.textbtn { text-decoration: none; color: var(--sub); font-size: 14px; font-weight: 600; padding: 10px 0; }
 .textbtn.center { display: block; margin: 6px auto 0; }
 .links { display: flex; justify-content: center; gap: 28px; margin-top: 28px; }
 

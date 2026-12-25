@@ -13,7 +13,8 @@ const SCOPES = "playlist-modify-private playlist-modify-public playlist-read-pri
 
 const clientId = () => (window.APP_CONFIG || {}).clientId;
 // Die Adresse der Web-App selbst. Genau diese muss im Dashboard als Redirect URI stehen.
-const redirectUri = () => location.origin + location.pathname.replace(/index\.html$/, "");
+// Auch sortieren.html meldet sich über diese Adresse an.
+const redirectUri = () => location.origin + location.pathname.replace(/[^/]*$/, "");
 
 function base64url(bytes) {
   return btoa(String.fromCharCode(...new Uint8Array(bytes)))
@@ -173,6 +174,28 @@ async function api(step, path, method = "GET", body, { tries = 3, repeatPost = f
     }
   }
 }
+
+// ---------- Sortieren (sortieren.js) ----------
+
+// Alle Songs einer eigenen Playlist, ohne Podcasts, lokale Dateien und doppelte
+export async function playlistSongs(id) {
+  const found = new Map();
+  for (let offset = 0; ; offset += 50) {
+    const page = await api("Playlist lesen", `/playlists/${id}/items?limit=50&offset=${offset}`);
+    for (const entry of page.items) {
+      const s = entry.item || entry.track;
+      if (!s || s.type !== "track" || s.is_local || entry.is_local) continue;
+      found.set(s.uri, { uri: s.uri, title: s.name, artist: s.artists.map((a) => a.name).join(", ") });
+    }
+    if (!page.next) return [...found.values()];
+  }
+}
+
+export const addToPlaylist = (id, uri) =>
+  api("Song hinzufügen", `/playlists/${id}/items`, "POST", { uris: [uri] });
+
+export const removeFromPlaylist = (id, uri) =>
+  api("Song entfernen", `/playlists/${id}/items`, "DELETE", { items: [{ uri }] });
 
 // ---------- Mix ----------
 // Ein Mix ist einmalig: Jedes Mal entsteht eine neue Playlist. Der vorherige Mix wird aus der
