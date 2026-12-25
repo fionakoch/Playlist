@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-25T12:19:28+00:00",
+ "generated": "2026-12-25T13:08:36+00:00",
  "prefix": "Fiona – ",
  "master": "2z8o4zFj5yEx5Cr2Hd0E6S",
  "categories": [
   {
    "name": "classics",
    "playlist": "0UsecyfmtU3UFJuwAOl3wD",
-   "count": 167
+   "count": 173
   },
   {
    "name": "hip-hop",
    "playlist": "7ksJIFvQhtwVYuZMoHyYpx",
-   "count": 98
+   "count": 106
   },
   {
    "name": "white girl music",
    "playlist": "62IgYF4y3NQtkt0Iyya8fW",
-   "count": 84
+   "count": 91
   },
   {
    "name": "for sad days",
@@ -56,7 +56,7 @@
   {
    "name": "house",
    "playlist": "6ET3Ig187QPQDyxILMWKZu",
-   "count": 63
+   "count": 66
   },
   {
    "name": "latin",
@@ -71,7 +71,7 @@
   {
    "name": "songs to sing your heart out",
    "playlist": "5D0d59fZhxD5sBixeycsh4",
-   "count": 89
+   "count": 91
   },
   {
    "name": "schwizer lieder",
@@ -81,7 +81,7 @@
   {
    "name": "dütschi lieder",
    "playlist": "14dlwpkvm51MCUz1apNCfb",
-   "count": 70
+   "count": 71
   },
   {
    "name": "hässig",
@@ -91,12 +91,12 @@
   {
    "name": "feel-good",
    "playlist": "7vAZAgrBoCfShTgoC0iMhu",
-   "count": 29
+   "count": 31
   },
   {
    "name": "old school",
    "playlist": "7sSRBHQuH6ienX0TDE4r5x",
-   "count": 92
+   "count": 99
   },
   {
    "name": "Just for the vibe",
@@ -1794,7 +1794,6 @@
    "artist": "50 Cent",
    "tags": [
     "hip-hop",
-    "hässig",
     "old school"
    ],
    "image": "https://i.scdn.co/image/ab67616d0000485169da799626c944aeef9b5e37"
@@ -1805,7 +1804,6 @@
    "artist": "50 Cent",
    "tags": [
     "hip-hop",
-    "hässig",
     "old school"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851d843fabb75fef14010e30cae"
@@ -1816,7 +1814,6 @@
    "artist": "Obie Trice, Dr. Dre",
    "tags": [
     "hip-hop",
-    "hässig",
     "old school"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851eb252b9956a0ca5a38447060"
@@ -2333,8 +2330,7 @@
    "title": "bâtard",
    "artist": "Stromae",
    "tags": [
-    "hip-hop",
-    "hässig"
+    "hip-hop"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851ab580fab750cc9baf0d52b5c"
   },
@@ -4872,8 +4868,7 @@
    "artist": "Bad Bunny",
    "tags": [
     "latin",
-    "reggaeton",
-    "hässig"
+    "reggaeton"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851bbd45c8d36e0e045ef640411"
   },
@@ -10162,9 +10157,7 @@
    "uri": "spotify:track:6VLEP2a1vS5k2IUugZrn0z",
    "title": "Make Me Feel",
    "artist": "oskar med k",
-   "tags": [
-    "house"
-   ],
+   "tags": [],
    "image": "https://i.scdn.co/image/ab67616d0000485100a95bcdc81ee655fe59237b"
   },
   {
@@ -10691,6 +10684,390 @@
     "old school"
    ],
    "image": "https://i.scdn.co/image/ab67616d00004851073aebff28f79959d2543596"
+  },
+  {
+   "uri": "spotify:track:4R5GN0mBvb6jkRj3Zvyhkl",
+   "title": "Will I See You Again?",
+   "artist": "Thee Sacred Souls",
+   "tags": [],
+   "image": "https://i.scdn.co/image/ab67616d00004851a6523c6cecb43b3c2f44fd1e"
+  },
+  {
+   "uri": "spotify:track:6DG1vjbBFKJWVeihm4hK0X",
+   "title": "We Are The People",
+   "artist": "Empire Of The Sun",
+   "tags": [],
+   "image": "https://i.scdn.co/image/ab67616d000048519c30bcc6da94b735333ca85a"
+  },
+  {
+   "uri": "spotify:track:4tReFKumS5bcFahdXDiM1b",
+   "title": "Paradise",
+   "artist": "Sade",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048515e25e034e25258b356774c79"
+  },
+  {
+   "uri": "spotify:track:59J3FhCGYl18G3ouDReUge",
+   "title": "I've Been Everywhere",
+   "artist": "Johnny Cash",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048514c8e60cf5f8f176cc1940ca7"
+  },
+  {
+   "uri": "spotify:track:6VlsHsJWyKBP6YooY3xVA6",
+   "title": "La Grange - 1999 Remaster",
+   "artist": "ZZ Top",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048510c06d97ca469d7bf8187291d"
+  },
+  {
+   "uri": "spotify:track:75zMKn5euxQdlkZgu4P42J",
+   "title": "Sympathy For The Devil",
+   "artist": "The Rolling Stones",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851329024dd3a0b300a24586db2"
+  },
+  {
+   "uri": "spotify:track:4CeeEOM32jQcH3eN9Q2dGj",
+   "title": "Smells Like Teen Spirit",
+   "artist": "Nirvana",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851fbc71c99f9c1296c56dd51b6"
+  },
+  {
+   "uri": "spotify:track:1OxcIUqVmVYxT6427tbhDW",
+   "title": "Fly Away",
+   "artist": "Lenny Kravitz",
+   "tags": [
+    "classics"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f1157b7dcd21bae0c2c75d89"
+  },
+  {
+   "uri": "spotify:track:21O0XXPEWPtePt5RMY93Ob",
+   "title": "All Caps",
+   "artist": "Madvillain, Madlib, MF DOOM",
+   "tags": [
+    "hip-hop"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048513e3bb917af94bd82074c5d47"
+  },
+  {
+   "uri": "spotify:track:6KqM3xmPIDonsTjCSGrrr5",
+   "title": "TOO COOL TO BE CARELESS",
+   "artist": "PAWSA",
+   "tags": [
+    "hip-hop"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048512ae2ed5bc30ffd941d29d4ac"
+  },
+  {
+   "uri": "spotify:track:6e8Ou0wiqAzIpWb2eSxll8",
+   "title": "Miami",
+   "artist": "Will Smith",
+   "tags": [
+    "hip-hop"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851ddf2f9edabd166c60047e3c4"
+  },
+  {
+   "uri": "spotify:track:6AI3ezQ4o3HUoP6Dhudph3",
+   "title": "Not Like Us",
+   "artist": "Kendrick Lamar",
+   "tags": [
+    "hip-hop"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511ea0c62b2339cbf493a999ad"
+  },
+  {
+   "uri": "spotify:track:7IdFdRlCjUi6kkhbPoRfnw",
+   "title": "99 Problems",
+   "artist": "JAŸ-Z",
+   "tags": [
+    "hip-hop"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851250d34ce252ec781e700a64a"
+  },
+  {
+   "uri": "spotify:track:3uqinR4FCjLv28bkrTdNX5",
+   "title": "A Milli",
+   "artist": "Lil Wayne",
+   "tags": [
+    "hip-hop"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851aa739a5e844220bb44a64adc"
+  },
+  {
+   "uri": "spotify:track:5AGQSF0ytihJyt96K5vW9d",
+   "title": "Heartbeat",
+   "artist": "Childish Gambino",
+   "tags": [
+    "hip-hop"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048516182cfe2e2a090d125c81dc0"
+  },
+  {
+   "uri": "spotify:track:28sawWzfucjbahooUtyrZx",
+   "title": "Love Me",
+   "artist": "JMSN",
+   "tags": [
+    "hip-hop"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485123fd3af9fe0fb10830bea677"
+  },
+  {
+   "uri": "spotify:track:5xEM5hIgJ1jjgcEBfpkt2F",
+   "title": "Complicated",
+   "artist": "Avril Lavigne",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f7ec724fbf97a30869d06240"
+  },
+  {
+   "uri": "spotify:track:7qpvLstF3L1UgyEDBV4pjx",
+   "title": "Wannabe",
+   "artist": "Spice Girls",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851034d6c90916a90cb24f1d84f"
+  },
+  {
+   "uri": "spotify:track:2aI21FnmY7TJVKeMaoQZ0t",
+   "title": "Say It Right",
+   "artist": "Nelly Furtado",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a6f439c8957170652f9410e2"
+  },
+  {
+   "uri": "spotify:track:2V65y3PX4DkRhy1djlxd9p",
+   "title": "Don't You Worry Child - Radio Edit",
+   "artist": "Swedish House Mafia, John Martin",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048519cfe80c0c05ce104f7bab18e"
+  },
+  {
+   "uri": "spotify:track:3850dYVgOFIXJh5U4BFEWH",
+   "title": "Hung Up",
+   "artist": "Madonna",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851aaa9d84415623c1e790cd07b"
+  },
+  {
+   "uri": "spotify:track:1dDNz8h95Gsu0W4QdxVVln",
+   "title": "4 Minutes (feat. Justin Timberlake and Timbaland)",
+   "artist": "Madonna",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048510254cb69386bd62f83f90c6b"
+  },
+  {
+   "uri": "spotify:track:2apRbQlpckuUM282gW1Z6p",
+   "title": "Maneater",
+   "artist": "JKRS, ECHO",
+   "tags": [
+    "white girl music"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851a3a7b9215c995701046a4001"
+  },
+  {
+   "uri": "spotify:track:1ZPWAzSLLoFzUtTqYAsmeK",
+   "title": "Sing It Back - Mousse T's Feel Love Mix",
+   "artist": "Moloko, Mousse T.",
+   "tags": [
+    "house"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851ae67858ff83edd005d0e8de0"
+  },
+  {
+   "uri": "spotify:track:01WFjqzUwrD4nfSQsHMVNm",
+   "title": "Ma Tnsani (Yalla Habibi)",
+   "artist": "Vanco, AYA",
+   "tags": [
+    "house"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485103d4c17644f9b6c062752c71"
+  },
+  {
+   "uri": "spotify:track:5fIZ683j2xPeLAXfHeWKEG",
+   "title": "Dernière danse - Techno Mix",
+   "artist": "Indila, BENNETT",
+   "tags": [
+    "house"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851d691a8f53f6b487ecbe27cbf"
+  },
+  {
+   "uri": "spotify:track:31nfdEooLEq7dn3UMcIeB5",
+   "title": "Vois sur ton chemin - Techno Mix",
+   "artist": "BENNETT",
+   "tags": [
+    "house"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048511c4b40593176f9b7b7be23b8"
+  },
+  {
+   "uri": "spotify:track:63Tl9k1sH8tznn3bqoMuyF",
+   "title": "Waka Waka (This Time for Africa) - K-Mix",
+   "artist": "Shakira",
+   "tags": [
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048514214ddc9e33e76de6a8ee888"
+  },
+  {
+   "uri": "spotify:track:1Jaah2tmN9Hv81A87KZ1MU",
+   "title": "Torn",
+   "artist": "Natalie Imbruglia",
+   "tags": [
+    "songs to sing your heart out"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485184bb2b1e87d5ba0bac8871a2"
+  },
+  {
+   "uri": "spotify:track:6kjBafSuYC8gClzfYu7T1t",
+   "title": "Chabos wissen wer der Babo ist",
+   "artist": "Haftbefehl",
+   "tags": [
+    "dütschi lieder",
+    "hässig"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b8b189a32447ea0537e6ffba"
+  },
+  {
+   "uri": "spotify:track:66orjI5vOkyxOZLHWrPklh",
+   "title": "X Gon' Give It To Ya - Int'l Bonus track",
+   "artist": "DMX",
+   "tags": [
+    "hässig"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851f83cbf5c904d383623b23211"
+  },
+  {
+   "uri": "spotify:track:0COqiPhxzoWICwFCS4eZcp",
+   "title": "Bring Me To Life",
+   "artist": "Evanescence",
+   "tags": [
+    "hässig"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485125f49ab23f0ec6332efef432"
+  },
+  {
+   "uri": "spotify:track:1NNAoUoADTegqQqbKOyIQv",
+   "title": "Seine Saint-Denis Style",
+   "artist": "Suprême NTM",
+   "tags": [
+    "hässig"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851b0af6c9d26487cf55ba0efd6"
+  },
+  {
+   "uri": "spotify:track:1ZHYJ2Wwgxes4m8Ba88PeK",
+   "title": "Monster",
+   "artist": "Kanye West, JAŸ-Z, Rick Ross, Nicki Minaj, Bon Iver",
+   "tags": [
+    "hässig"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851d9194aa18fa4c9362b47464f"
+  },
+  {
+   "uri": "spotify:track:0d28khcov6AiegSCpG5TuT",
+   "title": "Feel Good Inc.",
+   "artist": "Gorillaz, De La Soul",
+   "tags": [
+    "feel-good"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851622aefd794f6fe4d8e714358"
+  },
+  {
+   "uri": "spotify:track:3B5UbSndRz907IZhhmUfLi",
+   "title": "Count on Me",
+   "artist": "Bruno Mars",
+   "tags": [
+    "feel-good"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048518a9eb5a1f701d1d367a5ea10"
+  },
+  {
+   "uri": "spotify:track:41vSsnP46DpUZC0YoNyk3U",
+   "title": "Thug Till It's Over",
+   "artist": "Cookin Soul, Freddie Gibbs",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851bf878f408ac1355f27da1f76"
+  },
+  {
+   "uri": "spotify:track:7EQvdUJqZ2i7SWvSB2VqGA",
+   "title": "Doomsday",
+   "artist": "MF DOOM, Pebbles The Invisible Girl",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048516ce90ec627a0198a8efd127f"
+  },
+  {
+   "uri": "spotify:track:72xXeUmBQDakumKfsTn3io",
+   "title": "Nuthin' But A \"G\" Thang",
+   "artist": "Dr. Dre",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d0000485194ef6ca25adfa771c2cf5604"
+  },
+  {
+   "uri": "spotify:track:4xz7WX28IkmcaHv06lCezR",
+   "title": "Rapp Snitch Knishes (feat. Mr. Fantastik)",
+   "artist": "MF DOOM, Mr Fantastik",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851557341c7755b44dc1a838f1c"
+  },
+  {
+   "uri": "spotify:track:22u5G8OqJ79IDaAJ269hZr",
+   "title": "My Name Is",
+   "artist": "Eminem",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d000048512d9be0dc0d3c487616f9b9e3"
+  },
+  {
+   "uri": "spotify:track:2HYFX63wP3otVIvopRS99Z",
+   "title": "Houdini",
+   "artist": "Eminem",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851810603c94c9246379604cf1a"
+  },
+  {
+   "uri": "spotify:track:4LCzEYKPFcd2FCOmZdVDnM",
+   "title": "Dance With The Devil",
+   "artist": "Immortal Technique",
+   "tags": [
+    "old school"
+   ],
+   "image": "https://i.scdn.co/image/ab67616d00004851c0eaea2fcf6cea1801c770cd"
   }
  ]
 }
